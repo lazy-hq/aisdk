@@ -46,6 +46,30 @@ model_capabilities! {
             display_name: "Kimi K3.1 Pro Prime",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MindlabMacaronV1Tall {
+            model_name: "mindlab/macaron-v1-tall",
+            constructor_name: mindlab_macaron_v1_tall,
+            display_name: "Macaron V1 Tall",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MindlabMacaronV11CodingVenti {
+            model_name: "mindlab/macaron-v1.1-coding-venti",
+            constructor_name: mindlab_macaron_v1_1_coding_venti,
+            display_name: "Macaron V1.1 Coding Venti",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MindlabMacaronV11Venti {
+            model_name: "mindlab/macaron-v1.1-venti",
+            constructor_name: mindlab_macaron_v1_1_venti,
+            display_name: "Macaron V1.1 Venti",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MindlabMacaronV11VentiPro {
+            model_name: "mindlab/macaron-v1.1-venti-pro",
+            constructor_name: mindlab_macaron_v1_1_venti_pro,
+            display_name: "Macaron V1.1 Venti Pro",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         QvqMax {
             model_name: "qvq-max",
             constructor_name: qvq_max,

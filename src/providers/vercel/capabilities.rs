@@ -2750,13 +2750,13 @@ model_capabilities! {
             model_name: "topaz/proteus",
             constructor_name: topaz_proteus,
             display_name: "Proteus",
-            capabilities: [TextInputSupport, VideoOutputSupport]
+            capabilities: [ImageInputSupport, TextInputSupport, VideoInputSupport, VideoOutputSupport]
         },
         TopazStarlightPrecise26 {
             model_name: "topaz/starlight-precise-2.6",
             constructor_name: topaz_starlight_precise_2_6,
             display_name: "Starlight Precise 2.6",
-            capabilities: [TextInputSupport, VideoOutputSupport]
+            capabilities: [ImageInputSupport, TextInputSupport, VideoInputSupport, VideoOutputSupport]
         },
         TopazWonder35 {
             model_name: "topaz/wonder-3.5",

@@ -1840,6 +1840,12 @@ model_capabilities! {
             display_name: "Ling 3.1 Flash",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        InclusionaiLing32Flash {
+            model_name: "inclusionai/ling-3.2-flash",
+            constructor_name: inclusionai_ling_3_2_flash,
+            display_name: "Ling 3.2 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         InclusionaiLingsante31AirVl {
             model_name: "inclusionai/lingsante-3.1-air-vl",
             constructor_name: inclusionai_lingsante_3_1_air_vl,
