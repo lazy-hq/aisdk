@@ -10,6 +10,12 @@ use crate::providers::huggingface::Huggingface;
 model_capabilities! {
     provider: Huggingface,
     models: {
+        BytedanceSeedUiTars157b {
+            model_name: "ByteDance-Seed/UI-TARS-1.5-7B",
+            constructor_name: bytedance_seed_ui_tars_1_5_7b,
+            display_name: "UI-TARS 1.5 7B",
+            capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport]
+        },
         CoherelabsCommandAPlus052026Bf16 {
             model_name: "CohereLabs/command-a-plus-05-2026-bf16",
             constructor_name: coherelabs_command_a_plus_05_2026_bf16,
@@ -21,6 +27,12 @@ model_capabilities! {
             constructor_name: gryphe_mythomax_l2_13b,
             display_name: "MythoMax L2 13B",
             capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport]
+        },
+        LiquidaiLfm2524bA2b {
+            model_name: "LiquidAI/LFM2.5-24B-A2B",
+            constructor_name: liquidai_lfm2_5_24b_a2b,
+            display_name: "LFM2.5 24B A2B",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MinimaxaiMinimaxM180k {
             model_name: "MiniMaxAI/MiniMax-M1-80k",
@@ -76,6 +88,12 @@ model_capabilities! {
             display_name: "Hermes 4 405B",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport]
         },
+        QwenQwen2572bInstruct {
+            model_name: "Qwen/Qwen2.5-72B-Instruct",
+            constructor_name: qwen_qwen2_5_72b_instruct,
+            display_name: "Qwen2.5 72B Instruct",
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         QwenQwen25Coder32bInstruct {
             model_name: "Qwen/Qwen2.5-Coder-32B-Instruct",
             constructor_name: qwen_qwen2_5_coder_32b_instruct,
@@ -87,6 +105,12 @@ model_capabilities! {
             constructor_name: qwen_qwen2_5_vl_72b_instruct,
             display_name: "Qwen2.5-VL 72B Instruct",
             capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        QwenQwen314b {
+            model_name: "Qwen/Qwen3-14B",
+            constructor_name: qwen_qwen3_14b,
+            display_name: "Qwen3 14B",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         QwenQwen3235bA22b {
             model_name: "Qwen/Qwen3-235B-A22B",
@@ -140,7 +164,7 @@ model_capabilities! {
             model_name: "Qwen/Qwen3-Coder-480B-A35B-Instruct",
             constructor_name: qwen_qwen3_coder_480b_a35b_instruct,
             display_name: "Qwen3-Coder-480B-A35B-Instruct",
-            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         QwenQwen3CoderNext {
             model_name: "Qwen/Qwen3-Coder-Next",
@@ -188,6 +212,12 @@ model_capabilities! {
             model_name: "Qwen/Qwen3-VL-30B-A3B-Instruct",
             constructor_name: qwen_qwen3_vl_30b_a3b_instruct,
             display_name: "Qwen3 VL 30B A3B Instruct",
+            capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        QwenQwen3Vl8bInstruct {
+            model_name: "Qwen/Qwen3-VL-8B-Instruct",
+            constructor_name: qwen_qwen3_vl_8b_instruct,
+            display_name: "Qwen3 VL 8B Instruct",
             capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         QwenQwen35122bA10b {
@@ -544,6 +574,12 @@ model_capabilities! {
             display_name: "Muse Spark Open",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MicrosoftPhi4 {
+            model_name: "microsoft/phi-4",
+            constructor_name: microsoft_phi_4,
+            display_name: "Phi-4",
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport]
+        },
         MistralaiMistralLarge41tA52b {
             model_name: "mistralai/Mistral-Large-4-1T-A52B",
             constructor_name: mistralai_mistral_large_4_1t_a52b,
@@ -717,6 +753,12 @@ model_capabilities! {
             constructor_name: thinkingmachines_inkling_small,
             display_name: "Inkling Small",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        TngtechDeepseekTngR1t2Chimera {
+            model_name: "tngtech/DeepSeek-TNG-R1T2-Chimera",
+            constructor_name: tngtech_deepseek_tng_r1t2_chimera,
+            display_name: "DeepSeek R1T2 Chimera",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport]
         },
         ZaiOrgAutoglmPhone9bMultilingual {
             model_name: "zai-org/AutoGLM-Phone-9B-Multilingual",

@@ -22,6 +22,12 @@ model_capabilities! {
             display_name: "MiniMax-M2.7",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AntdigitalLing31Flash {
+            model_name: "antdigital/Ling-3.1-flash",
+            constructor_name: antdigital_ling_3_1_flash,
+            display_name: "Ling 3.1 Flash",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekR1 {
             model_name: "deepseek-r1",
             constructor_name: deepseek_r1,

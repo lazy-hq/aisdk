@@ -106,6 +106,12 @@ model_capabilities! {
             display_name: "Claude Haiku 5.5",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ClaudeHaiku55Apac {
+            model_name: "claude-haiku-5-5@apac",
+            constructor_name: claude_haiku_5_5_apac,
+            display_name: "Claude Haiku 5.5 (APAC)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ClaudeHaiku55Eu {
             model_name: "claude-haiku-5-5@eu",
             constructor_name: claude_haiku_5_5_eu,
@@ -172,6 +178,12 @@ model_capabilities! {
             display_name: "Claude Opus 4.8",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ClaudeOpus48Apac {
+            model_name: "claude-opus-4-8@apac",
+            constructor_name: claude_opus_4_8_apac,
+            display_name: "Claude Opus 4.8 (APAC)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ClaudeOpus48Eu {
             model_name: "claude-opus-4-8@eu",
             constructor_name: claude_opus_4_8_eu,
@@ -190,6 +202,12 @@ model_capabilities! {
             display_name: "Claude Opus 5.5",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ClaudeOpus55Apac {
+            model_name: "claude-opus-5-5@apac",
+            constructor_name: claude_opus_5_5_apac,
+            display_name: "Claude Opus 5.5 (APAC)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ClaudeOpus55Eu {
             model_name: "claude-opus-5-5@eu",
             constructor_name: claude_opus_5_5_eu,
@@ -200,6 +218,12 @@ model_capabilities! {
             model_name: "claude-opus-5-5@us",
             constructor_name: claude_opus_5_5_us,
             display_name: "Claude Opus 5.5 (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ClaudeOpus5Apac {
+            model_name: "claude-opus-5@apac",
+            constructor_name: claude_opus_5_apac,
+            display_name: "Claude Opus 5 (APAC)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ClaudeOpus5Eu {
@@ -262,6 +286,12 @@ model_capabilities! {
             display_name: "Claude Sonnet 5.5",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ClaudeSonnet55Apac {
+            model_name: "claude-sonnet-5-5@apac",
+            constructor_name: claude_sonnet_5_5_apac,
+            display_name: "Claude Sonnet 5.5 (APAC)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ClaudeSonnet55Eu {
             model_name: "claude-sonnet-5-5@eu",
             constructor_name: claude_sonnet_5_5_eu,
@@ -272,6 +302,12 @@ model_capabilities! {
             model_name: "claude-sonnet-5-5@us",
             constructor_name: claude_sonnet_5_5_us,
             display_name: "Claude Sonnet 5.5 (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ClaudeSonnet5Apac {
+            model_name: "claude-sonnet-5@apac",
+            constructor_name: claude_sonnet_5_apac,
+            display_name: "Claude Sonnet 5 (APAC)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ClaudeSonnet5Eu {
@@ -580,11 +616,23 @@ model_capabilities! {
             display_name: "GLM-5.3-Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        Glm53FlashApac {
+            model_name: "glm-5.3-flash@apac",
+            constructor_name: glm_5_3_flash_apac,
+            display_name: "GLM-5.3-Flash (APAC)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         Glm53FlashEu {
             model_name: "glm-5.3-flash@eu",
             constructor_name: glm_5_3_flash_eu,
             display_name: "GLM-5.3-Flash (EU)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        Glm53Apac {
+            model_name: "glm-5.3@apac",
+            constructor_name: glm_5_3_apac,
+            display_name: "GLM-5.3 (APAC)",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Glm53Eu {
             model_name: "glm-5.3@eu",
@@ -752,6 +800,12 @@ model_capabilities! {
             model_name: "gpt-5.6-sol",
             constructor_name: gpt_5_6_sol,
             display_name: "GPT-5.6 Sol",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Gpt56SolApac {
+            model_name: "gpt-5.6-sol@apac",
+            constructor_name: gpt_5_6_sol_apac,
+            display_name: "GPT-5.6 Sol (APAC)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Gpt56SolEu {
@@ -1040,6 +1094,12 @@ model_capabilities! {
             model_name: "kimi-k3.1-pro@eu",
             constructor_name: kimi_k3_1_pro_eu,
             display_name: "Kimi K3.1 Pro (EU)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        KimiK3Apac {
+            model_name: "kimi-k3@apac",
+            constructor_name: kimi_k3_apac,
+            display_name: "Kimi K3 (APAC)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         KimiK3Eu {
