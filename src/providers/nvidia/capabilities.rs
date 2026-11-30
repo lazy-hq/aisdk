@@ -328,6 +328,12 @@ model_capabilities! {
             display_name: "Mistral Large 3 675B Instruct 2512",
             capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MistralaiMistralLarge41tA52b {
+            model_name: "mistralai/mistral-large-4-1t-a52b",
+            constructor_name: mistralai_mistral_large_4_1t_a52b,
+            display_name: "Mistral Large 4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MistralaiMistralSmall3124bInstruct2503 {
             model_name: "mistralai/mistral-small-3.1-24b-instruct-2503",
             constructor_name: mistralai_mistral_small_3_1_24b_instruct_2503,
@@ -357,6 +363,12 @@ model_capabilities! {
             constructor_name: moonshotai_kimi_k2_5,
             display_name: "Kimi K2.5",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        MoonshotaiKimiK31Pro {
+            model_name: "moonshotai/kimi-k3.1-pro",
+            constructor_name: moonshotai_kimi_k3_1_pro,
+            display_name: "Kimi K3.1 Pro",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         NvidiaActiveSpeakerDetection {
             model_name: "nvidia/active-speaker-detection",
