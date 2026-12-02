@@ -286,6 +286,12 @@ model_capabilities! {
             display_name: "Qwen3.8 Flash Next",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        RadixarkDaisyrose27b {
+            model_name: "RadixArk/DaisyRose-27B",
+            constructor_name: radixark_daisyrose_27b,
+            display_name: "DaisyRose-27B",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         RekaaiRekaEdge2603 {
             model_name: "RekaAI/reka-edge-2603",
             constructor_name: rekaai_reka_edge_2603,
@@ -585,6 +591,12 @@ model_capabilities! {
             constructor_name: mistralai_mistral_large_4_1t_a52b,
             display_name: "Mistral Large 4",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MoondreamMoondream319bA2b {
+            model_name: "moondream/moondream3.1-9B-A2B",
+            constructor_name: moondream_moondream3_1_9b_a2b,
+            display_name: "Moondream 3.1",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport]
         },
         MoonshotaiKimiK2Instruct {
             model_name: "moonshotai/Kimi-K2-Instruct",

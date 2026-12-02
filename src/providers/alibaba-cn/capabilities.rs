@@ -16,11 +16,35 @@ model_capabilities! {
             display_name: "MiniMax-M2.5",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MinimaxMinimaxM21 {
+            model_name: "MiniMax/MiniMax-M2.1",
+            constructor_name: minimax_minimax_m2_1,
+            display_name: "MiniMax-M2.1",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MinimaxMinimaxM27 {
             model_name: "MiniMax/MiniMax-M2.7",
             constructor_name: minimax_minimax_m2_7,
             display_name: "MiniMax-M2.7",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MinimaxMinimaxM3 {
+            model_name: "MiniMax/MiniMax-M3",
+            constructor_name: minimax_minimax_m3,
+            display_name: "MiniMax-M3",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        MinimaxMinimaxM31Flash {
+            model_name: "MiniMax/MiniMax-M3.1-Flash",
+            constructor_name: minimax_minimax_m3_1_flash,
+            display_name: "MiniMax-M3.1-Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        ZhipuGlm53Flash {
+            model_name: "ZHIPU/GLM-5.3-Flash",
+            constructor_name: zhipu_glm_5_3_flash,
+            display_name: "GLM-5.3-Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         AntdigitalLing31Flash {
             model_name: "antdigital/Ling-3.1-flash",
@@ -189,6 +213,12 @@ model_capabilities! {
             constructor_name: kimi_kimi_k2_5,
             display_name: "kimi/kimi-k2.5",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        KimiKimiK31ProHighspeed {
+            model_name: "kimi/kimi-k3.1-pro-highspeed",
+            constructor_name: kimi_kimi_k3_1_pro_highspeed,
+            display_name: "Kimi K3.1 Pro Highspeed",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MoonshotKimiK2Instruct {
             model_name: "moonshot-kimi-k2-instruct",
@@ -610,11 +640,23 @@ model_capabilities! {
             display_name: "siliconflow/deepseek-v3.2",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        StepfunStep37Flash {
+            model_name: "stepfun/step-3.7-flash",
+            constructor_name: stepfun_step_3_7_flash,
+            display_name: "Step 3.7 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         TongyiIntentDetectV3 {
             model_name: "tongyi-intent-detect-v3",
             constructor_name: tongyi_intent_detect_v3,
             display_name: "Tongyi Intent Detect V3",
             capabilities: [TextInputSupport, TextOutputSupport]
+        },
+        XiaomiMimoV26ProUltraspeed {
+            model_name: "xiaomi/mimo-v2.6-pro-ultraspeed",
+            constructor_name: xiaomi_mimo_v2_6_pro_ultraspeed,
+            display_name: "MiMo-V2.6-Pro-UltraSpeed",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
     }
 }

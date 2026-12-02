@@ -338,13 +338,13 @@ model_capabilities! {
             model_name: "moonshotai/kimi-k3.1-pro",
             constructor_name: moonshotai_kimi_k3_1_pro,
             display_name: "Kimi K3.1 Pro",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MoonshotaiKimiK31ProHighspeed {
             model_name: "moonshotai/kimi-k3.1-pro-highspeed",
             constructor_name: moonshotai_kimi_k3_1_pro_highspeed,
             display_name: "Kimi K3.1 Pro Highspeed",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         OpenaiGpt35Turbo {
             model_name: "openai/gpt-3.5-turbo",
@@ -849,6 +849,12 @@ model_capabilities! {
             constructor_name: xiaomi_mimo_v2_6_pro,
             display_name: "MiMo-V2.6-Pro",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        ZAiGlm53 {
+            model_name: "z-ai/glm-5.3",
+            constructor_name: z_ai_glm_5_3,
+            display_name: "GLM-5.3",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
     }
 }

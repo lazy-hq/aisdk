@@ -52,6 +52,12 @@ model_capabilities! {
             display_name: "Molmo2 8B (free)",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        AmazonErgo10 {
+            model_name: "amazon/ergo-1.0",
+            constructor_name: amazon_ergo_1_0,
+            display_name: "Ergo 1.0",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AmazonNova2LiteV1 {
             model_name: "amazon/nova-2-lite-v1",
             constructor_name: amazon_nova_2_lite_v1,
@@ -855,6 +861,12 @@ model_capabilities! {
             constructor_name: inclusionai_ling_3_1_flash,
             display_name: "Ling 3.1 Flash",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        InclusionaiLing32Air {
+            model_name: "inclusionai/ling-3.2-air",
+            constructor_name: inclusionai_ling_3_2_air,
+            display_name: "Ling 3.2 Air",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         InclusionaiLing32Flash {
             model_name: "inclusionai/ling-3.2-flash",
@@ -2518,6 +2530,12 @@ model_capabilities! {
             display_name: "Summarize",
             capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport]
         },
+        ScaledownToolcallFree {
+            model_name: "scaledown/toolcall:free",
+            constructor_name: scaledown_toolcall_free,
+            display_name: "Toolcall (free)",
+            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         SourcefulRiverflowV2FastPreview {
             model_name: "sourceful/riverflow-v2-fast-preview",
             constructor_name: sourceful_riverflow_v2_fast_preview,
@@ -2552,6 +2570,12 @@ model_capabilities! {
             model_name: "stepfun/step-3.7-flash",
             constructor_name: stepfun_step_3_7_flash,
             display_name: "Step 3.7 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        StepfunStep5 {
+            model_name: "stepfun/step-5",
+            constructor_name: stepfun_step_5,
+            display_name: "Step 5",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         StepfunStep5Preview {
@@ -3016,10 +3040,28 @@ model_capabilities! {
             display_name: "DeepSeek V4 Flash Latest",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        GoogleGeminiCarbonLatest {
+            model_name: "~google/gemini-carbon-latest",
+            constructor_name: google_gemini_carbon_latest,
+            display_name: "Gemini Carbon Latest",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         GoogleGeminiFlashLatest {
             model_name: "~google/gemini-flash-latest",
             constructor_name: google_gemini_flash_latest,
             display_name: "Gemini Flash Latest",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        GoogleGeminiHydrogenLatest {
+            model_name: "~google/gemini-hydrogen-latest",
+            constructor_name: google_gemini_hydrogen_latest,
+            display_name: "Gemini Hydrogen Latest",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        GoogleGeminiNeonLatest {
+            model_name: "~google/gemini-neon-latest",
+            constructor_name: google_gemini_neon_latest,
+            display_name: "Gemini Neon Latest",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         GoogleGeminiProLatest {
@@ -3032,6 +3074,12 @@ model_capabilities! {
             model_name: "~moonshotai/kimi-latest",
             constructor_name: moonshotai_kimi_latest,
             display_name: "Kimi Latest",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        MoonshotaiKimiProLatest {
+            model_name: "~moonshotai/kimi-pro-latest",
+            constructor_name: moonshotai_kimi_pro_latest,
+            display_name: "Kimi Pro Latest",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         OpenaiGptAstraLatest {

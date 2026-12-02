@@ -394,6 +394,12 @@ model_capabilities! {
             display_name: "cosmos-transfer2.5-2b",
             capabilities: [ImageInputSupport, TextInputSupport, VideoInputSupport, VideoOutputSupport]
         },
+        NvidiaIsingCalibration1531b {
+            model_name: "nvidia/ising-calibration-1.5-31b",
+            constructor_name: nvidia_ising_calibration_1_5_31b,
+            display_name: "Ising Calibration 1.5 31B",
+            capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport]
+        },
         NvidiaLlama31Nemotron51bInstruct {
             model_name: "nvidia/llama-3.1-nemotron-51b-instruct",
             constructor_name: nvidia_llama_3_1_nemotron_51b_instruct,
@@ -484,6 +490,12 @@ model_capabilities! {
             display_name: "Nemotron 3 Ultra 550B A55B",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        NvidiaNemotron35BoltE4b {
+            model_name: "nvidia/nemotron-3.5-bolt-e4b",
+            constructor_name: nvidia_nemotron_3_5_bolt_e4b,
+            display_name: "Nemotron 3.5 Bolt E4B",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         NvidiaNemotron35ContentSafety {
             model_name: "nvidia/nemotron-3.5-content-safety",
             constructor_name: nvidia_nemotron_3_5_content_safety,
@@ -525,6 +537,12 @@ model_capabilities! {
             constructor_name: nvidia_parakeet_tdt_0_6b_v2,
             display_name: "Parakeet TDT 0.6B v2",
             capabilities: [AudioInputSupport, TextOutputSupport]
+        },
+        NvidiaRivaTranslate4bInstructV2 {
+            model_name: "nvidia/riva-translate-4b-instruct-v2",
+            constructor_name: nvidia_riva_translate_4b_instruct_v2,
+            display_name: "Riva Translate 4B Instruct v2",
+            capabilities: [TextInputSupport, TextOutputSupport]
         },
         NvidiaSparsedrive {
             model_name: "nvidia/sparsedrive",

@@ -10,6 +10,18 @@ use crate::providers::alibaba::Alibaba;
 model_capabilities! {
     provider: Alibaba,
     models: {
+        ZhipuGlm52 {
+            model_name: "ZHIPU/GLM-5.2",
+            constructor_name: zhipu_glm_5_2,
+            display_name: "GLM-5.2",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ZhipuGlm53 {
+            model_name: "ZHIPU/GLM-5.3",
+            constructor_name: zhipu_glm_5_3,
+            display_name: "GLM-5.3",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekV4Flash0731 {
             model_name: "deepseek-v4-flash-0731",
             constructor_name: deepseek_v4_flash_0731,
@@ -44,6 +56,12 @@ model_capabilities! {
             model_name: "kimi-k3.1-pro-prime",
             constructor_name: kimi_k3_1_pro_prime,
             display_name: "Kimi K3.1 Pro Prime",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        KimiKimiK3 {
+            model_name: "kimi/kimi-k3",
+            constructor_name: kimi_kimi_k3,
+            display_name: "Kimi K3",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MindlabMacaronV1Tall {
@@ -82,11 +100,29 @@ model_capabilities! {
             display_name: "Qwen Flash",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        QwenFlashCharacter {
+            model_name: "qwen-flash-character",
+            constructor_name: qwen_flash_character,
+            display_name: "Qwen Flash Character",
+            capabilities: [TextInputSupport, TextOutputSupport]
+        },
         QwenMax {
             model_name: "qwen-max",
             constructor_name: qwen_max,
             display_name: "Qwen Max",
             capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        QwenMtFlash {
+            model_name: "qwen-mt-flash",
+            constructor_name: qwen_mt_flash,
+            display_name: "Qwen-MT Flash",
+            capabilities: [TextInputSupport, TextOutputSupport]
+        },
+        QwenMtLite {
+            model_name: "qwen-mt-lite",
+            constructor_name: qwen_mt_lite,
+            display_name: "Qwen-MT Lite",
+            capabilities: [TextInputSupport, TextOutputSupport]
         },
         QwenMtPlus {
             model_name: "qwen-mt-plus",
@@ -117,6 +153,12 @@ model_capabilities! {
             constructor_name: qwen_plus,
             display_name: "Qwen Plus",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        QwenPlusCharacter {
+            model_name: "qwen-plus-character",
+            constructor_name: qwen_plus_character,
+            display_name: "Qwen Plus Character",
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport]
         },
         QwenPlusCharacterJa {
             model_name: "qwen-plus-character-ja",
@@ -327,6 +369,18 @@ model_capabilities! {
             constructor_name: qwen3_5_flash,
             display_name: "Qwen3.5 Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        Qwen35OmniFlash {
+            model_name: "qwen3.5-omni-flash",
+            constructor_name: qwen3_5_omni_flash,
+            display_name: "Qwen3.5 Omni Flash",
+            capabilities: [AudioInputSupport, AudioOutputSupport, ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        Qwen35OmniPlus {
+            model_name: "qwen3.5-omni-plus",
+            constructor_name: qwen3_5_omni_plus,
+            display_name: "Qwen3.5 Omni Plus",
+            capabilities: [AudioInputSupport, AudioOutputSupport, ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         Qwen35Plus {
             model_name: "qwen3.5-plus",

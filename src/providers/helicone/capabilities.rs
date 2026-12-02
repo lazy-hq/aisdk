@@ -116,7 +116,7 @@ model_capabilities! {
             model_name: "deepseek-tng-r1t2-chimera",
             constructor_name: deepseek_tng_r1t2_chimera,
             display_name: "DeepSeek TNG R1T2 Chimera",
-            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DeepseekV3 {
             model_name: "deepseek-v3",

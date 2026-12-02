@@ -58,6 +58,12 @@ model_capabilities! {
             display_name: "InternVL3 78B TEE",
             capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport]
         },
+        OpenuncensoredInkling2MiniUncensoredTee {
+            model_name: "OpenUncensored/Inkling-2-Mini-Uncensored-TEE",
+            constructor_name: openuncensored_inkling_2_mini_uncensored_tee,
+            display_name: "Inkling 2 Mini Uncensored TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         QwenQwen2572bInstruct {
             model_name: "Qwen/Qwen2.5-72B-Instruct",
             constructor_name: qwen_qwen2_5_72b_instruct,
@@ -214,6 +220,24 @@ model_capabilities! {
             display_name: "Mistral Small 3.2 24B Instruct 2506",
             capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        Coder3101Gemma431bItHereticTee {
+            model_name: "coder3101/gemma-4-31B-it-heretic-TEE",
+            constructor_name: coder3101_gemma_4_31b_it_heretic_tee,
+            display_name: "Gemma 4 31B IT Heretic TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        DealignaiDeepseekV41Flash1017UncensoredTee {
+            model_name: "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE",
+            constructor_name: dealignai_deepseek_v4_1_flash_1017_uncensored_tee,
+            display_name: "DeepSeek V4.1 Flash 1017 UNCENSORED TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        DealignaiGlm53FlashUncensoredTee {
+            model_name: "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
+            constructor_name: dealignai_glm_5_3_flash_uncensored_tee,
+            display_name: "GLM 5.3 Flash UNCENSORED TEE",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekAiDeepseekR10528Tee {
             model_name: "deepseek-ai/DeepSeek-R1-0528-TEE",
             constructor_name: deepseek_ai_deepseek_r1_0528_tee,
@@ -284,6 +308,12 @@ model_capabilities! {
             model_name: "deepseek-ai/DeepSeek-V4.1-Flash-1017",
             constructor_name: deepseek_ai_deepseek_v4_1_flash_1017,
             display_name: "DeepSeek V4.1 Flash 1017",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        DeepseekAiDeepseekV41Flash1017Tee {
+            model_name: "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
+            constructor_name: deepseek_ai_deepseek_v4_1_flash_1017_tee,
+            display_name: "DeepSeek V4.1 Flash 1017 TEE",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         GoogleGemma431bTurboTee {
@@ -357,6 +387,12 @@ model_capabilities! {
             constructor_name: openai_gpt_oss_20b,
             display_name: "gpt oss 20b",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        OrcarouterQwen3827bUncensoredTee {
+            model_name: "orcarouter/Qwen3.8-27B-Uncensored-TEE",
+            constructor_name: orcarouter_qwen3_8_27b_uncensored_tee,
+            display_name: "Qwen3.8 27B Uncensored TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         RednoteHilabDotsOcr {
             model_name: "rednote-hilab/dots.ocr",
