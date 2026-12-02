@@ -280,11 +280,17 @@ model_capabilities! {
             display_name: "Wan v3.0 Video Prime",
             capabilities: [AudioInputSupport, ImageInputSupport, TextInputSupport, VideoInputSupport, VideoOutputSupport]
         },
+        AmazonErgo10 {
+            model_name: "amazon/ergo-1.0",
+            constructor_name: amazon_ergo_1_0,
+            display_name: "Ergo 1.0",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AmazonNova2Lite {
             model_name: "amazon/nova-2-lite",
             constructor_name: amazon_nova_2_lite,
             display_name: "Nova 2 Lite",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AmazonNovaLite {
             model_name: "amazon/nova-lite",
@@ -734,7 +740,7 @@ model_capabilities! {
             model_name: "deepseek/deepseek-v3.2",
             constructor_name: deepseek_deepseek_v3_2,
             display_name: "DeepSeek V3.2",
-            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport]
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DeepseekDeepseekV32Exp {
             model_name: "deepseek/deepseek-v3.2-exp",
@@ -1082,7 +1088,7 @@ model_capabilities! {
             model_name: "google/gemma-4-31b-it",
             constructor_name: google_gemma_4_31b_it,
             display_name: "Gemma 4 31B IT",
-            capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         GoogleImagen40FastGenerate001 {
             model_name: "google/imagen-4.0-fast-generate-001",
@@ -1220,7 +1226,7 @@ model_capabilities! {
             model_name: "interfaze/interfaze-beta",
             constructor_name: interfaze_interfaze_beta,
             display_name: "Interfaze Beta",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         KlingaiKlingV25TurboI2v {
             model_name: "klingai/kling-v2.5-turbo-i2v",
@@ -1574,7 +1580,7 @@ model_capabilities! {
             model_name: "mistral/ministral-14b",
             constructor_name: mistral_ministral_14b,
             display_name: "Ministral 14B",
-            capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport]
+            capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MistralMinistral3b {
             model_name: "mistral/ministral-3b",
@@ -1598,7 +1604,7 @@ model_capabilities! {
             model_name: "mistral/mistral-large-3",
             constructor_name: mistral_mistral_large_3,
             display_name: "Mistral Large 3",
-            capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport]
+            capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MistralMistralLarge4 {
             model_name: "mistral/mistral-large-4",
@@ -1772,7 +1778,7 @@ model_capabilities! {
             model_name: "nvidia/nemotron-3-super-120b-a12b",
             constructor_name: nvidia_nemotron_3_super_120b_a12b,
             display_name: "NVIDIA Nemotron 3 Super 120B A12B",
-            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport]
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         NvidiaNemotron3Ultra550bA55b {
             model_name: "nvidia/nemotron-3-ultra-550b-a55b",
@@ -2396,7 +2402,7 @@ model_capabilities! {
             model_name: "perplexity/sonar",
             constructor_name: perplexity_sonar,
             display_name: "Sonar",
-            capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         PerplexitySonarPro {
             model_name: "perplexity/sonar-pro",
@@ -2506,6 +2512,12 @@ model_capabilities! {
             display_name: "Beam 1.0",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ReflectionBeamContributor {
+            model_name: "reflection/beam-contributor",
+            constructor_name: reflection_beam_contributor,
+            display_name: "Beam 1.0 Contributor",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ReflectionBeamFree {
             model_name: "reflection/beam-free",
             constructor_name: reflection_beam_free,
@@ -2553,6 +2565,12 @@ model_capabilities! {
             constructor_name: scaledown_scaledown_summarize_1,
             display_name: "Summarize-1",
             capabilities: [TextInputSupport, TextOutputSupport]
+        },
+        ScaledownToolcall {
+            model_name: "scaledown/toolcall",
+            constructor_name: scaledown_toolcall,
+            display_name: "Toolcall",
+            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         SpacexaiGrok420MultiAgent {
             model_name: "spacexai/grok-4.20-multi-agent",
@@ -2674,11 +2692,17 @@ model_capabilities! {
             display_name: "Step 3.7 Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        StepfunStep5 {
+            model_name: "stepfun/step-5",
+            constructor_name: stepfun_step_5,
+            display_name: "Step 5",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         StepfunStep5Preview {
             model_name: "stepfun/step-5-preview",
             constructor_name: stepfun_step_5_preview,
             display_name: "Step 5 Preview",
-            capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         TencentHyMt2Lite {
             model_name: "tencent/hy-mt2-lite",

@@ -46,6 +46,12 @@ model_capabilities! {
             display_name: "Step 3.7 Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        Step5 {
+            model_name: "step-5",
+            constructor_name: step_5,
+            display_name: "Step 5",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         Step5Preview {
             model_name: "step-5-preview",
             constructor_name: step_5_preview,

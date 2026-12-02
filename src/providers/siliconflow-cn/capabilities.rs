@@ -454,6 +454,12 @@ model_capabilities! {
             display_name: "inclusionAI/Ring-flash-2.0",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MeituanLongcatLongcat20 {
+            model_name: "meituan-longcat/LongCat-2.0",
+            constructor_name: meituan_longcat_longcat_2_0,
+            display_name: "LongCat-2.0",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MoonshotaiKimiK2Instruct0905 {
             model_name: "moonshotai/Kimi-K2-Instruct-0905",
             constructor_name: moonshotai_kimi_k2_instruct_0905,
@@ -465,6 +471,12 @@ model_capabilities! {
             constructor_name: moonshotai_kimi_k2_thinking,
             display_name: "moonshotai/Kimi-K2-Thinking",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MoonshotaiKimiK27Code {
+            model_name: "moonshotai/Kimi-K2.7-Code",
+            constructor_name: moonshotai_kimi_k2_7_code,
+            display_name: "Kimi K2.7 Code",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         StepfunAiStep35Flash {
             model_name: "stepfun-ai/Step-3.5-Flash",

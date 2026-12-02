@@ -17,6 +17,10 @@ Changelog entries are grouped by type, with the following types:
 
 ## [Unreleased] - ReleaseDate
 
+### Changed
+
+- Updated model capabilities from models.dev: 48 new models and 12 capability updates across 14 providers.
+
 ## [0.6.17] - 2026-11-29
 
 ### Changed

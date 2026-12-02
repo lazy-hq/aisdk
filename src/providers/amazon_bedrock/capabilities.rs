@@ -472,6 +472,12 @@ model_capabilities! {
             display_name: "Pixtral Large (25.02) (EU)",
             capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        GlobalAmazonErgo10 {
+            model_name: "global.amazon.ergo-1.0",
+            constructor_name: global_amazon_ergo_1_0,
+            display_name: "Ergo 1.0 (Global)",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         GlobalAmazonNova2LiteV10 {
             model_name: "global.amazon.nova-2-lite-v1:0",
             constructor_name: global_amazon_nova_2_lite_v1_0,
@@ -1124,6 +1130,12 @@ model_capabilities! {
             model_name: "us-gov.openai.gpt-oss-20b-1:0",
             constructor_name: us_gov_openai_gpt_oss_20b_1_0,
             display_name: "gpt-oss-20b (GovCloud)",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        UsAmazonErgo10 {
+            model_name: "us.amazon.ergo-1.0",
+            constructor_name: us_amazon_ergo_1_0,
+            display_name: "Ergo 1.0 (US)",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         UsAmazonNova2LiteV10 {

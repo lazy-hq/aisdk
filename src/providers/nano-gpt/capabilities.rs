@@ -1720,6 +1720,18 @@ model_capabilities! {
             display_name: "Qwen 3.8 27B Uncensored Fast by Heabsy",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        HemmingwayHemmingway1 {
+            model_name: "hemmingway/hemmingway-1",
+            constructor_name: hemmingway_hemmingway_1,
+            display_name: "Hemmingway-1",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        HemmingwayHemmingway15 {
+            model_name: "hemmingway/hemmingway-1.5",
+            constructor_name: hemmingway_hemmingway_1_5,
+            display_name: "Hemmingway-1.5",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         HermesHigh {
             model_name: "hermes-high",
             constructor_name: hermes_high,

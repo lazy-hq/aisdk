@@ -34,6 +34,12 @@ model_capabilities! {
             display_name: "DeepSeek V4 Flash 0731",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MorphErgo {
+            model_name: "morph-ergo",
+            constructor_name: morph_ergo,
+            display_name: "Ergo 1.0",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MorphGlm52744b {
             model_name: "morph-glm52-744b",
             constructor_name: morph_glm52_744b,
