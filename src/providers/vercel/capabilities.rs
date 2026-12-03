@@ -2506,6 +2506,12 @@ model_capabilities! {
             display_name: "Flint",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        RecursiveFlintV11 {
+            model_name: "recursive/flint-v1.1",
+            constructor_name: recursive_flint_v1_1,
+            display_name: "Flint v1.1",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ReflectionBeam {
             model_name: "reflection/beam",
             constructor_name: reflection_beam,
@@ -2703,6 +2709,12 @@ model_capabilities! {
             constructor_name: stepfun_step_5_preview,
             display_name: "Step 5 Preview",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        SubquadraticSubqSavant14 {
+            model_name: "subquadratic/subq-savant-1.4",
+            constructor_name: subquadratic_subq_savant_1_4,
+            display_name: "SubQ Savant 1.4",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         TencentHyMt2Lite {
             model_name: "tencent/hy-mt2-lite",
@@ -3087,6 +3099,12 @@ model_capabilities! {
             constructor_name: zai_glm_5_3_flashx_legal,
             display_name: "GLM 5.3 FlashX Legal",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ZaiGlm54 {
+            model_name: "zai/glm-5.4",
+            constructor_name: zai_glm_5_4,
+            display_name: "GLM 5.4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ZaiGlm5vTurbo {
             model_name: "zai/glm-5v-turbo",

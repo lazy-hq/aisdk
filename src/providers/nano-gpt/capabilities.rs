@@ -338,7 +338,7 @@ model_capabilities! {
             model_name: "TEE/deepseek-v3.2",
             constructor_name: tee_deepseek_v3_2,
             display_name: "DeepSeek V3.2 TEE",
-            capabilities: [TextInputSupport, TextOutputSupport]
+            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         TeeDeepseekV41Flash {
             model_name: "TEE/deepseek-v4.1-flash",
@@ -363,6 +363,12 @@ model_capabilities! {
             constructor_name: tee_gemma4_31b,
             display_name: "Gemma 4 31B",
             capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        TeeGemma431bHeretic {
+            model_name: "TEE/gemma4-31b-heretic",
+            constructor_name: tee_gemma4_31b_heretic,
+            display_name: "Gemma 4 31B Heretic TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         TeeGemma431bThinking {
             model_name: "TEE/gemma4-31b:thinking",
@@ -418,6 +424,12 @@ model_capabilities! {
             display_name: "GPT-OSS 120B TEE",
             capabilities: [TextInputSupport, TextOutputSupport]
         },
+        TeeInkling2MiniUncensored {
+            model_name: "TEE/inkling-2-mini-uncensored",
+            constructor_name: tee_inkling_2_mini_uncensored,
+            display_name: "Inkling 2 Mini Uncensored TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         TeeInkling2Small {
             model_name: "TEE/inkling-2-small",
             constructor_name: tee_inkling_2_small,
@@ -464,7 +476,7 @@ model_capabilities! {
             model_name: "TEE/qwen3.6-27b",
             constructor_name: tee_qwen3_6_27b,
             display_name: "Qwen3.6 27B TEE",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         TeeQwen3635bA3b {
             model_name: "TEE/qwen3.6-35b-a3b",
@@ -477,6 +489,12 @@ model_capabilities! {
             constructor_name: tee_qwen3_8_27b,
             display_name: "Qwen3.8 27B TEE",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        TeeQwen3827bUncensoredFp8 {
+            model_name: "TEE/qwen3.8-27b-uncensored-fp8",
+            constructor_name: tee_qwen3_8_27b_uncensored_fp8,
+            display_name: "Qwen3.8 27B Uncensored FP8 TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ThedrummerAnubis70bV1 {
             model_name: "TheDrummer/Anubis-70B-v1",
