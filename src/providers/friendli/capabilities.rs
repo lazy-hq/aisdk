@@ -88,5 +88,11 @@ model_capabilities! {
             display_name: "GLM-5.3-Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        ZaiOrgGlm54 {
+            model_name: "zai-org/GLM-5.4",
+            constructor_name: zai_org_glm_5_4,
+            display_name: "GLM-5.4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
     }
 }

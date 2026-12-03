@@ -2992,6 +2992,12 @@ model_capabilities! {
             display_name: "GLM 5.3 Prime",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ZAiGlm54 {
+            model_name: "z-ai/glm-5.4",
+            constructor_name: z_ai_glm_5_4,
+            display_name: "GLM-5.4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         ZAiGlm5vTurbo {
             model_name: "z-ai/glm-5v-turbo",
             constructor_name: z_ai_glm_5v_turbo,
@@ -3134,7 +3140,7 @@ model_capabilities! {
             model_name: "~z-ai/glm-latest",
             constructor_name: z_ai_glm_latest,
             display_name: "GLM Latest",
-            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
     }
 }

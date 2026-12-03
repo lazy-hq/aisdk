@@ -10,6 +10,12 @@ use crate::providers::chutes::Chutes;
 model_capabilities! {
     provider: Chutes,
     models: {
+        AmazonFmrErgoTee {
+            model_name: "Amazon-FMR/Ergo-TEE",
+            constructor_name: amazon_fmr_ergo_tee,
+            display_name: "Ergo TEE",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MinimaxaiMinimaxM21Tee {
             model_name: "MiniMaxAI/MiniMax-M2.1-TEE",
             constructor_name: minimaxai_minimax_m2_1_tee,

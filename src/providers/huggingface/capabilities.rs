@@ -10,6 +10,12 @@ use crate::providers::huggingface::Huggingface;
 model_capabilities! {
     provider: Huggingface,
     models: {
+        AmazonFmrErgo {
+            model_name: "Amazon-FMR/Ergo",
+            constructor_name: amazon_fmr_ergo,
+            display_name: "Ergo 1.0",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         BytedanceSeedUiTars157b {
             model_name: "ByteDance-Seed/UI-TARS-1.5-7B",
             constructor_name: bytedance_seed_ui_tars_1_5_7b,
@@ -278,7 +284,7 @@ model_capabilities! {
             model_name: "Qwen/Qwen3.8-Flash-Next",
             constructor_name: qwen_qwen3_8_flash_next,
             display_name: "Qwen3.8 Flash Next",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         QwenQwen38FlashNextFp8 {
             model_name: "Qwen/Qwen3.8-Flash-Next-FP8",
@@ -338,13 +344,13 @@ model_capabilities! {
             model_name: "XiaomiMiMo/MiMo-V2.6-Flash-RL",
             constructor_name: xiaomimimo_mimo_v2_6_flash_rl,
             display_name: "MiMo-V2.6-Flash",
-            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         XiaomimimoMimoV26ProRl {
             model_name: "XiaomiMiMo/MiMo-V2.6-Pro-RL",
             constructor_name: xiaomimimo_mimo_v2_6_pro_rl,
             display_name: "MiMo-V2.6-Pro",
-            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AisingaporeGemmaSeaLionV427bIt {
             model_name: "aisingapore/Gemma-SEA-LION-v4-27B-IT",

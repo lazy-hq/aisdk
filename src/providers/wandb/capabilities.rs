@@ -14,7 +14,7 @@ model_capabilities! {
             model_name: "MiniMaxAI/MiniMax-M3",
             constructor_name: minimaxai_minimax_m3,
             display_name: "MiniMax M3",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         QwenQwen3235bA22bInstruct2507 {
             model_name: "Qwen/Qwen3-235B-A22B-Instruct-2507",
@@ -38,13 +38,13 @@ model_capabilities! {
             model_name: "Qwen/Qwen3.6-35B-A3B",
             constructor_name: qwen_qwen3_6_35b_a3b,
             display_name: "Qwen3.6 35B A3B",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         QwenQwen3827b {
             model_name: "Qwen/Qwen3.8-27B",
             constructor_name: qwen_qwen3_8_27b,
             display_name: "Qwen3.8 27B",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         DeepseekAiDeepseekR10528 {
             model_name: "deepseek-ai/DeepSeek-R1-0528",
@@ -92,13 +92,13 @@ model_capabilities! {
             model_name: "google/gemma-4-26B-A4B-it",
             constructor_name: google_gemma_4_26b_a4b_it,
             display_name: "Gemma 4 26B A4B",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         GoogleGemma431bIt {
             model_name: "google/gemma-4-31B-it",
             constructor_name: google_gemma_4_31b_it,
             display_name: "Gemma 4 31B",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         IbmGraniteGranite428b {
             model_name: "ibm-granite/granite-4.2-8b",
@@ -140,13 +140,13 @@ model_capabilities! {
             model_name: "moonshotai/Kimi-K2.6",
             constructor_name: moonshotai_kimi_k2_6,
             display_name: "Kimi K2.6",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MoonshotaiKimiK27Code {
             model_name: "moonshotai/Kimi-K2.7-Code",
             constructor_name: moonshotai_kimi_k2_7_code,
             display_name: "Kimi K2.7 Code",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         NvidiaNvidiaNemotron3Ultra550bA55b {
             model_name: "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
@@ -164,7 +164,7 @@ model_capabilities! {
             model_name: "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
             constructor_name: nvidia_nvidia_nemotron_3_5_super_vl_120b_a12b,
             display_name: "Nemotron 3.5 Super VL",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         OpenaiGptOss120b {
             model_name: "openai/gpt-oss-120b",
@@ -200,7 +200,7 @@ model_capabilities! {
             model_name: "zai-org/GLM-5.3-Flash",
             constructor_name: zai_org_glm_5_3_flash,
             display_name: "GLM 5.3 Flash",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
     }
 }
