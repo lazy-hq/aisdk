@@ -70,6 +70,12 @@ model_capabilities! {
             display_name: "devstral-small-2:24b",
             capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        Ergo {
+            model_name: "ergo",
+            constructor_name: ergo,
+            display_name: "Ergo 1.0",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Gemini3FlashPreview {
             model_name: "gemini-3-flash-preview",
             constructor_name: gemini_3_flash_preview,
@@ -141,6 +147,12 @@ model_capabilities! {
             constructor_name: glm_5_3_flash,
             display_name: "GLM-5.3-Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        Glm54 {
+            model_name: "glm-5.4",
+            constructor_name: glm_5_4,
+            display_name: "GLM-5.4",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         GptOss120b {
             model_name: "gpt-oss:120b",

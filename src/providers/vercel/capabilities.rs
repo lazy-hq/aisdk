@@ -214,6 +214,12 @@ model_capabilities! {
             display_name: "Qwen 3.8 Omni Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AlibabaQwen435bA3b {
+            model_name: "alibaba/qwen4-35b-a3b",
+            constructor_name: alibaba_qwen4_35b_a3b,
+            display_name: "Qwen 4 35B A3B",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AlibabaQwen4Max {
             model_name: "alibaba/qwen4-max",
             constructor_name: alibaba_qwen4_max,
@@ -1534,6 +1540,12 @@ model_capabilities! {
             display_name: "MiniMax-M3.1-Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MinimaxMinimaxM4 {
+            model_name: "minimax/minimax-m4",
+            constructor_name: minimax_minimax_m4,
+            display_name: "MiniMax M4",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MistralCodestral {
             model_name: "mistral/codestral",
             constructor_name: mistral_codestral,
@@ -2714,7 +2726,7 @@ model_capabilities! {
             model_name: "subquadratic/subq-savant-1.4",
             constructor_name: subquadratic_subq_savant_1_4,
             display_name: "SubQ Savant 1.4",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         TencentHyMt2Lite {
             model_name: "tencent/hy-mt2-lite",

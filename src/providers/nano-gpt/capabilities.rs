@@ -664,6 +664,12 @@ model_capabilities! {
             display_name: "Kolibri 1",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AmazonErgo10 {
+            model_name: "amazon/ergo-1.0",
+            constructor_name: amazon_ergo_1_0,
+            display_name: "Amazon Ergo 1.0",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AmazonNova2LiteV1 {
             model_name: "amazon/nova-2-lite-v1",
             constructor_name: amazon_nova_2_lite_v1,
@@ -986,7 +992,7 @@ model_capabilities! {
             model_name: "bytedance/doubao-seed-character",
             constructor_name: bytedance_doubao_seed_character,
             display_name: "Doubao Seed Character",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Celeris1 {
             model_name: "celeris-1",
@@ -1736,7 +1742,7 @@ model_capabilities! {
             model_name: "heabsy/qwen3.8-27b-uncensored-fast",
             constructor_name: heabsy_qwen3_8_27b_uncensored_fast,
             display_name: "Qwen 3.8 27B Uncensored Fast by Heabsy",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         HemmingwayHemmingway1 {
             model_name: "hemmingway/hemmingway-1",
@@ -1970,7 +1976,7 @@ model_capabilities! {
             model_name: "lyber/deepseek-v4.1-flash-1017-abliterated",
             constructor_name: lyber_deepseek_v4_1_flash_1017_abliterated,
             display_name: "DeepSeek V4.1 Flash 1017 Abliterated (Lyber)",
-            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         LyberKimiK31ProAbliterated {
             model_name: "lyber/kimi-k3.1-pro-abliterated",
@@ -3514,6 +3520,18 @@ model_capabilities! {
             display_name: "Qwen3.8 Omni Flash",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        QwenQwen435bA3b {
+            model_name: "qwen/qwen4-35b-a3b",
+            constructor_name: qwen_qwen4_35b_a3b,
+            display_name: "Qwen4 35B A3B",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        QwenQwen435bA3bUncensored {
+            model_name: "qwen/qwen4-35b-a3b-uncensored",
+            constructor_name: qwen_qwen4_35b_a3b_uncensored,
+            display_name: "Qwen4 35B A3B Uncensored",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         QwenQwen4Max {
             model_name: "qwen/qwen4-max",
             constructor_name: qwen_qwen4_max,
@@ -3644,6 +3662,12 @@ model_capabilities! {
             model_name: "stepfun/step-3.7-flash:thinking",
             constructor_name: stepfun_step_3_7_flash_thinking,
             display_name: "Step 3.7 Flash Thinking",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        StepfunStep5 {
+            model_name: "stepfun/step-5",
+            constructor_name: stepfun_step_5,
+            display_name: "Step 5",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         StepfunStep5Preview {
@@ -4179,6 +4203,18 @@ model_capabilities! {
             constructor_name: z_ai_glm_5_3_thinking,
             display_name: "GLM 5.3 Thinking",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ZAiGlm54 {
+            model_name: "z-ai/glm-5.4",
+            constructor_name: z_ai_glm_5_4,
+            display_name: "GLM 5.4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        ZAiGlm54Thinking {
+            model_name: "z-ai/glm-5.4:thinking",
+            constructor_name: z_ai_glm_5_4_thinking,
+            display_name: "GLM 5.4 Thinking",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         ZAiGlm5Thinking {
             model_name: "z-ai/glm-5:thinking",

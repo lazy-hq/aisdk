@@ -478,6 +478,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekDeepseekV41Flash1017Tee {
+            model_name: "deepseek/deepseek-v4.1-flash-1017:tee",
+            constructor_name: deepseek_deepseek_v4_1_flash_1017_tee,
+            display_name: "DeepSeek V4.1 Flash 1017 (TEE)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DotsStudioDots3NotePreviewFree {
             model_name: "dots-studio/dots-3-note-preview:free",
             constructor_name: dots_studio_dots_3_note_preview_free,
@@ -1155,6 +1161,12 @@ model_capabilities! {
             constructor_name: minimax_minimax_m3_1_flash,
             display_name: "MiniMax-M3.1-Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        MinimaxMinimaxM4 {
+            model_name: "minimax/minimax-m4",
+            constructor_name: minimax_minimax_m4,
+            display_name: "MiniMax-M4",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MistralaiCodestral2508 {
             model_name: "mistralai/codestral-2508",
@@ -2440,6 +2452,12 @@ model_capabilities! {
             display_name: "Flint (free)",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        RecursiveFlintV11Free {
+            model_name: "recursive/flint-v1.1:free",
+            constructor_name: recursive_flint_v1_1_free,
+            display_name: "Flint 1.1 (free)",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ReflectionBeam10501bA23b {
             model_name: "reflection/beam-1.0-501b-a23b",
             constructor_name: reflection_beam_1_0_501b_a23b,
@@ -2974,6 +2992,12 @@ model_capabilities! {
             display_name: "GLM-5.3-Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        ZAiGlm53FlashTee {
+            model_name: "z-ai/glm-5.3-flash:tee",
+            constructor_name: z_ai_glm_5_3_flash_tee,
+            display_name: "GLM 5.3 Flash (TEE)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         ZAiGlm53Flashx {
             model_name: "z-ai/glm-5.3-flashx",
             constructor_name: z_ai_glm_5_3_flashx,
@@ -3032,6 +3056,12 @@ model_capabilities! {
             model_name: "~deepseek/deepseek-flash-latest",
             constructor_name: deepseek_deepseek_flash_latest,
             display_name: "DeepSeek Flash Latest",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        DeepseekDeepseekFlashLatestTee {
+            model_name: "~deepseek/deepseek-flash-latest:tee",
+            constructor_name: deepseek_deepseek_flash_latest_tee,
+            display_name: "DeepSeek Flash Latest (TEE)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DeepseekDeepseekProLatest {
@@ -3134,6 +3164,12 @@ model_capabilities! {
             model_name: "~z-ai/glm-flash-latest",
             constructor_name: z_ai_glm_flash_latest,
             display_name: "GLM Flash Latest",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        ZAiGlmFlashLatestTee {
+            model_name: "~z-ai/glm-flash-latest:tee",
+            constructor_name: z_ai_glm_flash_latest_tee,
+            display_name: "GLM Flash Latest (TEE)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         ZAiGlmLatest {
