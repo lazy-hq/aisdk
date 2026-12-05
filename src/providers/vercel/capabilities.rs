@@ -2704,6 +2704,12 @@ model_capabilities! {
             display_name: "Glyph Cluster",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        StealthTinselAlpha {
+            model_name: "stealth/tinsel-alpha",
+            constructor_name: stealth_tinsel_alpha,
+            display_name: "Tinsel Alpha",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         StepfunStep37Flash {
             model_name: "stepfun/step-3.7-flash",
             constructor_name: stepfun_step_3_7_flash,

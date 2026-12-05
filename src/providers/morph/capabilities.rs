@@ -76,6 +76,12 @@ model_capabilities! {
             display_name: "Kimi K3.1 Pro",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MorphQwen435bA3b {
+            model_name: "morph-qwen4-35b-a3b",
+            constructor_name: morph_qwen4_35b_a3b,
+            display_name: "Qwen4 35B-A3B",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MorphV3Fast {
             model_name: "morph-v3-fast",
             constructor_name: morph_v3_fast,
