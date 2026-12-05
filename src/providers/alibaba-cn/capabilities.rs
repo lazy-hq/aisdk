@@ -46,6 +46,12 @@ model_capabilities! {
             display_name: "GLM-5.3-Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        ZhipuGlm54 {
+            model_name: "ZHIPU/GLM-5.4",
+            constructor_name: zhipu_glm_5_4,
+            display_name: "GLM-5.4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         AntdigitalLing31Flash {
             model_name: "antdigital/Ling-3.1-flash",
             constructor_name: antdigital_ling_3_1_flash,
@@ -597,6 +603,12 @@ model_capabilities! {
             constructor_name: qwen3_8_omni_flash,
             display_name: "Qwen3.8 Omni Flash",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        Qwen435bA3b {
+            model_name: "qwen4-35b-a3b",
+            constructor_name: qwen4_35b_a3b,
+            display_name: "Qwen4 35B-A3B",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         Qwen4Max {
             model_name: "qwen4-max",

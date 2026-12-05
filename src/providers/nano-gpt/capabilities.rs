@@ -346,6 +346,24 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash TEE",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        TeeDeepseekV41Flash1017 {
+            model_name: "TEE/deepseek-v4.1-flash-1017",
+            constructor_name: tee_deepseek_v4_1_flash_1017,
+            display_name: "DeepSeek V4.1 Flash 1017 TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        TeeDeepseekV41Flash1017Uncensored {
+            model_name: "TEE/deepseek-v4.1-flash-1017-uncensored",
+            constructor_name: tee_deepseek_v4_1_flash_1017_uncensored,
+            display_name: "DeepSeek V4.1 Flash 1017 Uncensored TEE",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        TeeErgo10 {
+            model_name: "TEE/ergo-1.0",
+            constructor_name: tee_ergo_1_0,
+            display_name: "Amazon Ergo 1.0 TEE",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         TeeGemma426bA4bUncensored {
             model_name: "TEE/gemma-4-26b-a4b-uncensored",
             constructor_name: tee_gemma_4_26b_a4b_uncensored,
@@ -922,11 +940,29 @@ model_capabilities! {
             display_name: "Trinity Large Thinking",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ArnictSillyingBeta {
+            model_name: "arnict/sillying-beta",
+            constructor_name: arnict_sillying_beta,
+            display_name: "Sillying Beta",
+            capabilities: [TextInputSupport, TextOutputSupport]
+        },
+        ArnictSillyingBetaThinking {
+            model_name: "arnict/sillying-beta:thinking",
+            constructor_name: arnict_sillying_beta_thinking,
+            display_name: "Sillying Beta Thinking",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport]
+        },
         Asi1Mini {
             model_name: "asi1-mini",
             constructor_name: asi1_mini,
             display_name: "ASI1 Mini",
             capabilities: [TextInputSupport, TextOutputSupport]
+        },
+        AstoriasKimiK31ProUncensored {
+            model_name: "astorias/kimi-k3.1-pro-uncensored",
+            constructor_name: astorias_kimi_k3_1_pro_uncensored,
+            display_name: "Kimi K3.1 Pro Uncensored (Astorias)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AutoModel {
             model_name: "auto-model",
@@ -1876,6 +1912,12 @@ model_capabilities! {
             display_name: "Ling 3.1 Flash",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        InclusionaiLing32Air {
+            model_name: "inclusionai/ling-3.2-air",
+            constructor_name: inclusionai_ling_3_2_air,
+            display_name: "Ling 3.2 Air",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         InclusionaiLing32Flash {
             model_name: "inclusionai/ling-3.2-flash",
             constructor_name: inclusionai_ling_3_2_flash,
@@ -1982,6 +2024,12 @@ model_capabilities! {
             model_name: "lyber/kimi-k3.1-pro-abliterated",
             constructor_name: lyber_kimi_k3_1_pro_abliterated,
             display_name: "Kimi K3.1 Pro Abliterated (Lyber)",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        LyberLing31FlashAbliterated {
+            model_name: "lyber/ling-3.1-flash-abliterated",
+            constructor_name: lyber_ling_3_1_flash_abliterated,
+            display_name: "Ling 3.1 Flash Uncensored (Lyber)",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MeganovaAiMantaFlash10 {
@@ -2175,6 +2223,12 @@ model_capabilities! {
             constructor_name: minimax_minimax_m3_thinking,
             display_name: "MiniMax M3 Thinking",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MinimaxMinimaxM4 {
+            model_name: "minimax/minimax-m4",
+            constructor_name: minimax_minimax_m4,
+            display_name: "MiniMax M4",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MistralCodeAgentLatest {
             model_name: "mistral-code-agent-latest",
@@ -3524,6 +3578,12 @@ model_capabilities! {
             model_name: "qwen/qwen4-35b-a3b",
             constructor_name: qwen_qwen4_35b_a3b,
             display_name: "Qwen4 35B A3B",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        QwenQwen435bA3bAbliterated {
+            model_name: "qwen/qwen4-35b-a3b-abliterated",
+            constructor_name: qwen_qwen4_35b_a3b_abliterated,
+            display_name: "Qwen4 35B A3B Abliterated",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         QwenQwen435bA3bUncensored {

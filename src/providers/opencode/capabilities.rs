@@ -646,11 +646,23 @@ model_capabilities! {
             display_name: "Seaglass Alpha Free",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        SubqSavant14Free {
+            model_name: "subq-savant-1.4-free",
+            constructor_name: subq_savant_1_4_free,
+            display_name: "SubQ Savant 1.4 Free",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         TidepoolAlphaFree {
             model_name: "tidepool-alpha-free",
             constructor_name: tidepool_alpha_free,
             display_name: "Tidepool Alpha Free",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        TinselAlphaFree {
+            model_name: "tinsel-alpha-free",
+            constructor_name: tinsel_alpha_free,
+            display_name: "Tinsel Alpha Free",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
     }
 }

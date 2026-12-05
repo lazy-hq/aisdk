@@ -2428,6 +2428,12 @@ model_capabilities! {
             display_name: "Qwen3.8 Omni Flash",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        QwenQwen435bA3b {
+            model_name: "qwen/qwen4-35b-a3b",
+            constructor_name: qwen_qwen4_35b_a3b,
+            display_name: "Qwen4 35B-A3B",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         QwenQwen4Max {
             model_name: "qwen/qwen4-max",
             constructor_name: qwen_qwen4_max,
@@ -2576,6 +2582,12 @@ model_capabilities! {
             model_name: "stealth/crouton-alpha",
             constructor_name: stealth_crouton_alpha,
             display_name: "Crouton Alpha",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        StealthTinselAlpha {
+            model_name: "stealth/tinsel-alpha",
+            constructor_name: stealth_tinsel_alpha,
+            display_name: "Tinsel Alpha",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         StepfunStep35Flash {

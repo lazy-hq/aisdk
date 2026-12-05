@@ -280,6 +280,12 @@ model_capabilities! {
             display_name: "GLM 5.3 Flash Flex",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AccountsFireworksRoutersGlm5p3FlashUs {
+            model_name: "accounts/fireworks/routers/glm-5p3-flash-us",
+            constructor_name: accounts_fireworks_routers_glm_5p3_flash_us,
+            display_name: "GLM 5.3 Flash (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AccountsFireworksRoutersGlm5p3Flex {
             model_name: "accounts/fireworks/routers/glm-5p3-flex",
             constructor_name: accounts_fireworks_routers_glm_5p3_flex,
