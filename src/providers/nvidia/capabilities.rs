@@ -652,6 +652,12 @@ model_capabilities! {
             display_name: "Step 5 Preview",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ThinkingmachinesInkling2Small {
+            model_name: "thinkingmachines/inkling-2-small",
+            constructor_name: thinkingmachines_inkling_2_small,
+            display_name: "Inkling 2 Small",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ZAiGlm53Flash {
             model_name: "z-ai/glm-5.3-flash",
             constructor_name: z_ai_glm_5_3_flash,

@@ -190,6 +190,12 @@ model_capabilities! {
             display_name: "Ripple 65B Preview",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        StepfunAiStep5 {
+            model_name: "stepfun-ai/Step-5",
+            constructor_name: stepfun_ai_step_5,
+            display_name: "Step 5",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         TencentHy4 {
             model_name: "tencent/Hy4",
             constructor_name: tencent_hy4,
