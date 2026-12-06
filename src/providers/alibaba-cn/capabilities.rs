@@ -40,10 +40,28 @@ model_capabilities! {
             display_name: "MiniMax-M3.1-Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        MinimaxMinimaxM4 {
+            model_name: "MiniMax/MiniMax-M4",
+            constructor_name: minimax_minimax_m4,
+            display_name: "MiniMax-M4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ZhipuGlm53 {
+            model_name: "ZHIPU/GLM-5.3",
+            constructor_name: zhipu_glm_5_3,
+            display_name: "GLM-5.3",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ZhipuGlm53Flash {
             model_name: "ZHIPU/GLM-5.3-Flash",
             constructor_name: zhipu_glm_5_3_flash,
             display_name: "GLM-5.3-Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        ZhipuGlm53Flashx {
+            model_name: "ZHIPU/GLM-5.3-FlashX",
+            constructor_name: zhipu_glm_5_3_flashx,
+            display_name: "GLM-5.3-FlashX",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         ZhipuGlm54 {
@@ -218,6 +236,18 @@ model_capabilities! {
             model_name: "kimi/kimi-k2.5",
             constructor_name: kimi_kimi_k2_5,
             display_name: "kimi/kimi-k2.5",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        KimiKimiK3 {
+            model_name: "kimi/kimi-k3",
+            constructor_name: kimi_kimi_k3,
+            display_name: "Kimi K3",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        KimiKimiK31Pro {
+            model_name: "kimi/kimi-k3.1-pro",
+            constructor_name: kimi_kimi_k3_1_pro,
+            display_name: "Kimi K3.1 Pro",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         KimiKimiK31ProHighspeed {
@@ -656,6 +686,12 @@ model_capabilities! {
             model_name: "stepfun/step-3.7-flash",
             constructor_name: stepfun_step_3_7_flash,
             display_name: "Step 3.7 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        StepfunStep5 {
+            model_name: "stepfun/step-5",
+            constructor_name: stepfun_step_5,
+            display_name: "Step 5",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         TongyiIntentDetectV3 {

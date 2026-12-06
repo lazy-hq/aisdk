@@ -202,6 +202,12 @@ model_capabilities! {
             display_name: "Qwen3Guard Gen 0.6B",
             capabilities: [TextInputSupport, TextOutputSupport]
         },
+        QwenQwen435bA3bTee {
+            model_name: "Qwen/Qwen4-35B-A3B-TEE",
+            constructor_name: qwen_qwen4_35b_a3b_tee,
+            display_name: "Qwen4 35B A3B TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         QwenQwen4Max {
             model_name: "Qwen/Qwen4-Max",
             constructor_name: qwen_qwen4_max,
@@ -322,6 +328,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017 TEE",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        GoogleGemma426bA4bItTee {
+            model_name: "google/gemma-4-26B-A4B-it-TEE",
+            constructor_name: google_gemma_4_26b_a4b_it_tee,
+            display_name: "Gemma 4 26B A4B IT TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         GoogleGemma431bTurboTee {
             model_name: "google/gemma-4-31B-turbo-TEE",
             constructor_name: google_gemma_4_31b_turbo_tee,
@@ -410,6 +422,12 @@ model_capabilities! {
             model_name: "tencent/Hy4",
             constructor_name: tencent_hy4,
             display_name: "Hy4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ThinkingmachinesInkling2MiniTee {
+            model_name: "thinkingmachines/Inkling-2-Mini-TEE",
+            constructor_name: thinkingmachines_inkling_2_mini_tee,
+            display_name: "Inkling 2 Mini TEE",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         TngtechDeepseekR1tChimera {

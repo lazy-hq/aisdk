@@ -964,6 +964,12 @@ model_capabilities! {
             display_name: "Kimi K3.1 Pro Uncensored (Astorias)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AstoriasKimiK31ProUncensoredNonZdr {
+            model_name: "astorias/kimi-k3.1-pro-uncensored:non-zdr",
+            constructor_name: astorias_kimi_k3_1_pro_uncensored_non_zdr,
+            display_name: "Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AutoModel {
             model_name: "auto-model",
             constructor_name: auto_model,
@@ -2954,6 +2960,12 @@ model_capabilities! {
             model_name: "openai/o3-pro-2025-06-10",
             constructor_name: openai_o3_pro_2025_06_10,
             display_name: "OpenAI o3-pro (2025-06-10)",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        OrcaOrcacyberErgo10 {
+            model_name: "orca/orcacyber-ergo-1.0",
+            constructor_name: orca_orcacyber_ergo_1_0,
+            display_name: "OrcaCyber Ergo 1.0",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         OrcaOrcacyberFlash10 {
