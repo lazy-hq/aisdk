@@ -664,6 +664,18 @@ model_capabilities! {
             display_name: "nvidia-nemotron-3-nano-30b-a3b",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        OrionPlus {
+            model_name: "orion-plus",
+            constructor_name: orion_plus,
+            display_name: "Orion Plus",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        OrionPro {
+            model_name: "orion-pro",
+            constructor_name: orion_pro,
+            display_name: "Orion Pro",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         PixtralLarge2502 {
             model_name: "pixtral-large-2502",
             constructor_name: pixtral_large_2502,

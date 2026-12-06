@@ -292,6 +292,12 @@ model_capabilities! {
             display_name: "Qwen3.8 Flash Next",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        QwenQwen435bA3b {
+            model_name: "Qwen/Qwen4-35B-A3B",
+            constructor_name: qwen_qwen4_35b_a3b,
+            display_name: "Qwen4 35B-A3B",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         RadixarkDaisyrose27b {
             model_name: "RadixArk/DaisyRose-27B",
             constructor_name: radixark_daisyrose_27b,

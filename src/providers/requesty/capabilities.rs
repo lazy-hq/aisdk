@@ -400,6 +400,18 @@ model_capabilities! {
             display_name: "devstral-latest@eu",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        Ergo10 {
+            model_name: "ergo-1.0",
+            constructor_name: ergo_1_0,
+            display_name: "Ergo 1.0",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Ergo10Us {
+            model_name: "ergo-1.0@us",
+            constructor_name: ergo_1_0_us,
+            display_name: "Ergo 1.0 (US)",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         FuguUltra {
             model_name: "fugu-ultra",
             constructor_name: fugu_ultra,
@@ -645,6 +657,18 @@ model_capabilities! {
             constructor_name: glm_5_3_us,
             display_name: "GLM-5.3 (US)",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Glm54 {
+            model_name: "glm-5.4",
+            constructor_name: glm_5_4,
+            display_name: "GLM-5.4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        Glm54Eu {
+            model_name: "glm-5.4@eu",
+            constructor_name: glm_5_4_eu,
+            display_name: "GLM-5.4 (EU)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         GoogleGemini25Flash {
             model_name: "google/gemini-2.5-flash",

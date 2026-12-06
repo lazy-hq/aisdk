@@ -562,6 +562,12 @@ model_capabilities! {
             display_name: "GLM 5.2 TEE H200",
             capabilities: [TextInputSupport, TextOutputSupport]
         },
+        ZaiOrgGlm52W4afp8Tee {
+            model_name: "zai-org/GLM-5.2-W4AFP8-TEE",
+            constructor_name: zai_org_glm_5_2_w4afp8_tee,
+            display_name: "GLM 5.2 W4AFP8 TEE",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ZaiOrgGlm53 {
             model_name: "zai-org/GLM-5.3",
             constructor_name: zai_org_glm_5_3,
