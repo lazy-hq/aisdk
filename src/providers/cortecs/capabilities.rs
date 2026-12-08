@@ -784,6 +784,12 @@ model_capabilities! {
             display_name: "qwen3guard-gen-8b",
             capabilities: [TextInputSupport, TextOutputSupport]
         },
+        Qwen435bA3b {
+            model_name: "qwen4-35b-a3b",
+            constructor_name: qwen4_35b_a3b,
+            display_name: "Qwen4 35B-A3B",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         VoxtralSmall2507 {
             model_name: "voxtral-small-2507",
             constructor_name: voxtral_small_2507,

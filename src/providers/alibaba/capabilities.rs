@@ -40,6 +40,12 @@ model_capabilities! {
             display_name: "GLM-5.3 Prime",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        Glm54 {
+            model_name: "glm-5.4",
+            constructor_name: glm_5_4,
+            display_name: "GLM-5.4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         KimiK3 {
             model_name: "kimi-k3",
             constructor_name: kimi_k3,
