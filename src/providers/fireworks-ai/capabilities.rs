@@ -238,6 +238,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017 Flex",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AccountsFireworksRoutersDeepseekV4p1Flash1017FlexSpot {
+            model_name: "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot",
+            constructor_name: accounts_fireworks_routers_deepseek_v4p1_flash_1017_flex_spot,
+            display_name: "DeepSeek V4.1 Flash 1017 Flex Spot",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AccountsFireworksRoutersDeepseekV4p1Flash1017Spot {
             model_name: "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot",
             constructor_name: accounts_fireworks_routers_deepseek_v4p1_flash_1017_spot,
@@ -256,6 +262,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017 (US)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AccountsFireworksRoutersDeepseekV4p1Flash1017UsSpot {
+            model_name: "accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot",
+            constructor_name: accounts_fireworks_routers_deepseek_v4p1_flash_1017_us_spot,
+            display_name: "DeepSeek V4.1 Flash 1017 Spot (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AccountsFireworksRoutersDeepseekV4p1FlashSpot {
             model_name: "accounts/fireworks/routers/deepseek-v4p1-flash-spot",
             constructor_name: accounts_fireworks_routers_deepseek_v4p1_flash_spot,
@@ -266,6 +278,18 @@ model_capabilities! {
             model_name: "accounts/fireworks/routers/deepseek-v4p1-flash-us",
             constructor_name: accounts_fireworks_routers_deepseek_v4p1_flash_us,
             display_name: "DeepSeek V4.1 Flash (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersDeepseekV4p1FlashUsSpot {
+            model_name: "accounts/fireworks/routers/deepseek-v4p1-flash-us-spot",
+            constructor_name: accounts_fireworks_routers_deepseek_v4p1_flash_us_spot,
+            display_name: "DeepSeek V4.1 Flash Spot (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersEmber1Spot {
+            model_name: "accounts/fireworks/routers/ember-1-spot",
+            constructor_name: accounts_fireworks_routers_ember_1_spot,
+            display_name: "Ember-1 Spot",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AccountsFireworksRoutersGlm5p3Fast {
@@ -280,16 +304,40 @@ model_capabilities! {
             display_name: "GLM 5.3 Flash Flex",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AccountsFireworksRoutersGlm5p3FlashFlexSpot {
+            model_name: "accounts/fireworks/routers/glm-5p3-flash-flex-spot",
+            constructor_name: accounts_fireworks_routers_glm_5p3_flash_flex_spot,
+            display_name: "GLM 5.3 Flash Flex Spot",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersGlm5p3FlashSpot {
+            model_name: "accounts/fireworks/routers/glm-5p3-flash-spot",
+            constructor_name: accounts_fireworks_routers_glm_5p3_flash_spot,
+            display_name: "GLM 5.3 Flash Spot",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AccountsFireworksRoutersGlm5p3FlashUs {
             model_name: "accounts/fireworks/routers/glm-5p3-flash-us",
             constructor_name: accounts_fireworks_routers_glm_5p3_flash_us,
             display_name: "GLM 5.3 Flash (US)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AccountsFireworksRoutersGlm5p3FlashUsSpot {
+            model_name: "accounts/fireworks/routers/glm-5p3-flash-us-spot",
+            constructor_name: accounts_fireworks_routers_glm_5p3_flash_us_spot,
+            display_name: "GLM 5.3 Flash Spot (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AccountsFireworksRoutersGlm5p3Flex {
             model_name: "accounts/fireworks/routers/glm-5p3-flex",
             constructor_name: accounts_fireworks_routers_glm_5p3_flex,
             display_name: "GLM 5.3 Flex",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersGlm5p3FlexSpot {
+            model_name: "accounts/fireworks/routers/glm-5p3-flex-spot",
+            constructor_name: accounts_fireworks_routers_glm_5p3_flex_spot,
+            display_name: "GLM 5.3 Flex Spot",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AccountsFireworksRoutersGlm5p3Spot {
@@ -302,6 +350,12 @@ model_capabilities! {
             model_name: "accounts/fireworks/routers/glm-5p3-us",
             constructor_name: accounts_fireworks_routers_glm_5p3_us,
             display_name: "GLM 5.3 (US)",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersGlm5p3UsSpot {
+            model_name: "accounts/fireworks/routers/glm-5p3-us-spot",
+            constructor_name: accounts_fireworks_routers_glm_5p3_us_spot,
+            display_name: "GLM 5.3 Spot (US)",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AccountsFireworksRoutersGlmFastLatest {
@@ -321,6 +375,18 @@ model_capabilities! {
             constructor_name: accounts_fireworks_routers_glm_latest,
             display_name: "GLM Latest",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersHy4FlashSpot {
+            model_name: "accounts/fireworks/routers/hy4-flash-spot",
+            constructor_name: accounts_fireworks_routers_hy4_flash_spot,
+            display_name: "Hy4 flash Spot",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersInkling2MiniSpot {
+            model_name: "accounts/fireworks/routers/inkling-2-mini-spot",
+            constructor_name: accounts_fireworks_routers_inkling_2_mini_spot,
+            display_name: "Inkling 2 Mini Spot",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AccountsFireworksRoutersKimiFastLatest {
             model_name: "accounts/fireworks/routers/kimi-fast-latest",
@@ -346,6 +412,18 @@ model_capabilities! {
             display_name: "Kimi K3 (US)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AccountsFireworksRoutersKimiK3UsSpot {
+            model_name: "accounts/fireworks/routers/kimi-k3-us-spot",
+            constructor_name: accounts_fireworks_routers_kimi_k3_us_spot,
+            display_name: "Kimi K3 Spot (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersKimiK3p1ProSpot {
+            model_name: "accounts/fireworks/routers/kimi-k3p1-pro-spot",
+            constructor_name: accounts_fireworks_routers_kimi_k3p1_pro_spot,
+            display_name: "Kimi K3.1 Pro Spot",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AccountsFireworksRoutersKimiK3p1ProUltrafast {
             model_name: "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
             constructor_name: accounts_fireworks_routers_kimi_k3p1_pro_ultrafast,
@@ -356,6 +434,12 @@ model_capabilities! {
             model_name: "accounts/fireworks/routers/kimi-k3p1-pro-us",
             constructor_name: accounts_fireworks_routers_kimi_k3p1_pro_us,
             display_name: "Kimi K3.1 Pro (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersKimiK3p1ProUsSpot {
+            model_name: "accounts/fireworks/routers/kimi-k3p1-pro-us-spot",
+            constructor_name: accounts_fireworks_routers_kimi_k3p1_pro_us_spot,
+            display_name: "Kimi K3.1 Pro Spot (US)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AccountsFireworksRoutersKimiLatest {
@@ -370,10 +454,22 @@ model_capabilities! {
             display_name: "MiniMax Latest",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AccountsFireworksRoutersMuseSparkOpenSpot {
+            model_name: "accounts/fireworks/routers/muse-spark-open-spot",
+            constructor_name: accounts_fireworks_routers_muse_spark_open_spot,
+            display_name: "Muse Spark Open Spot",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AccountsFireworksRoutersQwenMaxLatest {
             model_name: "accounts/fireworks/routers/qwen-max-latest",
             constructor_name: accounts_fireworks_routers_qwen_max_latest,
             display_name: "Qwen Max Latest (Qwen3.8 Max)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersQwen4MaxSpot {
+            model_name: "accounts/fireworks/routers/qwen4-max-spot",
+            constructor_name: accounts_fireworks_routers_qwen4_max_spot,
+            display_name: "Qwen4 Max Spot",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
     }

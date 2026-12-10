@@ -16,6 +16,12 @@ model_capabilities! {
             display_name: "solar-mini",
             capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        SolarMini45 {
+            model_name: "solar-mini-4-5",
+            constructor_name: solar_mini_4_5,
+            display_name: "Solar Mini 4.5",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         SolarMini4 {
             model_name: "solar-mini4",
             constructor_name: solar_mini4,

@@ -658,6 +658,12 @@ model_capabilities! {
             display_name: "GLM-5.3 (Global)",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        GlobalZaiGlm54 {
+            model_name: "global.zai.glm-5.4",
+            constructor_name: global_zai_glm_5_4,
+            display_name: "GLM-5.4 (Global)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         GoogleGemma312bIt {
             model_name: "google.gemma-3-12b-it",
             constructor_name: google_gemma_3_12b_it,
@@ -788,6 +794,12 @@ model_capabilities! {
             model_name: "jp.anthropic.claude-sonnet-5",
             constructor_name: jp_anthropic_claude_sonnet_5,
             display_name: "Claude Sonnet 5 (JP)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        JpAnthropicClaudeSonnet55 {
+            model_name: "jp.anthropic.claude-sonnet-5-5",
+            constructor_name: jp_anthropic_claude_sonnet_5_5,
+            display_name: "Claude Sonnet 5.5 (JP)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MetaLlama3170bInstructV10 {
@@ -1264,6 +1276,18 @@ model_capabilities! {
             display_name: "Kimi K3.1 Pro Highspeed (US)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        UsOpenaiGpt54 {
+            model_name: "us.openai.gpt-5.4",
+            constructor_name: us_openai_gpt_5_4,
+            display_name: "GPT-5.4 (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        UsOpenaiGpt55 {
+            model_name: "us.openai.gpt-5.5",
+            constructor_name: us_openai_gpt_5_5,
+            display_name: "GPT-5.5 (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         UsOpenaiGpt56Luna {
             model_name: "us.openai.gpt-5.6-luna",
             constructor_name: us_openai_gpt_5_6_luna,
@@ -1341,6 +1365,12 @@ model_capabilities! {
             constructor_name: us_zai_glm_5_3,
             display_name: "GLM-5.3 (US)",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        UsZaiGlm54 {
+            model_name: "us.zai.glm-5.4",
+            constructor_name: us_zai_glm_5_4,
+            display_name: "GLM-5.4 (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         WriterPalmyraVision7b {
             model_name: "writer.palmyra-vision-7b",
