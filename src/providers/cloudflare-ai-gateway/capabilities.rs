@@ -292,6 +292,12 @@ model_capabilities! {
             display_name: "Muse Ember",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        MetaMuseEmber11 {
+            model_name: "meta/muse-ember-1.1",
+            constructor_name: meta_muse_ember_1_1,
+            display_name: "Muse Ember 1.1",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         MetaMuseSpark11 {
             model_name: "meta/muse-spark-1.1",
             constructor_name: meta_muse_spark_1_1,

@@ -62,7 +62,7 @@ model_capabilities! {
             model_name: "meta-models/muse-spark-open",
             constructor_name: meta_models_muse_spark_open,
             display_name: "Muse Spark Open",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MoonshotaiKimiK2Instruct0905 {
             model_name: "moonshotai/Kimi-K2-Instruct-0905",
@@ -86,13 +86,13 @@ model_capabilities! {
             model_name: "moonshotai/Kimi-K3",
             constructor_name: moonshotai_kimi_k3,
             display_name: "Kimi K3",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MoonshotaiKimiK31Pro {
             model_name: "moonshotai/Kimi-K3.1-Pro",
             constructor_name: moonshotai_kimi_k3_1_pro,
             display_name: "Kimi K3.1 Pro",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         NvidiaNvidiaNemotron3Ultra550bA55b {
             model_name: "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
@@ -104,7 +104,7 @@ model_capabilities! {
             model_name: "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
             constructor_name: nvidia_nvidia_nemotron_3_5_super_vl_120b_a12b,
             display_name: "Nemotron 3.5 Super VL",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         OpenaiGptOss120b {
             model_name: "openai/gpt-oss-120b",
@@ -158,7 +158,7 @@ model_capabilities! {
             model_name: "zai-org/GLM-5.3-Flash",
             constructor_name: zai_org_glm_5_3_flash,
             display_name: "GLM 5.3 Flash",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         ZaiOrgGlm54 {
             model_name: "zai-org/GLM-5.4",

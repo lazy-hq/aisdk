@@ -622,6 +622,12 @@ model_capabilities! {
             display_name: "Mixtral 8x7B Instruct v0.1",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport]
         },
+        Nemotron35Lightning30bA3b {
+            model_name: "nemotron-3.5-lightning-30b-a3b",
+            constructor_name: nemotron_3_5_lightning_30b_a3b,
+            display_name: "Nemotron 3.5 Lightning 30B A3B",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Nemotron35SuperVl {
             model_name: "nemotron-3.5-super-vl",
             constructor_name: nemotron_3_5_super_vl,

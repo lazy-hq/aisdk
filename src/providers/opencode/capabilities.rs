@@ -10,6 +10,12 @@ use crate::providers::opencode::Opencode;
 model_capabilities! {
     provider: Opencode,
     models: {
+        AmazonErgo10 {
+            model_name: "amazon-ergo-1.0",
+            constructor_name: amazon_ergo_1_0,
+            display_name: "Amazon Ergo 1.0",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         BeamFree {
             model_name: "beam-free",
             constructor_name: beam_free,
@@ -154,11 +160,23 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash Free",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekV41FlashUltraFast {
+            model_name: "deepseek-v4.1-flash-ultra-fast",
+            constructor_name: deepseek_v4_1_flash_ultra_fast,
+            display_name: "DeepSeek V4.1 Flash Ultra Fast",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Flint40bFree {
             model_name: "flint-40b-free",
             constructor_name: flint_40b_free,
             display_name: "Flint 40B Free",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        FlintV11Free {
+            model_name: "flint-v1.1-free",
+            constructor_name: flint_v1_1_free,
+            display_name: "Flint 1.1 Free",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Gemini3Flash {
             model_name: "gemini-3-flash",
@@ -586,6 +604,12 @@ model_capabilities! {
             display_name: "Muse Ember 1.0",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        MuseEmber11Free {
+            model_name: "muse-ember-1.1-free",
+            constructor_name: muse_ember_1_1_free,
+            display_name: "Muse Ember 1.1 Free",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         MuseSpark12 {
             model_name: "muse-spark-1.2",
             constructor_name: muse_spark_1_2,
@@ -639,6 +663,12 @@ model_capabilities! {
             constructor_name: qwen3_8_max,
             display_name: "Qwen3.8 Max",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Qwen38OmniFlash {
+            model_name: "qwen3.8-omni-flash",
+            constructor_name: qwen3_8_omni_flash,
+            display_name: "Qwen3.8 Omni Flash",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         SeaglassAlphaFree {
             model_name: "seaglass-alpha-free",

@@ -76,6 +76,12 @@ model_capabilities! {
             display_name: "Ling 3.1 Flash",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AntdigitalLing32Air {
+            model_name: "antdigital/ling-3.2-air",
+            constructor_name: antdigital_ling_3_2_air,
+            display_name: "Ling 3.2 Air",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekR1 {
             model_name: "deepseek-r1",
             constructor_name: deepseek_r1,
@@ -195,6 +201,12 @@ model_capabilities! {
             constructor_name: glm_5_3_prime,
             display_name: "GLM-5.3 Prime",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Glm54 {
+            model_name: "glm-5.4",
+            constructor_name: glm_5_4,
+            display_name: "GLM-5.4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         KimiK2Thinking {
             model_name: "kimi-k2-thinking",
@@ -568,6 +580,18 @@ model_capabilities! {
             display_name: "Qwen3.5 Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        Qwen35OmniFlash {
+            model_name: "qwen3.5-omni-flash",
+            constructor_name: qwen3_5_omni_flash,
+            display_name: "Qwen3.5 Omni Flash",
+            capabilities: [AudioInputSupport, AudioOutputSupport, ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        Qwen35OmniPlus {
+            model_name: "qwen3.5-omni-plus",
+            constructor_name: qwen3_5_omni_plus,
+            display_name: "Qwen3.5 Omni Plus",
+            capabilities: [AudioInputSupport, AudioOutputSupport, ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         Qwen35Plus {
             model_name: "qwen3.5-plus",
             constructor_name: qwen3_5_plus,
@@ -699,6 +723,24 @@ model_capabilities! {
             constructor_name: tongyi_intent_detect_v3,
             display_name: "Tongyi Intent Detect V3",
             capabilities: [TextInputSupport, TextOutputSupport]
+        },
+        VanchinDeepseekV4Pro {
+            model_name: "vanchin/deepseek-v4-pro",
+            constructor_name: vanchin_deepseek_v4_pro,
+            display_name: "vanchin/deepseek-v4-pro",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VanchinDeepseekV4Pro0813 {
+            model_name: "vanchin/deepseek-v4-pro-0813",
+            constructor_name: vanchin_deepseek_v4_pro_0813,
+            display_name: "vanchin/deepseek-v4-pro-0813",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VanchinDeepseekV41Flash {
+            model_name: "vanchin/deepseek-v4.1-flash",
+            constructor_name: vanchin_deepseek_v4_1_flash,
+            display_name: "vanchin/deepseek-v4.1-flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         XiaomiMimoV26ProUltraspeed {
             model_name: "xiaomi/mimo-v2.6-pro-ultraspeed",

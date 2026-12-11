@@ -58,6 +58,12 @@ model_capabilities! {
             display_name: "Ergo 1.0",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AmazonErgo10Tee {
+            model_name: "amazon/ergo-1.0:tee",
+            constructor_name: amazon_ergo_1_0_tee,
+            display_name: "Amazon Ergo (TEE)",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AmazonNova2LiteV1 {
             model_name: "amazon/nova-2-lite-v1",
             constructor_name: amazon_nova_2_lite_v1,
@@ -219,6 +225,12 @@ model_capabilities! {
             constructor_name: arcee_ai_trinity_mini_free,
             display_name: "Trinity Mini",
             capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        BaiduErnie55FlashPreview {
+            model_name: "baidu/ernie-5.5-flash-preview",
+            constructor_name: baidu_ernie_5_5_flash_preview,
+            display_name: "ERNIE-5.5-Flash-Preview",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         BaiduErnie55FlashPreviewFree {
             model_name: "baidu/ernie-5.5-flash-preview:free",
@@ -700,6 +712,12 @@ model_capabilities! {
             display_name: "Nano Banana 2.1",
             capabilities: [ImageInputSupport, ImageOutputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        GoogleGeminiNanoBanana3 {
+            model_name: "google/gemini-nano-banana-3",
+            constructor_name: google_gemini_nano_banana_3,
+            display_name: "Nano Banana 3",
+            capabilities: [ImageInputSupport, ImageOutputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         GoogleGeminiOmni11Flash {
             model_name: "google/gemini-omni-1.1-flash",
             constructor_name: google_gemini_omni_1_1_flash,
@@ -790,6 +808,12 @@ model_capabilities! {
             display_name: "Gemma 4 26B A4B  (free)",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        GoogleGemma426bA4bItTee {
+            model_name: "google/gemma-4-26b-a4b-it:tee",
+            constructor_name: google_gemma_4_26b_a4b_it_tee,
+            display_name: "Gemma 4 26B A4B  (TEE)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         GoogleGemma431bIt {
             model_name: "google/gemma-4-31b-it",
             constructor_name: google_gemma_4_31b_it,
@@ -801,6 +825,12 @@ model_capabilities! {
             constructor_name: google_gemma_4_31b_it_free,
             display_name: "Gemma 4 31B (free)",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        GoogleGemma431bItTee {
+            model_name: "google/gemma-4-31b-it:tee",
+            constructor_name: google_gemma_4_31b_it_tee,
+            display_name: "Gemma 4 31B (TEE)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         GoogleLyria3ClipPreview {
             model_name: "google/lyria-3-clip-preview",
@@ -1052,6 +1082,12 @@ model_capabilities! {
             model_name: "meta/muse-ember",
             constructor_name: meta_muse_ember,
             display_name: "Muse Ember",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        MetaMuseEmber11Free {
+            model_name: "meta/muse-ember-1.1:free",
+            constructor_name: meta_muse_ember_1_1_free,
+            display_name: "Muse Ember 1.1 (free)",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MetaMuseGlimmer30b {
@@ -2320,6 +2356,12 @@ model_capabilities! {
             display_name: "Qwen3.5 27B",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        QwenQwen3527bTee {
+            model_name: "qwen/qwen3.5-27b:tee",
+            constructor_name: qwen_qwen3_5_27b_tee,
+            display_name: "Qwen3.5-27B (TEE)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         QwenQwen3535bA3b {
             model_name: "qwen/qwen3.5-35b-a3b",
             constructor_name: qwen_qwen3_5_35b_a3b,
@@ -2354,6 +2396,12 @@ model_capabilities! {
             model_name: "qwen/qwen3.6-27b",
             constructor_name: qwen_qwen3_6_27b,
             display_name: "Qwen3.6 27B",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        QwenQwen3627bTee {
+            model_name: "qwen/qwen3.6-27b:tee",
+            constructor_name: qwen_qwen3_6_27b_tee,
+            display_name: "Qwen3.6 27B (TEE)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         QwenQwen3635bA3b {
@@ -2404,6 +2452,12 @@ model_capabilities! {
             display_name: "Qwen3.8 27B",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        QwenQwen3827bTee {
+            model_name: "qwen/qwen3.8-27b:tee",
+            constructor_name: qwen_qwen3_8_27b_tee,
+            display_name: "Qwen3.8 27B (TEE)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         QwenQwen38Flash {
             model_name: "qwen/qwen3.8-flash",
             constructor_name: qwen_qwen3_8_flash,
@@ -2432,6 +2486,12 @@ model_capabilities! {
             model_name: "qwen/qwen4-35b-a3b",
             constructor_name: qwen_qwen4_35b_a3b,
             display_name: "Qwen4 35B-A3B",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        QwenQwen435bA3bTee {
+            model_name: "qwen/qwen4-35b-a3b:tee",
+            constructor_name: qwen_qwen4_35b_a3b_tee,
+            display_name: "Qwen4 35B A3B (TEE)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         QwenQwen4Max {
@@ -2696,6 +2756,12 @@ model_capabilities! {
             model_name: "thinkingmachines/inkling-2-mini",
             constructor_name: thinkingmachines_inkling_2_mini,
             display_name: "Inkling 2 Mini",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ThinkingmachinesInkling2MiniTee {
+            model_name: "thinkingmachines/inkling-2-mini:tee",
+            constructor_name: thinkingmachines_inkling_2_mini_tee,
+            display_name: "Inkling 2 Mini (TEE)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ThinkingmachinesInkling2Small {
@@ -2984,6 +3050,12 @@ model_capabilities! {
             model_name: "z-ai/glm-5.1",
             constructor_name: z_ai_glm_5_1,
             display_name: "GLM-5.1",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ZAiGlm51Tee {
+            model_name: "z-ai/glm-5.1:tee",
+            constructor_name: z_ai_glm_5_1_tee,
+            display_name: "GLM 5.1 (TEE)",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ZAiGlm52 {

@@ -218,7 +218,7 @@ model_capabilities! {
             model_name: "alibaba/qwen4-35b-a3b",
             constructor_name: alibaba_qwen4_35b_a3b,
             display_name: "Qwen 4 35B A3B",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AlibabaQwen4Max {
             model_name: "alibaba/qwen4-max",
@@ -1072,6 +1072,12 @@ model_capabilities! {
             display_name: "Gemini Nano Banana 2.1",
             capabilities: [ImageInputSupport, ImageOutputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport]
         },
+        GoogleGeminiNanoBanana3 {
+            model_name: "google/gemini-nano-banana-3",
+            constructor_name: google_gemini_nano_banana_3,
+            display_name: "Gemini Nano Banana 3",
+            capabilities: [ImageInputSupport, ImageOutputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport]
+        },
         GoogleGeminiOmni12Flash {
             model_name: "google/gemini-omni-1.2-flash",
             constructor_name: google_gemini_omni_1_2_flash,
@@ -1370,6 +1376,12 @@ model_capabilities! {
             model_name: "meta/muse-ember",
             constructor_name: meta_muse_ember,
             display_name: "Muse Ember",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MetaMuseEmber11 {
+            model_name: "meta/muse-ember-1.1",
+            constructor_name: meta_muse_ember_1_1,
+            display_name: "Muse Ember 1.1",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MetaMuseGlimmer30b {

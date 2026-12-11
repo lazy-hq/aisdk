@@ -40,6 +40,12 @@ model_capabilities! {
             display_name: "LFM2.5 24B A2B",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        LiquidaiLfm317b {
+            model_name: "LiquidAI/LFM3-1.7B",
+            constructor_name: liquidai_lfm3_1_7b,
+            display_name: "LFM3-1.7B",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MinimaxaiMinimaxM180k {
             model_name: "MiniMaxAI/MiniMax-M1-80k",
             constructor_name: minimaxai_minimax_m1_80k,
