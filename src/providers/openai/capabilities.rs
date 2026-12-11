@@ -304,6 +304,12 @@ model_capabilities! {
             display_name: "GPT-6.2 Sol Healthcare",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        Gpt63Astra {
+            model_name: "gpt-6.3-astra",
+            constructor_name: gpt_6_3_astra,
+            display_name: "GPT-6.3 Astra",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         GptDaybreakBlueLatest {
             model_name: "gpt-daybreak-blue-latest",
             constructor_name: gpt_daybreak_blue_latest,

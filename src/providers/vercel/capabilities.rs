@@ -1372,6 +1372,12 @@ model_capabilities! {
             display_name: "Llama-4-Scout-17B-16E-Instruct-FP8",
             capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MetaLlamaGuard412b {
+            model_name: "meta/llama-guard-4-12b",
+            constructor_name: meta_llama_guard_4_12b,
+            display_name: "Llama Guard 4 12B",
+            capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport]
+        },
         MetaMuseEmber {
             model_name: "meta/muse-ember",
             constructor_name: meta_muse_ember,

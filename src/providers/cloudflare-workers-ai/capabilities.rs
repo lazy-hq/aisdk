@@ -58,6 +58,12 @@ model_capabilities! {
             display_name: "Clairic Flash",
             capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport]
         },
+        CfCloudflareClef2 {
+            model_name: "@cf/cloudflare/clef-2",
+            constructor_name: cf_cloudflare_clef_2,
+            display_name: "Clef 2",
+            capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport]
+        },
         CfDailyCoPhonellmMiniAlpha2 {
             model_name: "@cf/daily-co/phonellm-mini-alpha-2",
             constructor_name: cf_daily_co_phonellm_mini_alpha_2,
