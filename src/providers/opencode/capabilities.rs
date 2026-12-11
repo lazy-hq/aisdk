@@ -454,6 +454,12 @@ model_capabilities! {
             display_name: "GPT-6.2 Sol",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        Gpt63Astra {
+            model_name: "gpt-6.3-astra",
+            constructor_name: gpt_6_3_astra,
+            display_name: "GPT-6.3 Astra",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Grok45 {
             model_name: "grok-4.5",
             constructor_name: grok_4_5,

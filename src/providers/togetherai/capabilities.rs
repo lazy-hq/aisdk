@@ -112,6 +112,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017 Fast",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekAiDeepseekV41Flash1017Spot {
+            model_name: "deepseek-ai/DeepSeek-V4.1-Flash-1017-spot",
+            constructor_name: deepseek_ai_deepseek_v4_1_flash_1017_spot,
+            display_name: "DeepSeek V4.1 Flash 1017 Spot",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ElorianLabsGlimpse10 {
             model_name: "elorian-labs/glimpse-1.0",
             constructor_name: elorian_labs_glimpse_1_0,
