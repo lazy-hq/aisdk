@@ -538,6 +538,12 @@ model_capabilities! {
             display_name: "GPT-6.2 Sol",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        OpenaiGpt63Astra {
+            model_name: "openai/gpt-6.3-astra",
+            constructor_name: openai_gpt_6_3_astra,
+            display_name: "GPT-6.3 Astra",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         OpenaiO1 {
             model_name: "openai/o1",
             constructor_name: openai_o1,

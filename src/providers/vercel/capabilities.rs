@@ -1372,6 +1372,12 @@ model_capabilities! {
             display_name: "Llama-4-Scout-17B-16E-Instruct-FP8",
             capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MetaLlamaGuard412b {
+            model_name: "meta/llama-guard-4-12b",
+            constructor_name: meta_llama_guard_4_12b,
+            display_name: "Llama Guard 4 12B",
+            capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport]
+        },
         MetaMuseEmber {
             model_name: "meta/muse-ember",
             constructor_name: meta_muse_ember,
@@ -2228,6 +2234,18 @@ model_capabilities! {
             model_name: "openai/gpt-6.2-sol-fast",
             constructor_name: openai_gpt_6_2_sol_fast,
             display_name: "GPT-6.2 Sol (Fast)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        OpenaiGpt63Astra {
+            model_name: "openai/gpt-6.3-astra",
+            constructor_name: openai_gpt_6_3_astra,
+            display_name: "GPT-6.3 Astra",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        OpenaiGpt63AstraFast {
+            model_name: "openai/gpt-6.3-astra-fast",
+            constructor_name: openai_gpt_6_3_astra_fast,
+            display_name: "GPT-6.3 Astra (Fast)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         OpenaiGptImage1Mini {

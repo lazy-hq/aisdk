@@ -10,6 +10,12 @@ use crate::providers::synthetic::Synthetic;
 model_capabilities! {
     provider: Synthetic,
     models: {
+        HfAmazonFmrErgo {
+            model_name: "hf:Amazon-FMR/Ergo",
+            constructor_name: hf_amazon_fmr_ergo,
+            display_name: "Amazon Ergo",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         HfMinimaxaiMinimaxM2 {
             model_name: "hf:MiniMaxAI/MiniMax-M2",
             constructor_name: hf_minimaxai_minimax_m2,

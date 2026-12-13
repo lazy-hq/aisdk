@@ -2950,6 +2950,12 @@ model_capabilities! {
             display_name: "GPT 6.2 Sol Pro",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        OpenaiGpt63Astra {
+            model_name: "openai/gpt-6.3-astra",
+            constructor_name: openai_gpt_6_3_astra,
+            display_name: "GPT 6.3 Astra",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         OpenaiGptAstraLatest {
             model_name: "openai/gpt-astra-latest",
             constructor_name: openai_gpt_astra_latest,

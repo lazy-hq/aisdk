@@ -1942,6 +1942,12 @@ model_capabilities! {
             display_name: "GPT-6.2 Sol Pro",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        OpenaiGpt63Astra {
+            model_name: "openai/gpt-6.3-astra",
+            constructor_name: openai_gpt_6_3_astra,
+            display_name: "GPT-6.3 Astra",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         OpenaiGptAudio {
             model_name: "openai/gpt-audio",
             constructor_name: openai_gpt_audio,
@@ -3206,7 +3212,7 @@ model_capabilities! {
             model_name: "~openai/gpt-astra-latest",
             constructor_name: openai_gpt_astra_latest,
             display_name: "GPT Astra Latest",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         OpenaiGptLunaLatest {
             model_name: "~openai/gpt-luna-latest",
