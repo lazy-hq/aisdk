@@ -640,6 +640,12 @@ model_capabilities! {
             display_name: "GPT-6.2 Sol (Global)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        GlobalOpenaiGpt63Astra {
+            model_name: "global.openai.gpt-6.3-astra",
+            constructor_name: global_openai_gpt_6_3_astra,
+            display_name: "GPT-6.3 Astra (Global)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         GlobalXaiGrok46 {
             model_name: "global.xai.grok-4.6",
             constructor_name: global_xai_grok_4_6,
@@ -1054,6 +1060,12 @@ model_capabilities! {
             display_name: "GPT-6.2 Sol",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        OpenaiGpt63Astra {
+            model_name: "openai.gpt-6.3-astra",
+            constructor_name: openai_gpt_6_3_astra,
+            display_name: "GPT-6.3 Astra",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         OpenaiGptOss120b {
             model_name: "openai.gpt-oss-120b",
             constructor_name: openai_gpt_oss_120b,
@@ -1346,6 +1358,12 @@ model_capabilities! {
             model_name: "us.openai.gpt-6.2-sol",
             constructor_name: us_openai_gpt_6_2_sol,
             display_name: "GPT-6.2 Sol (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        UsOpenaiGpt63Astra {
+            model_name: "us.openai.gpt-6.3-astra",
+            constructor_name: us_openai_gpt_6_3_astra,
+            display_name: "GPT-6.3 Astra (US)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         UsXaiGrok46 {

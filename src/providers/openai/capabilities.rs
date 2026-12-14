@@ -256,6 +256,12 @@ model_capabilities! {
             display_name: "GPT-6 Luna",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        Gpt6LunaHealthcare {
+            model_name: "gpt-6-luna-healthcare",
+            constructor_name: gpt_6_luna_healthcare,
+            display_name: "GPT-6 Luna Healthcare",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Gpt6Sol {
             model_name: "gpt-6-sol",
             constructor_name: gpt_6_sol,
@@ -278,6 +284,12 @@ model_capabilities! {
             model_name: "gpt-6.1-terra",
             constructor_name: gpt_6_1_terra,
             display_name: "GPT-6.1 Terra",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Gpt61TerraHealthcare {
+            model_name: "gpt-6.1-terra-healthcare",
+            constructor_name: gpt_6_1_terra_healthcare,
+            display_name: "GPT-6.1 Terra Healthcare",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Gpt62Astra {
@@ -303,6 +315,18 @@ model_capabilities! {
             constructor_name: gpt_6_2_sol_healthcare,
             display_name: "GPT-6.2 Sol Healthcare",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Gpt63Astra {
+            model_name: "gpt-6.3-astra",
+            constructor_name: gpt_6_3_astra,
+            display_name: "GPT-6.3 Astra",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Gpt63AstraHealthcare {
+            model_name: "gpt-6.3-astra-healthcare",
+            constructor_name: gpt_6_3_astra_healthcare,
+            display_name: "GPT-6.3 Astra Healthcare",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         GptDaybreakBlueLatest {
             model_name: "gpt-daybreak-blue-latest",
