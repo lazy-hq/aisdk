@@ -22,6 +22,24 @@ model_capabilities! {
             display_name: "UI-TARS 1.5 7B",
             capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport]
         },
+        CoherelabsC4aiCommandA032025 {
+            model_name: "CohereLabs/c4ai-command-a-03-2025",
+            constructor_name: coherelabs_c4ai_command_a_03_2025,
+            display_name: "Command A",
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        CoherelabsC4aiCommandRPlus082024 {
+            model_name: "CohereLabs/c4ai-command-r-plus-08-2024",
+            constructor_name: coherelabs_c4ai_command_r_plus_08_2024,
+            display_name: "Command R+",
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        CoherelabsC4aiCommandR7b122024 {
+            model_name: "CohereLabs/c4ai-command-r7b-12-2024",
+            constructor_name: coherelabs_c4ai_command_r7b_12_2024,
+            display_name: "Command R7B",
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         CoherelabsCommandAPlus052026Bf16 {
             model_name: "CohereLabs/command-a-plus-05-2026-bf16",
             constructor_name: coherelabs_command_a_plus_05_2026_bf16,
@@ -458,6 +476,12 @@ model_capabilities! {
             model_name: "deepseek-ai/DeepSeek-V4.1-Flash-1017",
             constructor_name: deepseek_ai_deepseek_v4_1_flash_1017,
             display_name: "DeepSeek V4.1 Flash 1017",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        DeepseekAiDeepseekV41Flash1214 {
+            model_name: "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            constructor_name: deepseek_ai_deepseek_v4_1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DphnDolphinMistral24bVeniceEdition {

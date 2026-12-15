@@ -226,6 +226,12 @@ model_capabilities! {
             display_name: "Coding Xiaomi MiMo-V2.5-Pro",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        CommandA032025 {
+            model_name: "command-a-03-2025",
+            constructor_name: command_a_03_2025,
+            display_name: "Command A",
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekV32 {
             model_name: "deepseek-v3.2",
             constructor_name: deepseek_v3_2,

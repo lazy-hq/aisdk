@@ -814,6 +814,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017 Ultrafast",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekDeepseekV41Flash1214 {
+            model_name: "deepseek/deepseek-v4.1-flash-1214",
+            constructor_name: deepseek_deepseek_v4_1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekDeepseekV41FlashFast {
             model_name: "deepseek/deepseek-v4.1-flash-fast",
             constructor_name: deepseek_deepseek_v4_1_flash_fast,
@@ -2564,7 +2570,7 @@ model_capabilities! {
             model_name: "reflection/beam-contributor",
             constructor_name: reflection_beam_contributor,
             display_name: "Beam 1.0 Contributor",
-            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ReflectionBeamFree {
             model_name: "reflection/beam-free",

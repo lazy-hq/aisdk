@@ -154,6 +154,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekV41FlashFast {
+            model_name: "deepseek-v4.1-flash-fast",
+            constructor_name: deepseek_v4_1_flash_fast,
+            display_name: "DeepSeek V4.1 Flash Fast",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekV41FlashFree {
             model_name: "deepseek-v4.1-flash-free",
             constructor_name: deepseek_v4_1_flash_free,

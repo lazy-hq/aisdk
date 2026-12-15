@@ -190,6 +190,18 @@ model_capabilities! {
             display_name: "Muse Spark Open",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AccountsFireworksModelsNemotron3UltraNvfp4 {
+            model_name: "accounts/fireworks/models/nemotron-3-ultra-nvfp4",
+            constructor_name: accounts_fireworks_models_nemotron_3_ultra_nvfp4,
+            display_name: "Nemotron 3 Ultra 550B A55B",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksModelsNemotronLightning3p530bA3b {
+            model_name: "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
+            constructor_name: accounts_fireworks_models_nemotron_lightning_3p5_30b_a3b,
+            display_name: "Nemotron 3.5 Lightning 30B A3B",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ModelsQwen3235bA22b {
             model_name: "accounts/fireworks/models/qwen3-235b-a22b",
             constructor_name: models_qwen3_235b_a22b,
@@ -459,6 +471,18 @@ model_capabilities! {
             constructor_name: accounts_fireworks_routers_muse_spark_open_spot,
             display_name: "Muse Spark Open Spot",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersNemotron3UltraNvfp4Spot {
+            model_name: "accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
+            constructor_name: accounts_fireworks_routers_nemotron_3_ultra_nvfp4_spot,
+            display_name: "Nemotron 3 Ultra 550B A55B Spot",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersNemotronLightning3p530bA3bSpot {
+            model_name: "accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot",
+            constructor_name: accounts_fireworks_routers_nemotron_lightning_3p5_30b_a3b_spot,
+            display_name: "Nemotron 3.5 Lightning 30B A3B Spot",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AccountsFireworksRoutersQwenMaxLatest {
             model_name: "accounts/fireworks/routers/qwen-max-latest",
