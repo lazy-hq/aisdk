@@ -44,7 +44,7 @@ model_capabilities! {
             model_name: "MiniMax/MiniMax-M4",
             constructor_name: minimax_minimax_m4,
             display_name: "MiniMax-M4",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         ZhipuGlm53 {
             model_name: "ZHIPU/GLM-5.3",

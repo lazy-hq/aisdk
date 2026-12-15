@@ -496,6 +496,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017 (TEE)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekDeepseekV41Flash1214 {
+            model_name: "deepseek/deepseek-v4.1-flash-1214",
+            constructor_name: deepseek_deepseek_v4_1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DotsStudioDots3NotePreviewFree {
             model_name: "dots-studio/dots-3-note-preview:free",
             constructor_name: dots_studio_dots_3_note_preview_free,
@@ -3105,6 +3111,12 @@ model_capabilities! {
             constructor_name: z_ai_glm_5_3_prime,
             display_name: "GLM 5.3 Prime",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ZAiGlm53Free {
+            model_name: "z-ai/glm-5.3:free",
+            constructor_name: z_ai_glm_5_3_free,
+            display_name: "GLM 5.3 (free)",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ZAiGlm54 {
             model_name: "z-ai/glm-5.4",

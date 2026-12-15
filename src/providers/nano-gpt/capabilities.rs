@@ -2302,6 +2302,12 @@ model_capabilities! {
             display_name: "MiniMax M4",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        MinimaxMinimaxM4Highspeed {
+            model_name: "minimax/minimax-m4-highspeed",
+            constructor_name: minimax_minimax_m4_highspeed,
+            display_name: "MiniMax M4 Highspeed",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MistralCodeAgentLatest {
             model_name: "mistral-code-agent-latest",
             constructor_name: mistral_code_agent_latest,

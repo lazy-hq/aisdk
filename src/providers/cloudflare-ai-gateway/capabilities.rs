@@ -338,7 +338,7 @@ model_capabilities! {
             model_name: "minimax/m4",
             constructor_name: minimax_m4,
             display_name: "MiniMax-M4",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MoonshotaiKimiK3 {
             model_name: "moonshotai/kimi-k3",
