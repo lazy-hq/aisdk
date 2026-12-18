@@ -112,6 +112,18 @@ model_capabilities! {
             display_name: "Ministral 8B",
             capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        Mistral5Flash {
+            model_name: "mistral-5-flash",
+            constructor_name: mistral_5_flash,
+            display_name: "Mistral 5 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Mistral5Nano {
+            model_name: "mistral-5-nano",
+            constructor_name: mistral_5_nano,
+            display_name: "Mistral 5 Nano",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MistralEmbed {
             model_name: "mistral-embed",
             constructor_name: mistral_embed,

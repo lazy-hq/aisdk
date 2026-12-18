@@ -28,6 +28,12 @@ model_capabilities! {
             display_name: "Command A",
             capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        CoherelabsC4aiCommandR082024 {
+            model_name: "CohereLabs/c4ai-command-r-08-2024",
+            constructor_name: coherelabs_c4ai_command_r_08_2024,
+            display_name: "Command R",
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         CoherelabsC4aiCommandRPlus082024 {
             model_name: "CohereLabs/c4ai-command-r-plus-08-2024",
             constructor_name: coherelabs_c4ai_command_r_plus_08_2024,

@@ -382,6 +382,18 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017 (EU)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekV41Flash1214 {
+            model_name: "deepseek-v4.1-flash-1214",
+            constructor_name: deepseek_v4_1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        DeepseekV41Flash1214Eu {
+            model_name: "deepseek-v4.1-flash-1214@eu",
+            constructor_name: deepseek_v4_1_flash_1214_eu,
+            display_name: "DeepSeek V4.1 Flash 1214 (EU)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekV41FlashEu {
             model_name: "deepseek-v4.1-flash@eu",
             constructor_name: deepseek_v4_1_flash_eu,
@@ -992,6 +1004,12 @@ model_capabilities! {
             model_name: "gpt-6.3-astra",
             constructor_name: gpt_6_3_astra,
             display_name: "GPT-6.3 Astra",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Gpt63AstraEu {
+            model_name: "gpt-6.3-astra@eu",
+            constructor_name: gpt_6_3_astra_eu,
+            display_name: "GPT-6.3 Astra (EU)",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Grok42Beta {

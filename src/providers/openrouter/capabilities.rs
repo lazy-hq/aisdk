@@ -502,6 +502,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1214",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekDeepseekV41Flash1214Tee {
+            model_name: "deepseek/deepseek-v4.1-flash-1214:tee",
+            constructor_name: deepseek_deepseek_v4_1_flash_1214_tee,
+            display_name: "DeepSeek V4.1 Flash 1214 (TEE)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DotsStudioDots3NotePreviewFree {
             model_name: "dots-studio/dots-3-note-preview:free",
             constructor_name: dots_studio_dots_3_note_preview_free,
@@ -850,6 +856,12 @@ model_capabilities! {
             display_name: "Lyria 3 Pro Preview",
             capabilities: [AudioOutputSupport, ImageInputSupport, TextInputSupport, TextOutputSupport]
         },
+        GoogleLyria4 {
+            model_name: "google/lyria-4",
+            constructor_name: google_lyria_4,
+            display_name: "Lyria 4",
+            capabilities: [AudioInputSupport, AudioOutputSupport, ImageInputSupport, TextInputSupport, TextOutputSupport]
+        },
         GrypheMythomaxL213b {
             model_name: "gryphe/mythomax-l2-13b",
             constructor_name: gryphe_mythomax_l2_13b,
@@ -939,6 +951,12 @@ model_capabilities! {
             constructor_name: inference_net_schematron_v2_turbo,
             display_name: "Schematron V2 Turbo",
             capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport]
+        },
+        JuiceJuice1 {
+            model_name: "juice/juice-1",
+            constructor_name: juice_juice_1,
+            display_name: "Juice 1",
+            capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport]
         },
         KtMidmK30Pro {
             model_name: "kt/midm-k-3.0-pro",
@@ -1090,6 +1108,12 @@ model_capabilities! {
             display_name: "Muse Ember",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        MetaMuseEmber11 {
+            model_name: "meta/muse-ember-1.1",
+            constructor_name: meta_muse_ember_1_1,
+            display_name: "Muse Ember 1.1",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         MetaMuseEmber11Free {
             model_name: "meta/muse-ember-1.1:free",
             constructor_name: meta_muse_ember_1_1_free,
@@ -1208,7 +1232,7 @@ model_capabilities! {
             model_name: "minimax/minimax-m4",
             constructor_name: minimax_minimax_m4,
             display_name: "MiniMax-M4",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MistralaiCodestral2508 {
             model_name: "mistralai/codestral-2508",
@@ -1269,6 +1293,18 @@ model_capabilities! {
             constructor_name: mistralai_ministral_8b_2512,
             display_name: "Ministral 3 8B 2512",
             capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MistralaiMistral5Flash {
+            model_name: "mistralai/mistral-5-flash",
+            constructor_name: mistralai_mistral_5_flash,
+            display_name: "Mistral 5 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MistralaiMistral5Nano {
+            model_name: "mistralai/mistral-5-nano",
+            constructor_name: mistralai_mistral_5_nano,
+            display_name: "Mistral 5 Nano",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MistralaiMistral7bInstructFree {
             model_name: "mistralai/mistral-7b-instruct:free",
@@ -2625,6 +2661,12 @@ model_capabilities! {
             constructor_name: scaledown_summarize,
             display_name: "Summarize",
             capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport]
+        },
+        ScaledownToolcallFastFree {
+            model_name: "scaledown/toolcall-fast:free",
+            constructor_name: scaledown_toolcall_fast_free,
+            display_name: "Toolcall Fast (free)",
+            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ScaledownToolcallFree {
             model_name: "scaledown/toolcall:free",

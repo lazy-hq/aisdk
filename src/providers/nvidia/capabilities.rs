@@ -640,6 +640,12 @@ model_capabilities! {
             display_name: "Qwen3-Next-80B-A3B-Thinking",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        QwenQwen435bA3b {
+            model_name: "qwen/qwen4-35b-a3b",
+            constructor_name: qwen_qwen4_35b_a3b,
+            display_name: "Qwen4 35B-A3B",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         QwenQwq32b {
             model_name: "qwen/qwq-32b",
             constructor_name: qwen_qwq_32b,

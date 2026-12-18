@@ -46,6 +46,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AccountsFireworksModelsDeepseekV4p1Flash1214 {
+            model_name: "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+            constructor_name: accounts_fireworks_models_deepseek_v4p1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AccountsFireworksModelsEmber1 {
             model_name: "accounts/fireworks/models/ember-1",
             constructor_name: accounts_fireworks_models_ember_1,
@@ -184,6 +190,12 @@ model_capabilities! {
             display_name: "MiniMax-M3.1-Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AccountsFireworksModelsMinimaxM4 {
+            model_name: "accounts/fireworks/models/minimax-m4",
+            constructor_name: accounts_fireworks_models_minimax_m4,
+            display_name: "MiniMax-M4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AccountsFireworksModelsMuseSparkOpen {
             model_name: "accounts/fireworks/models/muse-spark-open",
             constructor_name: accounts_fireworks_models_muse_spark_open,
@@ -278,6 +290,42 @@ model_capabilities! {
             model_name: "accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot",
             constructor_name: accounts_fireworks_routers_deepseek_v4p1_flash_1017_us_spot,
             display_name: "DeepSeek V4.1 Flash 1017 Spot (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersDeepseekV4p1Flash1214Flex {
+            model_name: "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+            constructor_name: accounts_fireworks_routers_deepseek_v4p1_flash_1214_flex,
+            display_name: "DeepSeek V4.1 Flash 1214 Flex",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersDeepseekV4p1Flash1214FlexSpot {
+            model_name: "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot",
+            constructor_name: accounts_fireworks_routers_deepseek_v4p1_flash_1214_flex_spot,
+            display_name: "DeepSeek V4.1 Flash 1214 Flex Spot",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersDeepseekV4p1Flash1214Spot {
+            model_name: "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
+            constructor_name: accounts_fireworks_routers_deepseek_v4p1_flash_1214_spot,
+            display_name: "DeepSeek V4.1 Flash 1214 Spot",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersDeepseekV4p1Flash1214Ultrafast {
+            model_name: "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
+            constructor_name: accounts_fireworks_routers_deepseek_v4p1_flash_1214_ultrafast,
+            display_name: "DeepSeek V4.1 Flash 1214 Ultra-fast",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersDeepseekV4p1Flash1214Us {
+            model_name: "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us",
+            constructor_name: accounts_fireworks_routers_deepseek_v4p1_flash_1214_us,
+            display_name: "DeepSeek V4.1 Flash 1214 (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersDeepseekV4p1Flash1214UsSpot {
+            model_name: "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot",
+            constructor_name: accounts_fireworks_routers_deepseek_v4p1_flash_1214_us_spot,
+            display_name: "DeepSeek V4.1 Flash 1214 Spot (US)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AccountsFireworksRoutersDeepseekV4p1FlashSpot {

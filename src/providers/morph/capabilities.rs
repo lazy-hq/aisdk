@@ -28,6 +28,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MorphDsv41flash1214 {
+            model_name: "morph-dsv41flash-1214",
+            constructor_name: morph_dsv41flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MorphDsv4flash {
             model_name: "morph-dsv4flash",
             constructor_name: morph_dsv4flash,

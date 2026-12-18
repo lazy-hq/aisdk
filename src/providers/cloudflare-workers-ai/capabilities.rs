@@ -106,6 +106,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        CfDeepseekAiDeepseekV41Flash1214 {
+            model_name: "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+            constructor_name: cf_deepseek_ai_deepseek_v4_1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         FacebookBartLargeCnn {
             model_name: "@cf/facebook/bart-large-cnn",
             constructor_name: facebook_bart_large_cnn,

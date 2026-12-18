@@ -136,6 +136,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekV41Flash1214 {
+            model_name: "deepseek-v4.1-flash-1214",
+            constructor_name: deepseek_v4_1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Devstral2512 {
             model_name: "devstral-2512",
             constructor_name: devstral_2512,
@@ -147,6 +153,12 @@ model_capabilities! {
             constructor_name: devstral_small_2512,
             display_name: "Devstral Small 2 2512",
             capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Ergo {
+            model_name: "ergo",
+            constructor_name: ergo,
+            display_name: "Ergo 1.0",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Gemini25Flash {
             model_name: "gemini-2.5-flash",
@@ -410,6 +422,12 @@ model_capabilities! {
             model_name: "gpt-6.2-sol",
             constructor_name: gpt_6_2_sol,
             display_name: "GPT-6.2 Sol",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Gpt63Astra {
+            model_name: "gpt-6.3-astra",
+            constructor_name: gpt_6_3_astra,
+            display_name: "GPT-6.3 Astra",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         GptOss120b {

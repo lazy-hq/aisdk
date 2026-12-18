@@ -820,6 +820,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1214",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekDeepseekV41Flash1214Fast {
+            model_name: "deepseek/deepseek-v4.1-flash-1214-fast",
+            constructor_name: deepseek_deepseek_v4_1_flash_1214_fast,
+            display_name: "DeepSeek V4.1 Flash 1214 Fast",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekDeepseekV41FlashFast {
             model_name: "deepseek/deepseek-v4.1-flash-fast",
             constructor_name: deepseek_deepseek_v4_1_flash_fast,
@@ -1022,13 +1028,13 @@ model_capabilities! {
             model_name: "google/gemini-3.8-live",
             constructor_name: google_gemini_3_8_live,
             display_name: "Gemini 3.8 Live",
-            capabilities: [AudioInputSupport, AudioOutputSupport, ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [AudioInputSupport, AudioOutputSupport, ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         GoogleGemini38LiveExtendedThinking {
             model_name: "google/gemini-3.8-live-extended-thinking",
             constructor_name: google_gemini_3_8_live_extended_thinking,
             display_name: "Gemini 3.8 Live Extended Thinking",
-            capabilities: [AudioInputSupport, AudioOutputSupport, ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [AudioInputSupport, AudioOutputSupport, ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         GoogleGemini4Argon {
             model_name: "google/gemini-4-argon",
@@ -1245,6 +1251,12 @@ model_capabilities! {
             constructor_name: interfaze_interfaze_beta,
             display_name: "Interfaze Beta",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        JuiceJuice1 {
+            model_name: "juice/juice-1",
+            constructor_name: juice_juice_1,
+            display_name: "Juice 1",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport]
         },
         KlingaiKlingV25TurboI2v {
             model_name: "klingai/kling-v2.5-turbo-i2v",
@@ -1629,6 +1641,18 @@ model_capabilities! {
             constructor_name: mistral_ministral_8b,
             display_name: "Ministral 8B",
             capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MistralMistral5Flash {
+            model_name: "mistral/mistral-5-flash",
+            constructor_name: mistral_mistral_5_flash,
+            display_name: "Mistral 5 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MistralMistral5Nano {
+            model_name: "mistral/mistral-5-nano",
+            constructor_name: mistral_mistral_5_nano,
+            display_name: "Mistral 5 Nano",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MistralMistralEmbed {
             model_name: "mistral/mistral-embed",
@@ -2324,7 +2348,7 @@ model_capabilities! {
             model_name: "openai/gpt-realtime-2",
             constructor_name: openai_gpt_realtime_2,
             display_name: "gpt-realtime-2",
-            capabilities: [AudioInputSupport, AudioOutputSupport, ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [AudioInputSupport, AudioOutputSupport, ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         OpenaiGptRealtime21 {
             model_name: "openai/gpt-realtime-2.1",
@@ -2493,6 +2517,18 @@ model_capabilities! {
             constructor_name: quiverai_arrow_2_telos,
             display_name: "Arrow 2 Telos",
             capabilities: [ImageInputSupport, ImageOutputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        QuiveraiArrow25 {
+            model_name: "quiverai/arrow-2.5",
+            constructor_name: quiverai_arrow_2_5,
+            display_name: "Arrow 2.5",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        QuiveraiArrow25Telos {
+            model_name: "quiverai/arrow-2.5-telos",
+            constructor_name: quiverai_arrow_2_5_telos,
+            display_name: "Arrow 2.5 Telos",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         RecraftRecraftV2 {
             model_name: "recraft/recraft-v2",
