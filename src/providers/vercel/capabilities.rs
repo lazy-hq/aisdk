@@ -1078,6 +1078,12 @@ model_capabilities! {
             display_name: "Gemini Embedding 2",
             capabilities: [TextInputSupport, TextOutputSupport]
         },
+        GoogleGeminiHelium {
+            model_name: "google/gemini-helium",
+            constructor_name: google_gemini_helium,
+            display_name: "Gemini Helium",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         GoogleGeminiNanoBanana21 {
             model_name: "google/gemini-nano-banana-2.1",
             constructor_name: google_gemini_nano_banana_2_1,

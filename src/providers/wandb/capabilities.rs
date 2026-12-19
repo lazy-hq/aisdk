@@ -46,6 +46,12 @@ model_capabilities! {
             display_name: "Qwen3.8 27B",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        QwenQwen435bA3b {
+            model_name: "Qwen/Qwen4-35B-A3B",
+            constructor_name: qwen_qwen4_35b_a3b,
+            display_name: "Qwen4 35B A3B",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekAiDeepseekR10528 {
             model_name: "deepseek-ai/DeepSeek-R1-0528",
             constructor_name: deepseek_ai_deepseek_r1_0528,

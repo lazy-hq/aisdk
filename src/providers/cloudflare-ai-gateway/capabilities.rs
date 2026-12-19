@@ -190,6 +190,12 @@ model_capabilities! {
             display_name: "DeepSeek V4 Pro",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekDeepseekV41Flash1214 {
+            model_name: "deepseek/deepseek-v4.1-flash-1214",
+            constructor_name: deepseek_deepseek_v4_1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         FireworksEmber1 {
             model_name: "fireworks/ember-1",
             constructor_name: fireworks_ember_1,
@@ -284,6 +290,12 @@ model_capabilities! {
             model_name: "google/gemini-4-neon",
             constructor_name: google_gemini_4_neon,
             display_name: "Gemini 4 Neon",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        GoogleGeminiHelium {
+            model_name: "google/gemini-helium",
+            constructor_name: google_gemini_helium,
+            display_name: "Gemini Helium",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MetaMuseEmber10 {

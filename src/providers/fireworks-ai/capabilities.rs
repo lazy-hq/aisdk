@@ -244,6 +244,12 @@ model_capabilities! {
             display_name: "Qwen4 Max",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AccountsFireworksModelsUltramarine1Flash {
+            model_name: "accounts/fireworks/models/ultramarine-1-flash",
+            constructor_name: accounts_fireworks_models_ultramarine_1_flash,
+            display_name: "Ultramarine 1 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AccountsFireworksModelsUltramarine1FlashUs {
             model_name: "accounts/fireworks/models/ultramarine-1-flash-us",
             constructor_name: accounts_fireworks_models_ultramarine_1_flash_us,
@@ -513,6 +519,12 @@ model_capabilities! {
             constructor_name: accounts_fireworks_routers_minimax_latest,
             display_name: "MiniMax Latest",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersMinimaxM3p1FlashSpot {
+            model_name: "accounts/fireworks/routers/minimax-m3p1-flash-spot",
+            constructor_name: accounts_fireworks_routers_minimax_m3p1_flash_spot,
+            display_name: "MiniMax-M3.1-Flash Spot",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AccountsFireworksRoutersMuseSparkOpenSpot {
             model_name: "accounts/fireworks/routers/muse-spark-open-spot",
