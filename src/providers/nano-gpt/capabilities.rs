@@ -364,6 +364,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1214 TEE",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        TeeDeepseekV41Flash1214Uncensored {
+            model_name: "TEE/deepseek-v4.1-flash-1214-uncensored",
+            constructor_name: tee_deepseek_v4_1_flash_1214_uncensored,
+            display_name: "DeepSeek V4.1 Flash 1214 Uncensored TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         TeeDeepseekV41Flash1214Thinking {
             model_name: "TEE/deepseek-v4.1-flash-1214:thinking",
             constructor_name: tee_deepseek_v4_1_flash_1214_thinking,
@@ -482,6 +488,12 @@ model_capabilities! {
             model_name: "TEE/kimi-k3.1-pro",
             constructor_name: tee_kimi_k3_1_pro,
             display_name: "Kimi K3.1 Pro TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        TeeKimiK31ProUncensored {
+            model_name: "TEE/kimi-k3.1-pro-uncensored",
+            constructor_name: tee_kimi_k3_1_pro_uncensored,
+            display_name: "Phala: Kimi K3.1 Pro Uncensored",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         TeeLlama3370b {
@@ -1804,6 +1816,12 @@ model_capabilities! {
             display_name: "Gemini 4 Carbon",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        GoogleGemini4Helium {
+            model_name: "google/gemini-4-helium",
+            constructor_name: google_gemini_4_helium,
+            display_name: "Gemini Helium",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         GoogleGemini4Hydrogen {
             model_name: "google/gemini-4-hydrogen",
             constructor_name: google_gemini_4_hydrogen,
@@ -2445,6 +2463,18 @@ model_capabilities! {
             constructor_name: mistralai_ministral_8b_2512,
             display_name: "Ministral 8B",
             capabilities: [TextInputSupport, TextOutputSupport]
+        },
+        MistralaiMistral5Flash {
+            model_name: "mistralai/mistral-5-flash",
+            constructor_name: mistralai_mistral_5_flash,
+            display_name: "Mistral 5 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MistralaiMistral5Nano {
+            model_name: "mistralai/mistral-5-nano",
+            constructor_name: mistralai_mistral_5_nano,
+            display_name: "Mistral 5 Nano",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MistralaiMistralLarge {
             model_name: "mistralai/mistral-large",
@@ -3345,6 +3375,12 @@ model_capabilities! {
             constructor_name: pqhaz_deepseek_v4_1_flash_1017_heretic_thinking,
             display_name: "DeepSeek V4.1 Flash Heretic Thinking",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        PrimeIntellectIntellect4 {
+            model_name: "prime-intellect/intellect-4",
+            constructor_name: prime_intellect_intellect_4,
+            display_name: "Prime Intellect: INTELLECT-4",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         PrismMlTernaryBonsai227b {
             model_name: "prism-ml/ternary-bonsai-2-27b",

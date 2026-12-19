@@ -256,6 +256,12 @@ model_capabilities! {
             display_name: "Gemini 4 Neon",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        GeminiHelium {
+            model_name: "gemini-helium",
+            constructor_name: gemini_helium,
+            display_name: "Gemini Helium",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         Glm46 {
             model_name: "glm-4.6",
             constructor_name: glm_4_6,
@@ -290,6 +296,12 @@ model_capabilities! {
             model_name: "glm-5.3",
             constructor_name: glm_5_3,
             display_name: "GLM-5.3",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Glm53Fast {
+            model_name: "glm-5.3-fast",
+            constructor_name: glm_5_3_fast,
+            display_name: "GLM-5.3 Fast",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Glm53Flash {
@@ -556,6 +568,12 @@ model_capabilities! {
             display_name: "Kimi K3.1 Pro",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        KimiK31ProFast {
+            model_name: "kimi-k3.1-pro-fast",
+            constructor_name: kimi_k3_1_pro_fast,
+            display_name: "Kimi K3.1 Pro Fast",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         Longcat25Free {
             model_name: "longcat-2.5-free",
             constructor_name: longcat_2_5_free,
@@ -614,6 +632,12 @@ model_capabilities! {
             model_name: "muse-ember-1.0",
             constructor_name: muse_ember_1_0,
             display_name: "Muse Ember 1.0",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        MuseEmber11 {
+            model_name: "muse-ember-1.1",
+            constructor_name: muse_ember_1_1,
+            display_name: "Muse Ember 1.1",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MuseEmber11Free {

@@ -110,7 +110,7 @@ model_capabilities! {
             model_name: "MiniMaxAI/MiniMax-M3.1-Flash",
             constructor_name: minimaxai_minimax_m3_1_flash,
             display_name: "MiniMax-M3.1-Flash",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         NousresearchHermes3Llama3170b {
             model_name: "NousResearch/Hermes-3-Llama-3.1-70B",
@@ -638,6 +638,18 @@ model_capabilities! {
             model_name: "mistralai/Mistral-Large-4-1T-A52B",
             constructor_name: mistralai_mistral_large_4_1t_a52b,
             display_name: "Mistral Large 4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MistralaiNemochonkFlash422bA24bPreview {
+            model_name: "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+            constructor_name: mistralai_nemochonk_flash_422b_a24b_preview,
+            display_name: "Mistral 5 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MistralaiNemochonkNano95bA7bPreview {
+            model_name: "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+            constructor_name: mistralai_nemochonk_nano_95b_a7b_preview,
+            display_name: "Mistral 5 Nano",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MoondreamMoondream319bA2b {

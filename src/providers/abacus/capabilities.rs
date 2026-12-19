@@ -28,6 +28,12 @@ model_capabilities! {
             display_name: "MiniMax-M3.1-Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MinimaxaiMinimaxM4 {
+            model_name: "MiniMaxAI/MiniMax-M4",
+            constructor_name: minimaxai_minimax_m4,
+            display_name: "MiniMax-M4",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         QwenQwq32b {
             model_name: "Qwen/QwQ-32B",
             constructor_name: qwen_qwq_32b,
@@ -75,6 +81,12 @@ model_capabilities! {
             constructor_name: qwen_qwen3_coder_480b_a35b_instruct,
             display_name: "Qwen3 Coder 480B A35B Instruct",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AbacusaiSmaugFlash {
+            model_name: "abacusai/Smaug-Flash",
+            constructor_name: abacusai_smaug_flash,
+            display_name: "Smaug Flash",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Claude37Sonnet20250219 {
             model_name: "claude-3-7-sonnet-20250219",
@@ -232,6 +244,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekAiDeepseekV41Flash1214 {
+            model_name: "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            constructor_name: deepseek_ai_deepseek_v4_1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekDeepseekV31 {
             model_name: "deepseek/deepseek-v3.1",
             constructor_name: deepseek_deepseek_v3_1,
@@ -334,6 +352,12 @@ model_capabilities! {
             display_name: "Gemini 3.8 Flash",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        Gemini4Argon {
+            model_name: "gemini-4-argon",
+            constructor_name: gemini_4_argon,
+            display_name: "Gemini 4 Argon",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         Gemini4Carbon {
             model_name: "gemini-4-carbon",
             constructor_name: gemini_4_carbon,
@@ -350,6 +374,12 @@ model_capabilities! {
             model_name: "gemini-4-neon",
             constructor_name: gemini_4_neon,
             display_name: "Gemini 4 Neon",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        GeminiHelium {
+            model_name: "gemini-helium",
+            constructor_name: gemini_helium,
+            display_name: "Gemini Helium",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         GoogleGemma431bIt {
@@ -626,6 +656,18 @@ model_capabilities! {
             model_name: "mimo-v2.6-pro",
             constructor_name: mimo_v2_6_pro,
             display_name: "MiMo-V2.6-Pro",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Mistral5Flash {
+            model_name: "mistral-5-flash",
+            constructor_name: mistral_5_flash,
+            display_name: "Mistral 5 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Mistral5Nano {
+            model_name: "mistral-5-nano",
+            constructor_name: mistral_5_nano,
+            display_name: "Mistral 5 Nano",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MoonshotaiKimiK26 {
