@@ -712,6 +712,12 @@ model_capabilities! {
             display_name: "Claude Haiku 4.5 (India)",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        InAnthropicClaudeHaiku55 {
+            model_name: "in.anthropic.claude-haiku-5-5",
+            constructor_name: in_anthropic_claude_haiku_5_5,
+            display_name: "Claude Haiku 5.5 (India)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         InAnthropicClaudeOpus5 {
             model_name: "in.anthropic.claude-opus-5",
             constructor_name: in_anthropic_claude_opus_5,

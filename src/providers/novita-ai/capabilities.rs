@@ -184,6 +184,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekDeepseekV41Flash1214 {
+            model_name: "deepseek/deepseek-v4.1-flash-1214",
+            constructor_name: deepseek_deepseek_v4_1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekDeepseekV3 {
             model_name: "deepseek/deepseek_v3",
             constructor_name: deepseek_deepseek_v3,
@@ -902,6 +908,12 @@ model_capabilities! {
             model_name: "zai-org/glm-5.3-flashX",
             constructor_name: zai_org_glm_5_3_flashx,
             display_name: "GLM 5.3 FlashX",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        ZaiOrgGlm54 {
+            model_name: "zai-org/glm-5.4",
+            constructor_name: zai_org_glm_5_4,
+            display_name: "GLM-5.4",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
     }

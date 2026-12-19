@@ -244,6 +244,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017 UNCENSORED TEE",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DealignaiDeepseekV41Flash1214UncensoredTee {
+            model_name: "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE",
+            constructor_name: dealignai_deepseek_v4_1_flash_1214_uncensored_tee,
+            display_name: "DeepSeek V4.1 Flash 1214 UNCENSORED TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DealignaiGlm53FlashUncensoredTee {
             model_name: "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
             constructor_name: dealignai_glm_5_3_flash_uncensored_tee,
@@ -326,6 +332,12 @@ model_capabilities! {
             model_name: "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
             constructor_name: deepseek_ai_deepseek_v4_1_flash_1017_tee,
             display_name: "DeepSeek V4.1 Flash 1017 TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        DeepseekAiDeepseekV41Flash1214Tee {
+            model_name: "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
+            constructor_name: deepseek_ai_deepseek_v4_1_flash_1214_tee,
+            display_name: "DeepSeek V4.1 Flash 1214 TEE",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         GoogleGemma426bA4bItTee {

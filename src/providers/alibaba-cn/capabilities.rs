@@ -172,6 +172,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekV41Flash1214 {
+            model_name: "deepseek-v4.1-flash-1214",
+            constructor_name: deepseek_v4_1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Glm5 {
             model_name: "glm-5",
             constructor_name: glm_5,
@@ -188,6 +194,12 @@ model_capabilities! {
             model_name: "glm-5.2",
             constructor_name: glm_5_2,
             display_name: "GLM-5.2",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Glm52FastPreview {
+            model_name: "glm-5.2-fast-preview",
+            constructor_name: glm_5_2_fast_preview,
+            display_name: "GLM-5.2 Fast Preview",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Glm53 {
@@ -740,6 +752,12 @@ model_capabilities! {
             model_name: "vanchin/deepseek-v4.1-flash",
             constructor_name: vanchin_deepseek_v4_1_flash,
             display_name: "vanchin/deepseek-v4.1-flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VanchinDeepseekV41Flash1214 {
+            model_name: "vanchin/deepseek-v4.1-flash-1214",
+            constructor_name: vanchin_deepseek_v4_1_flash_1214,
+            display_name: "vanchin/deepseek-v4.1-flash-1214",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         XiaomiMimoV26ProUltraspeed {

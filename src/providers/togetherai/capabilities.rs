@@ -118,6 +118,18 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017 Spot",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekAiDeepseekV41Flash1214 {
+            model_name: "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            constructor_name: deepseek_ai_deepseek_v4_1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        DeepseekAiDeepseekV41Flash1214Spot {
+            model_name: "deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
+            constructor_name: deepseek_ai_deepseek_v4_1_flash_1214_spot,
+            display_name: "DeepSeek V4.1 Flash 1214 Spot",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ElorianLabsGlimpse10 {
             model_name: "elorian-labs/glimpse-1.0",
             constructor_name: elorian_labs_glimpse_1_0,
