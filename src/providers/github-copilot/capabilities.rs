@@ -154,6 +154,12 @@ model_capabilities! {
             display_name: "Gemini 4 Neon",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        GeminiHelium {
+            model_name: "gemini-helium",
+            constructor_name: gemini_helium,
+            display_name: "Gemini Helium",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Gpt41 {
             model_name: "gpt-4.1",
             constructor_name: gpt_4_1,

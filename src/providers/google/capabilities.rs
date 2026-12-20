@@ -286,6 +286,12 @@ model_capabilities! {
             display_name: "Gemini Flash-Lite Latest",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        GeminiHelium {
+            model_name: "gemini-helium",
+            constructor_name: gemini_helium,
+            display_name: "Gemini Helium",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         GeminiLive25Flash {
             model_name: "gemini-live-2.5-flash",
             constructor_name: gemini_live_2_5_flash,

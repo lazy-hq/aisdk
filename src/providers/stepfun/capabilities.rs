@@ -82,5 +82,11 @@ model_capabilities! {
             display_name: "StepAudio 2.5 TTS",
             capabilities: [AudioOutputSupport, TextInputSupport]
         },
+        Stepaudio3Chat {
+            model_name: "stepaudio-3-chat",
+            constructor_name: stepaudio_3_chat,
+            display_name: "StepAudio 3 Chat",
+            capabilities: [AudioInputSupport, ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
     }
 }

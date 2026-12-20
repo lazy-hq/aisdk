@@ -718,6 +718,12 @@ model_capabilities! {
             display_name: "Gemini 4 Neon",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        GoogleGeminiHelium {
+            model_name: "google/gemini-helium",
+            constructor_name: google_gemini_helium,
+            display_name: "Gemini Helium",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         GoogleGeminiNanoBanana21 {
             model_name: "google/gemini-nano-banana-2.1",
             constructor_name: google_gemini_nano_banana_2_1,
@@ -1498,6 +1504,12 @@ model_capabilities! {
             display_name: "Kimi K3.1 Pro",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        MoonshotaiKimiK3Tee {
+            model_name: "moonshotai/kimi-k3:tee",
+            constructor_name: moonshotai_kimi_k3_tee,
+            display_name: "Kimi K3 (TEE)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         MorphMorphV3Fast {
             model_name: "morph/morph-v3-fast",
             constructor_name: morph_morph_v3_fast,
@@ -1515,6 +1527,12 @@ model_capabilities! {
             constructor_name: motif_technologies_motif_3,
             display_name: "Motif 3",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        NexAgiNexIc {
+            model_name: "nex-agi/nex-ic",
+            constructor_name: nex_agi_nex_ic,
+            display_name: "Nex-IC",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         NexAgiNexN25Mini {
             model_name: "nex-agi/nex-n2.5-mini",
@@ -2157,6 +2175,18 @@ model_capabilities! {
             constructor_name: perplexity_sonar_reasoning_pro,
             display_name: "Sonar Reasoning Pro",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport]
+        },
+        PrimeIntellectIntellect4 {
+            model_name: "prime-intellect/intellect-4",
+            constructor_name: prime_intellect_intellect_4,
+            display_name: "INTELLECT-4",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        PrimeIntellectIntellect4Free {
+            model_name: "prime-intellect/intellect-4:free",
+            constructor_name: prime_intellect_intellect_4_free,
+            display_name: "INTELLECT-4 (free)",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         PrismMlTernaryBonsai227b {
             model_name: "prism-ml/ternary-bonsai-2-27b",
@@ -3232,6 +3262,12 @@ model_capabilities! {
             display_name: "Gemini Flash Latest",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        GoogleGeminiHeliumLatest {
+            model_name: "~google/gemini-helium-latest",
+            constructor_name: google_gemini_helium_latest,
+            display_name: "Gemini Helium Latest",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         GoogleGeminiHydrogenLatest {
             model_name: "~google/gemini-hydrogen-latest",
             constructor_name: google_gemini_hydrogen_latest,
@@ -3254,6 +3290,12 @@ model_capabilities! {
             model_name: "~moonshotai/kimi-latest",
             constructor_name: moonshotai_kimi_latest,
             display_name: "Kimi Latest",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        MoonshotaiKimiLatestTee {
+            model_name: "~moonshotai/kimi-latest:tee",
+            constructor_name: moonshotai_kimi_latest_tee,
+            display_name: "Kimi Latest (TEE)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MoonshotaiKimiProLatest {
