@@ -646,6 +646,12 @@ model_capabilities! {
             display_name: "Abliterated Large Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AbliterationAiAbliteratedModelLargeFlashV2 {
+            model_name: "abliteration-ai/abliterated-model-large-flash-v2",
+            constructor_name: abliteration_ai_abliterated_model_large_flash_v2,
+            display_name: "Abliterated Large Flash v2",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AbliterationAiAbliteratedModelLargeV2 {
             model_name: "abliteration-ai/abliterated-model-large-v2",
             constructor_name: abliteration_ai_abliterated_model_large_v2,
@@ -2277,6 +2283,12 @@ model_capabilities! {
             constructor_name: meta_muse_ember_1_1,
             display_name: "Muse Ember 1.1",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MetaMuseGlimmer15 {
+            model_name: "meta/muse-glimmer-1.5",
+            constructor_name: meta_muse_glimmer_1_5,
+            display_name: "Muse Glimmer 1.5",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MetaMuseGlimmer30b {
             model_name: "meta/muse-glimmer-30b",

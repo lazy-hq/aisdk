@@ -430,6 +430,12 @@ model_capabilities! {
             display_name: "dots.ocr",
             capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport]
         },
+        Sn120Sn120I9bTee {
+            model_name: "sn120/SN120-I-9B-TEE",
+            constructor_name: sn120_sn120_i_9b_tee,
+            display_name: "SN120 I 9B TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         TencentHy4 {
             model_name: "tencent/Hy4",
             constructor_name: tencent_hy4,

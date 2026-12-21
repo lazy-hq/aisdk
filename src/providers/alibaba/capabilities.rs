@@ -50,7 +50,7 @@ model_capabilities! {
             model_name: "glm-5.3-prime",
             constructor_name: glm_5_3_prime,
             display_name: "GLM-5.3 Prime",
-            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Glm54 {
             model_name: "glm-5.4",
