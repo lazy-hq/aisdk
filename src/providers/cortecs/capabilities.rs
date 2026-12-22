@@ -94,6 +94,12 @@ model_capabilities! {
             display_name: "Codestral 25.08",
             capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekTngR1t2Chimera {
+            model_name: "deepseek-tng-r1t2-chimera",
+            constructor_name: deepseek_tng_r1t2_chimera,
+            display_name: "DeepSeek R1T2 Chimera",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekV30324 {
             model_name: "deepseek-v3-0324",
             constructor_name: deepseek_v3_0324,
@@ -454,6 +460,12 @@ model_capabilities! {
             display_name: "Hermes 4 405B",
             capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        Hy4Flash {
+            model_name: "hy4-flash",
+            constructor_name: hy4_flash,
+            display_name: "Hy4 flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Inkling2Small {
             model_name: "inkling-2-small",
             constructor_name: inkling_2_small,
@@ -692,6 +704,12 @@ model_capabilities! {
             model_name: "orion-plus",
             constructor_name: orion_plus,
             display_name: "Orion Plus",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        OrionPlus271 {
+            model_name: "orion-plus-27.1",
+            constructor_name: orion_plus_27_1,
+            display_name: "Orion Plus 27.1",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         OrionPro {

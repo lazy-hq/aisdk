@@ -502,6 +502,12 @@ model_capabilities! {
             display_name: "Grok Build 0.1",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        Hy4 {
+            model_name: "hy4",
+            constructor_name: hy4,
+            display_name: "Hy4",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Hy4FlashFree {
             model_name: "hy4-flash-free",
             constructor_name: hy4_flash_free,
@@ -616,6 +622,12 @@ model_capabilities! {
             display_name: "MiniMax-M3",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        MinimaxM31Flash {
+            model_name: "minimax-m3.1-flash",
+            constructor_name: minimax_m3_1_flash,
+            display_name: "MiniMax M3.1 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         MinimaxM31FlashFree {
             model_name: "minimax-m3.1-flash-free",
             constructor_name: minimax_m3_1_flash_free,
@@ -669,6 +681,12 @@ model_capabilities! {
             constructor_name: nemotron_3_5_lightning_free,
             display_name: "Nemotron 3.5 Lightning Free",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Nemotron35SuperVl {
+            model_name: "nemotron-3.5-super-vl",
+            constructor_name: nemotron_3_5_super_vl,
+            display_name: "Nemotron 3.5 Super VL",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Nemotron35SuperVlFree {
             model_name: "nemotron-3.5-super-vl-free",

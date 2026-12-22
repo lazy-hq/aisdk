@@ -98,7 +98,7 @@ model_capabilities! {
             model_name: "accounts/fireworks/models/glm-5p3-flash",
             constructor_name: accounts_fireworks_models_glm_5p3_flash,
             display_name: "GLM 5.3 Flash",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         ModelsGptOss120b {
             model_name: "accounts/fireworks/models/gpt-oss-120b",
@@ -182,13 +182,13 @@ model_capabilities! {
             model_name: "accounts/fireworks/models/minimax-m3",
             constructor_name: accounts_fireworks_models_minimax_m3,
             display_name: "MiniMax-M3",
-            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         AccountsFireworksModelsMinimaxM3p1Flash {
             model_name: "accounts/fireworks/models/minimax-m3p1-flash",
             constructor_name: accounts_fireworks_models_minimax_m3p1_flash,
             display_name: "MiniMax-M3.1-Flash",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         AccountsFireworksModelsMinimaxM4 {
             model_name: "accounts/fireworks/models/minimax-m4",
@@ -368,31 +368,37 @@ model_capabilities! {
             model_name: "accounts/fireworks/routers/glm-5p3-flash-flex",
             constructor_name: accounts_fireworks_routers_glm_5p3_flash_flex,
             display_name: "GLM 5.3 Flash Flex",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         AccountsFireworksRoutersGlm5p3FlashFlexSpot {
             model_name: "accounts/fireworks/routers/glm-5p3-flash-flex-spot",
             constructor_name: accounts_fireworks_routers_glm_5p3_flash_flex_spot,
             display_name: "GLM 5.3 Flash Flex Spot",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         AccountsFireworksRoutersGlm5p3FlashSpot {
             model_name: "accounts/fireworks/routers/glm-5p3-flash-spot",
             constructor_name: accounts_fireworks_routers_glm_5p3_flash_spot,
             display_name: "GLM 5.3 Flash Spot",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        AccountsFireworksRoutersGlm5p3FlashUltrafast {
+            model_name: "accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+            constructor_name: accounts_fireworks_routers_glm_5p3_flash_ultrafast,
+            display_name: "GLM 5.3 Flash Ultra-fast",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         AccountsFireworksRoutersGlm5p3FlashUs {
             model_name: "accounts/fireworks/routers/glm-5p3-flash-us",
             constructor_name: accounts_fireworks_routers_glm_5p3_flash_us,
             display_name: "GLM 5.3 Flash (US)",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         AccountsFireworksRoutersGlm5p3FlashUsSpot {
             model_name: "accounts/fireworks/routers/glm-5p3-flash-us-spot",
             constructor_name: accounts_fireworks_routers_glm_5p3_flash_us_spot,
             display_name: "GLM 5.3 Flash Spot (US)",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         AccountsFireworksRoutersGlm5p3Flex {
             model_name: "accounts/fireworks/routers/glm-5p3-flex",
@@ -434,7 +440,7 @@ model_capabilities! {
             model_name: "accounts/fireworks/routers/glm-flash-latest",
             constructor_name: accounts_fireworks_routers_glm_flash_latest,
             display_name: "GLM Flash Latest (GLM 5.3 Flash)",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         AccountsFireworksRoutersGlmLatest {
             model_name: "accounts/fireworks/routers/glm-latest",
@@ -518,13 +524,13 @@ model_capabilities! {
             model_name: "accounts/fireworks/routers/minimax-latest",
             constructor_name: accounts_fireworks_routers_minimax_latest,
             display_name: "MiniMax Latest",
-            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         AccountsFireworksRoutersMinimaxM3p1FlashSpot {
             model_name: "accounts/fireworks/routers/minimax-m3p1-flash-spot",
             constructor_name: accounts_fireworks_routers_minimax_m3p1_flash_spot,
             display_name: "MiniMax-M3.1-Flash Spot",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         AccountsFireworksRoutersMuseSparkOpenSpot {
             model_name: "accounts/fireworks/routers/muse-spark-open-spot",

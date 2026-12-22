@@ -1126,6 +1126,12 @@ model_capabilities! {
             display_name: "Muse Ember 1.1 (free)",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        MetaMuseGlimmer15 {
+            model_name: "meta/muse-glimmer-1.5",
+            constructor_name: meta_muse_glimmer_1_5,
+            display_name: "Muse Glimmer 1.5",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         MetaMuseGlimmer30b {
             model_name: "meta/muse-glimmer-30b",
             constructor_name: meta_muse_glimmer_30b,
@@ -2452,6 +2458,12 @@ model_capabilities! {
             display_name: "Qwen3.5 397B-A17B",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        QwenQwen359b {
+            model_name: "qwen/qwen3.5-9b",
+            constructor_name: qwen_qwen3_5_9b,
+            display_name: "Qwen3.5 9B",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         QwenQwen35Flash0223 {
             model_name: "qwen/qwen3.5-flash-02-23",
             constructor_name: qwen_qwen3_5_flash_02_23,
@@ -2860,6 +2872,12 @@ model_capabilities! {
             display_name: "Inkling 2 Small (free)",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ThinkingmachinesInkling2SmallTee {
+            model_name: "thinkingmachines/inkling-2-small:tee",
+            constructor_name: thinkingmachines_inkling_2_small_tee,
+            display_name: "Inkling 2 Small (TEE)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ThinkingmachinesInklingSmall {
             model_name: "thinkingmachines/inkling-small",
             constructor_name: thinkingmachines_inkling_small,
@@ -3190,6 +3208,12 @@ model_capabilities! {
             display_name: "GLM 5.3 (free)",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ZAiGlm53Tee {
+            model_name: "z-ai/glm-5.3:tee",
+            constructor_name: z_ai_glm_5_3_tee,
+            display_name: "GLM 5.3 (TEE)",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ZAiGlm54 {
             model_name: "z-ai/glm-5.4",
             constructor_name: z_ai_glm_5_4,
@@ -3363,6 +3387,12 @@ model_capabilities! {
             constructor_name: z_ai_glm_latest,
             display_name: "GLM Latest",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        ZAiGlmLatestTee {
+            model_name: "~z-ai/glm-latest:tee",
+            constructor_name: z_ai_glm_latest_tee,
+            display_name: "GLM Latest (TEE)",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
     }
 }

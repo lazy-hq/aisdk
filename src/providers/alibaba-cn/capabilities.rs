@@ -158,7 +158,7 @@ model_capabilities! {
             model_name: "deepseek-v4-flash-0731",
             constructor_name: deepseek_v4_flash_0731,
             display_name: "DeepSeek V4 Flash 0731",
-            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DeepseekV4Pro {
             model_name: "deepseek-v4-pro",
@@ -368,7 +368,7 @@ model_capabilities! {
             model_name: "qwen-plus-character",
             constructor_name: qwen_plus_character,
             display_name: "Qwen Plus Character",
-            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         QwenTurbo {
             model_name: "qwen-turbo",

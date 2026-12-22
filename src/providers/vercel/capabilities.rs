@@ -1414,6 +1414,12 @@ model_capabilities! {
             display_name: "Muse Ember 1.1",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MetaMuseGlimmer15 {
+            model_name: "meta/muse-glimmer-1.5",
+            constructor_name: meta_muse_glimmer_1_5,
+            display_name: "Muse Glimmer 1.5",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MetaMuseGlimmer30b {
             model_name: "meta/muse-glimmer-30b",
             constructor_name: meta_muse_glimmer_30b,

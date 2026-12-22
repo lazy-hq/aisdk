@@ -512,7 +512,7 @@ model_capabilities! {
             model_name: "nvidia/nemotron-3.5-super-vl-120b-a12b",
             constructor_name: nvidia_nemotron_3_5_super_vl_120b_a12b,
             display_name: "Nemotron 3.5 Super VL 120B A12B",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         NvidiaNemotron4340bInstruct {
             model_name: "nvidia/nemotron-4-340b-instruct",
@@ -590,7 +590,7 @@ model_capabilities! {
             model_name: "poolside/laguna-xs-2.1",
             constructor_name: poolside_laguna_xs_2_1,
             display_name: "Laguna XS 2.1",
-            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         QwenQwenImage {
             model_name: "qwen/qwen-image",

@@ -92,7 +92,7 @@ model_capabilities! {
             model_name: "MiniMaxAI/MiniMax-M2.5",
             constructor_name: minimaxai_minimax_m2_5,
             display_name: "MiniMax-M2.5",
-            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MinimaxaiMinimaxM27 {
             model_name: "MiniMaxAI/MiniMax-M2.7",
@@ -123,6 +123,12 @@ model_capabilities! {
             constructor_name: nousresearch_hermes_4_405b,
             display_name: "Hermes 4 405B",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport]
+        },
+        PrimeintellectIntellect4 {
+            model_name: "PrimeIntellect/INTELLECT-4",
+            constructor_name: primeintellect_intellect_4,
+            display_name: "INTELLECT-4",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         QwenQwen2572bInstruct {
             model_name: "Qwen/Qwen2.5-72B-Instruct",
@@ -206,7 +212,7 @@ model_capabilities! {
             model_name: "Qwen/Qwen3-Coder-Next",
             constructor_name: qwen_qwen3_coder_next,
             display_name: "Qwen3-Coder-Next",
-            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         QwenQwen3Embedding4b {
             model_name: "Qwen/Qwen3-Embedding-4B",
@@ -224,7 +230,7 @@ model_capabilities! {
             model_name: "Qwen/Qwen3-Next-80B-A3B-Instruct",
             constructor_name: qwen_qwen3_next_80b_a3b_instruct,
             display_name: "Qwen3-Next-80B-A3B-Instruct",
-            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         QwenQwen3Next80bA3bThinking {
             model_name: "Qwen/Qwen3-Next-80B-A3B-Thinking",
@@ -278,7 +284,7 @@ model_capabilities! {
             model_name: "Qwen/Qwen3.5-397B-A17B",
             constructor_name: qwen_qwen3_5_397b_a17b,
             display_name: "Qwen3.5-397B-A17B",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         QwenQwen359b {
             model_name: "Qwen/Qwen3.5-9B",
@@ -416,7 +422,7 @@ model_capabilities! {
             model_name: "deepseek-ai/DeepSeek-R1-0528",
             constructor_name: deepseek_ai_deepseek_r1_0528,
             display_name: "DeepSeek-R1-0528",
-            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DeepseekAiDeepseekV3 {
             model_name: "deepseek-ai/DeepSeek-V3",
@@ -440,7 +446,7 @@ model_capabilities! {
             model_name: "deepseek-ai/DeepSeek-V3.2",
             constructor_name: deepseek_ai_deepseek_v3_2,
             display_name: "DeepSeek-V3.2",
-            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DeepseekAiDeepseekV4Flash {
             model_name: "deepseek-ai/DeepSeek-V4-Flash",
@@ -616,6 +622,12 @@ model_capabilities! {
             display_name: "Llama Guard 4 12B",
             capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport]
         },
+        MetaModelsMuseGlimmer1530b {
+            model_name: "meta-models/Muse-Glimmer-1.5-30B",
+            constructor_name: meta_models_muse_glimmer_1_5_30b,
+            display_name: "Muse Glimmer 1.5",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MetaModelsMuseGlimmer30b {
             model_name: "meta-models/Muse-Glimmer-30B",
             constructor_name: meta_models_muse_glimmer_30b,
@@ -680,13 +692,13 @@ model_capabilities! {
             model_name: "moonshotai/Kimi-K2.5",
             constructor_name: moonshotai_kimi_k2_5,
             display_name: "Kimi-K2.5",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MoonshotaiKimiK26 {
             model_name: "moonshotai/Kimi-K2.6",
             constructor_name: moonshotai_kimi_k2_6,
             display_name: "Kimi-K2.6",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MoonshotaiKimiK27Code {
             model_name: "moonshotai/Kimi-K2.7-Code",
@@ -878,13 +890,13 @@ model_capabilities! {
             model_name: "zai-org/GLM-4.7",
             constructor_name: zai_org_glm_4_7,
             display_name: "GLM-4.7",
-            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ZaiOrgGlm47Flash {
             model_name: "zai-org/GLM-4.7-Flash",
             constructor_name: zai_org_glm_4_7_flash,
             display_name: "GLM-4.7-Flash",
-            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ZaiOrgGlm5 {
             model_name: "zai-org/GLM-5",
