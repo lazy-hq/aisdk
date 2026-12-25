@@ -100,6 +100,12 @@ model_capabilities! {
             display_name: "GLM 5.3 Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        AccountsFireworksModelsGlm5p4 {
+            model_name: "accounts/fireworks/models/glm-5p4",
+            constructor_name: accounts_fireworks_models_glm_5p4,
+            display_name: "GLM-5.4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ModelsGptOss120b {
             model_name: "accounts/fireworks/models/gpt-oss-120b",
             constructor_name: models_gpt_oss_120b,

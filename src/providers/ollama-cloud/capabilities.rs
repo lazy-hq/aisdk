@@ -328,6 +328,12 @@ model_capabilities! {
             display_name: "nemotron-3-ultra",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        Nemotron35Super {
+            model_name: "nemotron-3.5-super",
+            constructor_name: nemotron_3_5_super,
+            display_name: "Nemotron 3.5 Super VL 120B A12B",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Qwen3CoderNext {
             model_name: "qwen3-coder-next",
             constructor_name: qwen3_coder_next,

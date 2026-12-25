@@ -148,6 +148,12 @@ model_capabilities! {
             display_name: "Claude Opus 5.5",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AnthropicClaudeOpus56 {
+            model_name: "anthropic/claude-opus-5.6",
+            constructor_name: anthropic_claude_opus_5_6,
+            display_name: "Claude Opus 5.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AnthropicClaudeSonnet4 {
             model_name: "anthropic/claude-sonnet-4",
             constructor_name: anthropic_claude_sonnet_4,
@@ -176,6 +182,12 @@ model_capabilities! {
             model_name: "anthropic/claude-sonnet-5.5",
             constructor_name: anthropic_claude_sonnet_5_5,
             display_name: "Claude Sonnet 5.5",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AnthropicClaudeSonnet56 {
+            model_name: "anthropic/claude-sonnet-5.6",
+            constructor_name: anthropic_claude_sonnet_5_6,
+            display_name: "Claude Sonnet 5.6",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DeepseekAiDeepseekV41Flash1017 {

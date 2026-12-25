@@ -460,6 +460,12 @@ model_capabilities! {
             display_name: "Claude Opus 5.5 (Fast)",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AnthropicClaudeOpus56 {
+            model_name: "anthropic/claude-opus-5.6",
+            constructor_name: anthropic_claude_opus_5_6,
+            display_name: "Claude Opus 5.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AnthropicClaudeSonnet4 {
             model_name: "anthropic/claude-sonnet-4",
             constructor_name: anthropic_claude_sonnet_4,
@@ -488,6 +494,12 @@ model_capabilities! {
             model_name: "anthropic/claude-sonnet-5.5",
             constructor_name: anthropic_claude_sonnet_5_5,
             display_name: "Claude Sonnet 5.5",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AnthropicClaudeSonnet56 {
+            model_name: "anthropic/claude-sonnet-5.6",
+            constructor_name: anthropic_claude_sonnet_5_6,
+            display_name: "Claude Sonnet 5.6",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ArceeAiTrinityMini {
@@ -746,7 +758,7 @@ model_capabilities! {
             model_name: "deepseek/deepseek-v3.2",
             constructor_name: deepseek_deepseek_v3_2,
             display_name: "DeepSeek V3.2",
-            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DeepseekDeepseekV32Exp {
             model_name: "deepseek/deepseek-v3.2-exp",
@@ -825,6 +837,12 @@ model_capabilities! {
             constructor_name: deepseek_deepseek_v4_1_flash_1214_fast,
             display_name: "DeepSeek V4.1 Flash 1214 Fast",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        DeepseekDeepseekV41Flash1214Ultrafast {
+            model_name: "deepseek/deepseek-v4.1-flash-1214-ultrafast",
+            constructor_name: deepseek_deepseek_v4_1_flash_1214_ultrafast,
+            display_name: "DeepSeek V4.1 Flash 1214 Ultrafast",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DeepseekDeepseekV41FlashFast {
             model_name: "deepseek/deepseek-v4.1-flash-fast",
@@ -938,7 +956,7 @@ model_capabilities! {
             model_name: "google/gemini-3-pro-image",
             constructor_name: google_gemini_3_pro_image,
             display_name: "Nano Banana Pro (Gemini 3 Pro Image)",
-            capabilities: [ImageInputSupport, ImageOutputSupport, TextInputSupport, TextOutputSupport]
+            capabilities: [ImageInputSupport, ImageOutputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport]
         },
         GoogleGemini3ProPreview {
             model_name: "google/gemini-3-pro-preview",
@@ -2378,7 +2396,7 @@ model_capabilities! {
             model_name: "openai/gpt-realtime-whisper",
             constructor_name: openai_gpt_realtime_whisper,
             display_name: "gpt-realtime-whisper",
-            capabilities: [AudioInputSupport, ImageInputSupport, TextOutputSupport]
+            capabilities: [AudioInputSupport, ImageInputSupport, TextInputSupport, TextOutputSupport]
         },
         OpenaiO1 {
             model_name: "openai/o1",
@@ -2818,6 +2836,12 @@ model_capabilities! {
             display_name: "SubQ Savant 1.4",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        SubquadraticSubqSavant15 {
+            model_name: "subquadratic/subq-savant-1.5",
+            constructor_name: subquadratic_subq_savant_1_5,
+            display_name: "SubQ Savant 1.5",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         TencentHyMt2Lite {
             model_name: "tencent/hy-mt2-lite",
             constructor_name: tencent_hy_mt2_lite,
@@ -2860,6 +2884,12 @@ model_capabilities! {
             display_name: "Tencent Hy4 Preview",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        TencentHy41Flash {
+            model_name: "tencent/hy4.1-flash",
+            constructor_name: tencent_hy4_1_flash,
+            display_name: "Tencent Hy4.1 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ThinkingmachinesInkling {
             model_name: "thinkingmachines/inkling",
             constructor_name: thinkingmachines_inkling,
@@ -2901,6 +2931,24 @@ model_capabilities! {
             constructor_name: topaz_wonder_3_5,
             display_name: "Wonder 3.5",
             capabilities: [ImageInputSupport, ImageOutputSupport, TextInputSupport]
+        },
+        UpstageSolarMini45 {
+            model_name: "upstage/solar-mini-4.5",
+            constructor_name: upstage_solar_mini_4_5,
+            display_name: "Solar Mini 4.5",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        UpstageSolarPro4 {
+            model_name: "upstage/solar-pro-4",
+            constructor_name: upstage_solar_pro_4,
+            display_name: "Solar Pro 4",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VercelAuto {
+            model_name: "vercel/auto",
+            constructor_name: vercel_auto,
+            display_name: "Auto",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         VercelV010Md {
             model_name: "vercel/v0-1.0-md",

@@ -400,6 +400,12 @@ model_capabilities! {
             display_name: "Claude Fable 5 (EU)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        EuAnthropicClaudeFable52 {
+            model_name: "eu.anthropic.claude-fable-5-2",
+            constructor_name: eu_anthropic_claude_fable_5_2,
+            display_name: "Claude Fable 5.2 (EU)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         EuAnthropicClaudeHaiku4520251001V10 {
             model_name: "eu.anthropic.claude-haiku-4-5-20251001-v1:0",
             constructor_name: eu_anthropic_claude_haiku_4_5_20251001_v1_0,
@@ -550,6 +556,12 @@ model_capabilities! {
             display_name: "Claude Opus 5.5 (Global)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        GlobalAnthropicClaudeOpus56 {
+            model_name: "global.anthropic.claude-opus-5-6",
+            constructor_name: global_anthropic_claude_opus_5_6,
+            display_name: "Claude Opus 5.6 (Global)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         GlobalAnthropicClaudeSonnet46 {
             model_name: "global.anthropic.claude-sonnet-4-6",
             constructor_name: global_anthropic_claude_sonnet_4_6,
@@ -566,6 +578,12 @@ model_capabilities! {
             model_name: "global.anthropic.claude-sonnet-5-5",
             constructor_name: global_anthropic_claude_sonnet_5_5,
             display_name: "Claude Sonnet 5.5 (Global)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        GlobalAnthropicClaudeSonnet56 {
+            model_name: "global.anthropic.claude-sonnet-5-6",
+            constructor_name: global_anthropic_claude_sonnet_5_6,
+            display_name: "Claude Sonnet 5.6 (Global)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         GlobalMoonshotaiKimiK3 {
@@ -729,6 +747,12 @@ model_capabilities! {
             constructor_name: in_anthropic_claude_sonnet_5,
             display_name: "Claude Sonnet 5 (India)",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        InAnthropicClaudeSonnet56 {
+            model_name: "in.anthropic.claude-sonnet-5-6",
+            constructor_name: in_anthropic_claude_sonnet_5_6,
+            display_name: "Claude Sonnet 5.6 (India)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         InMoonshotaiKimiK3 {
             model_name: "in.moonshotai.kimi-k3",
@@ -1258,6 +1282,12 @@ model_capabilities! {
             display_name: "Claude Opus 5.5 (US)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        UsAnthropicClaudeOpus56 {
+            model_name: "us.anthropic.claude-opus-5-6",
+            constructor_name: us_anthropic_claude_opus_5_6,
+            display_name: "Claude Opus 5.6 (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         UsAnthropicClaudeSonnet46 {
             model_name: "us.anthropic.claude-sonnet-4-6",
             constructor_name: us_anthropic_claude_sonnet_4_6,
@@ -1274,6 +1304,12 @@ model_capabilities! {
             model_name: "us.anthropic.claude-sonnet-5-5",
             constructor_name: us_anthropic_claude_sonnet_5_5,
             display_name: "Claude Sonnet 5.5 (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        UsAnthropicClaudeSonnet56 {
+            model_name: "us.anthropic.claude-sonnet-5-6",
+            constructor_name: us_anthropic_claude_sonnet_5_6,
+            display_name: "Claude Sonnet 5.6 (US)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         UsMistralPixtralLarge2502V10 {

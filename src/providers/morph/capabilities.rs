@@ -64,6 +64,12 @@ model_capabilities! {
             display_name: "GLM-5.3-Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        MorphGlm54 {
+            model_name: "morph-glm54",
+            constructor_name: morph_glm54,
+            display_name: "GLM-5.4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         MorphKimik3 {
             model_name: "morph-kimik3",
             constructor_name: morph_kimik3,

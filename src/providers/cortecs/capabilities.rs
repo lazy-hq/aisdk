@@ -466,6 +466,12 @@ model_capabilities! {
             display_name: "Hy4 flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        Hy41Flash {
+            model_name: "hy4.1-flash",
+            constructor_name: hy4_1_flash,
+            display_name: "Hy4.1 flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Inkling2Small {
             model_name: "inkling-2-small",
             constructor_name: inkling_2_small,
