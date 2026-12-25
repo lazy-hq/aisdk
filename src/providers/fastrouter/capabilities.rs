@@ -64,6 +64,12 @@ model_capabilities! {
             display_name: "Claude Opus 5.5",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AnthropicClaudeOpus56 {
+            model_name: "anthropic/claude-opus-5.6",
+            constructor_name: anthropic_claude_opus_5_6,
+            display_name: "Claude Opus 5.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AnthropicClaudeSonnet4 {
             model_name: "anthropic/claude-sonnet-4",
             constructor_name: anthropic_claude_sonnet_4,
@@ -86,6 +92,12 @@ model_capabilities! {
             model_name: "anthropic/claude-sonnet-5.5",
             constructor_name: anthropic_claude_sonnet_5_5,
             display_name: "Claude Sonnet 5.5",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AnthropicClaudeSonnet56 {
+            model_name: "anthropic/claude-sonnet-5.6",
+            constructor_name: anthropic_claude_sonnet_5_6,
+            display_name: "Claude Sonnet 5.6",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         BytedanceSeedance2 {
@@ -148,6 +160,24 @@ model_capabilities! {
             display_name: "Gemini 3.5 Flash Lite",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        GoogleGemini4Carbon {
+            model_name: "google/gemini-4-carbon",
+            constructor_name: google_gemini_4_carbon,
+            display_name: "Gemini 4 Carbon",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        GoogleGemini4Hydrogen {
+            model_name: "google/gemini-4-hydrogen",
+            constructor_name: google_gemini_4_hydrogen,
+            display_name: "Gemini 4 Hydrogen",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        GoogleGemini4Neon {
+            model_name: "google/gemini-4-neon",
+            constructor_name: google_gemini_4_neon,
+            display_name: "Gemini 4 Neon",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         GoogleGemma431bIt {
             model_name: "google/gemma-4-31b-it",
             constructor_name: google_gemma_4_31b_it,
@@ -184,6 +214,18 @@ model_capabilities! {
             display_name: "Lucid Realism",
             capabilities: [ImageOutputSupport, TextInputSupport]
         },
+        MetaMuseEmber10 {
+            model_name: "meta/muse-ember-1.0",
+            constructor_name: meta_muse_ember_1_0,
+            display_name: "Muse Ember",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        MetaMuseSpark12 {
+            model_name: "meta/muse-spark-1.2",
+            constructor_name: meta_muse_spark_1_2,
+            display_name: "Muse Spark 1.2",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         MinimaxMinimaxM27 {
             model_name: "minimax/minimax-m2.7",
             constructor_name: minimax_minimax_m2_7,
@@ -196,6 +238,12 @@ model_capabilities! {
             display_name: "MiniMax-M2.7-highspeed",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MinimaxMinimaxM31Flash {
+            model_name: "minimax/minimax-m3.1-flash",
+            constructor_name: minimax_minimax_m3_1_flash,
+            display_name: "MiniMax-M3.1-Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         MoonshotaiKimiK2 {
             model_name: "moonshotai/kimi-k2",
             constructor_name: moonshotai_kimi_k2,
@@ -206,6 +254,12 @@ model_capabilities! {
             model_name: "moonshotai/kimi-k2.6",
             constructor_name: moonshotai_kimi_k2_6,
             display_name: "Kimi K2.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        MoonshotaiKimiK3 {
+            model_name: "moonshotai/kimi-k3",
+            constructor_name: moonshotai_kimi_k3,
+            display_name: "Kimi K3",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MoonshotaiKimiK31Pro {
@@ -334,6 +388,24 @@ model_capabilities! {
             display_name: "GPT-6.1 Terra",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        OpenaiGpt62Astra {
+            model_name: "openai/gpt-6.2-astra",
+            constructor_name: openai_gpt_6_2_astra,
+            display_name: "GPT-6.2 Astra",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        OpenaiGpt62Sol {
+            model_name: "openai/gpt-6.2-sol",
+            constructor_name: openai_gpt_6_2_sol,
+            display_name: "GPT-6.2 Sol",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        OpenaiGpt63Astra {
+            model_name: "openai/gpt-6.3-astra",
+            constructor_name: openai_gpt_6_3_astra,
+            display_name: "GPT-6.3 Astra",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         OpenaiGptImage2 {
             model_name: "openai/gpt-image-2",
             constructor_name: openai_gpt_image_2,
@@ -358,6 +430,12 @@ model_capabilities! {
             display_name: "Qwen3 Coder",
             capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        QwenQwen435bA3b {
+            model_name: "qwen/qwen4-35b-a3b",
+            constructor_name: qwen_qwen4_35b_a3b,
+            display_name: "Qwen4 35B-A3B",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         SarvamSarvam105b {
             model_name: "sarvam/sarvam-105b",
             constructor_name: sarvam_sarvam_105b,
@@ -380,6 +458,12 @@ model_capabilities! {
             model_name: "x-ai/grok-4.3",
             constructor_name: x_ai_grok_4_3,
             display_name: "Grok 4.3",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        XAiGrok45 {
+            model_name: "x-ai/grok-4.5",
+            constructor_name: x_ai_grok_4_5,
+            display_name: "Grok 4.5",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         XAiGrok46 {

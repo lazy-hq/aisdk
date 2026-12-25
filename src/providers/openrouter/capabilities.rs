@@ -184,6 +184,12 @@ model_capabilities! {
             display_name: "Claude Opus 5.5",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AnthropicClaudeOpus56 {
+            model_name: "anthropic/claude-opus-5.6",
+            constructor_name: anthropic_claude_opus_5_6,
+            display_name: "Claude Opus 5.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AnthropicClaudeSonnet4 {
             model_name: "anthropic/claude-sonnet-4",
             constructor_name: anthropic_claude_sonnet_4,
@@ -212,6 +218,12 @@ model_capabilities! {
             model_name: "anthropic/claude-sonnet-5.5",
             constructor_name: anthropic_claude_sonnet_5_5,
             display_name: "Claude Sonnet 5.5",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AnthropicClaudeSonnet56 {
+            model_name: "anthropic/claude-sonnet-5.6",
+            constructor_name: anthropic_claude_sonnet_5_6,
+            display_name: "Claude Sonnet 5.6",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ArceeAiTrinityLargePreviewFree {
@@ -1510,6 +1522,12 @@ model_capabilities! {
             display_name: "Kimi K3.1 Pro",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        MoonshotaiKimiK31ProTee {
+            model_name: "moonshotai/kimi-k3.1-pro:tee",
+            constructor_name: moonshotai_kimi_k3_1_pro_tee,
+            display_name: "Kimi K3.1 Pro (TEE)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         MoonshotaiKimiK3Tee {
             model_name: "moonshotai/kimi-k3:tee",
             constructor_name: moonshotai_kimi_k3_tee,
@@ -2114,7 +2132,7 @@ model_capabilities! {
             model_name: "openrouter/pareto-code",
             constructor_name: openrouter_pareto_code,
             display_name: "Pareto Code Router",
-            capabilities: [TextInputSupport, TextOutputSupport]
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         OpenrouterSherlockDashAlpha {
             model_name: "openrouter/sherlock-dash-alpha",
@@ -2704,6 +2722,12 @@ model_capabilities! {
             display_name: "Summarize",
             capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport]
         },
+        ScaledownToolcallFast {
+            model_name: "scaledown/toolcall-fast",
+            constructor_name: scaledown_toolcall_fast,
+            display_name: "Toolcall Fast",
+            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ScaledownToolcallFastFree {
             model_name: "scaledown/toolcall-fast:free",
             constructor_name: scaledown_toolcall_fast_free,
@@ -2770,6 +2794,12 @@ model_capabilities! {
             display_name: "Step 5 Preview",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        SubquadraticSubqSavant15 {
+            model_name: "subquadratic/subq-savant-1.5",
+            constructor_name: subquadratic_subq_savant_1_5,
+            display_name: "SubQ Savant 1.5",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         TencentHunyuanA13bInstruct {
             model_name: "tencent/hunyuan-a13b-instruct",
             constructor_name: tencent_hunyuan_a13b_instruct,
@@ -2823,6 +2853,12 @@ model_capabilities! {
             constructor_name: tencent_hy4_preview,
             display_name: "Hy4 preview",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        TencentHy41Flash {
+            model_name: "tencent/hy4.1-flash",
+            constructor_name: tencent_hy4_1_flash,
+            display_name: "Hy4.1 flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ThedrummerCydonia24bV41 {
             model_name: "thedrummer/cydonia-24b-v4.1",
@@ -3326,6 +3362,12 @@ model_capabilities! {
             model_name: "~moonshotai/kimi-pro-latest",
             constructor_name: moonshotai_kimi_pro_latest,
             display_name: "Kimi Pro Latest",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        MoonshotaiKimiProLatestTee {
+            model_name: "~moonshotai/kimi-pro-latest:tee",
+            constructor_name: moonshotai_kimi_pro_latest_tee,
+            display_name: "Kimi Pro Latest (TEE)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         OpenaiGptAstraLatest {

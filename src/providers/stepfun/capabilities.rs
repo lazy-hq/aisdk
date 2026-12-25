@@ -10,6 +10,12 @@ use crate::providers::stepfun::Stepfun;
 model_capabilities! {
     provider: Stepfun,
     models: {
+        DeepseekV41Flash {
+            model_name: "deepseek-v4.1-flash",
+            constructor_name: deepseek_v4_1_flash,
+            display_name: "DeepSeek V4.1 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         Step132k {
             model_name: "step-1-32k",
             constructor_name: step_1_32k,

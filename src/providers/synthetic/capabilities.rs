@@ -112,6 +112,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1017",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        HfDeepseekAiDeepseekV41Flash1214 {
+            model_name: "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            constructor_name: hf_deepseek_ai_deepseek_v4_1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         HfMetaLlamaLlama31405bInstruct {
             model_name: "hf:meta-llama/Llama-3.1-405B-Instruct",
             constructor_name: hf_meta_llama_llama_3_1_405b_instruct,
@@ -194,7 +200,13 @@ model_capabilities! {
             model_name: "hf:openai/gpt-oss-120b",
             constructor_name: hf_openai_gpt_oss_120b,
             display_name: "GPT OSS 120B",
-            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        HfThinkingmachinesInkling2Mini {
+            model_name: "hf:thinkingmachines/Inkling-2-Mini",
+            constructor_name: hf_thinkingmachines_inkling_2_mini,
+            display_name: "Inkling 2 Mini",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         HfZaiOrgGlm46 {
             model_name: "hf:zai-org/GLM-4.6",
@@ -212,7 +224,7 @@ model_capabilities! {
             model_name: "hf:zai-org/GLM-4.7-Flash",
             constructor_name: hf_zai_org_glm_4_7_flash,
             display_name: "GLM-4.7-Flash",
-            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         HfZaiOrgGlm53 {
             model_name: "hf:zai-org/GLM-5.3",

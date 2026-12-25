@@ -218,7 +218,7 @@ model_capabilities! {
             model_name: "glm-5.4",
             constructor_name: glm_5_4,
             display_name: "GLM-5.4",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         KimiK2Thinking {
             model_name: "kimi-k2-thinking",

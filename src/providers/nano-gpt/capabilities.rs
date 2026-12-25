@@ -658,6 +658,12 @@ model_capabilities! {
             display_name: "Abliterated Model Large V2",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AbliterationAiArlen1 {
+            model_name: "abliteration-ai/arlen-1",
+            constructor_name: abliteration_ai_arlen_1,
+            display_name: "Arlen 1",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Agnes30Flash {
             model_name: "agnes-3.0-flash",
             constructor_name: agnes_3_0_flash,
@@ -922,6 +928,12 @@ model_capabilities! {
             display_name: "Claude Opus 5.5",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AnthropicClaudeOpus56 {
+            model_name: "anthropic/claude-opus-5.6",
+            constructor_name: anthropic_claude_opus_5_6,
+            display_name: "Claude Opus 5.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AnthropicClaudeOpusLatest {
             model_name: "anthropic/claude-opus-latest",
             constructor_name: anthropic_claude_opus_latest,
@@ -970,6 +982,12 @@ model_capabilities! {
             display_name: "Claude Sonnet 5.5 Thinking",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AnthropicClaudeSonnet56 {
+            model_name: "anthropic/claude-sonnet-5.6",
+            constructor_name: anthropic_claude_sonnet_5_6,
+            display_name: "Claude Sonnet 5.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AnthropicClaudeSonnet5Thinking {
             model_name: "anthropic/claude-sonnet-5:thinking",
             constructor_name: anthropic_claude_sonnet_5_thinking,
@@ -987,6 +1005,18 @@ model_capabilities! {
             constructor_name: arcee_ai_trinity_large_thinking,
             display_name: "Trinity Large Thinking",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ArnictDeepseekV41Flash1214Uncensored {
+            model_name: "arnict/deepseek-v4.1-flash-1214-uncensored",
+            constructor_name: arnict_deepseek_v4_1_flash_1214_uncensored,
+            display_name: "DeepSeek V4.1 Flash 1214 Uncensored (FP8)",
+            capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ArnictDeepseekV41Flash1214UncensoredThinking {
+            model_name: "arnict/deepseek-v4.1-flash-1214-uncensored:thinking",
+            constructor_name: arnict_deepseek_v4_1_flash_1214_uncensored_thinking,
+            display_name: "DeepSeek V4.1 Flash 1214 Uncensored (FP8) Thinking",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ArnictSillyingBeta {
             model_name: "arnict/sillying-beta",
@@ -2158,6 +2188,12 @@ model_capabilities! {
             display_name: "LongCat 2.0 Thinking",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        LyberCyberseek1214 {
+            model_name: "lyber/cyberseek-1214",
+            constructor_name: lyber_cyberseek_1214,
+            display_name: "CyberSeek 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         LyberDeepseekV41Flash1017Abliterated {
             model_name: "lyber/deepseek-v4.1-flash-1017-abliterated",
             constructor_name: lyber_deepseek_v4_1_flash_1017_abliterated,
@@ -2181,6 +2217,12 @@ model_capabilities! {
             constructor_name: lyber_ergo_abliterated,
             display_name: "Ergo Abliterated",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        LyberHy41FlashAbliterated {
+            model_name: "lyber/hy4.1-flash-abliterated",
+            constructor_name: lyber_hy4_1_flash_abliterated,
+            display_name: "HY4.1 Flash Uncensored NVFP4",
+            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         LyberKimiK31ProAbliterated {
             model_name: "lyber/kimi-k3.1-pro-abliterated",
@@ -3226,6 +3268,12 @@ model_capabilities! {
             display_name: "OrcaCyber GLM 5.3 Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        OrcaOrcacyberGlm54 {
+            model_name: "orca/orcacyber-glm-5.4",
+            constructor_name: orca_orcacyber_glm_5_4,
+            display_name: "OrcaCyber GLM 5.4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         OrcaOrcacyberHy4 {
             model_name: "orca/orcacyber-hy4",
             constructor_name: orca_orcacyber_hy4,
@@ -4084,6 +4132,12 @@ model_capabilities! {
             display_name: "Tencent Hy4 Preview",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        TencentHy41Flash {
+            model_name: "tencent/hy4.1-flash",
+            constructor_name: tencent_hy4_1_flash,
+            display_name: "Tencent Hy4.1 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ThinkingmachinesInklingSmall {
             model_name: "thinkingmachines/Inkling-Small",
             constructor_name: thinkingmachines_inkling_small,
@@ -4131,6 +4185,12 @@ model_capabilities! {
             constructor_name: unbiased_pareto_26_9,
             display_name: "Pareto 26.9",
             capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        UncensoredlabsMistral5NanoAbliterated {
+            model_name: "uncensoredlabs/mistral-5-nano-abliterated",
+            constructor_name: uncensoredlabs_mistral_5_nano_abliterated,
+            display_name: "Mistral 5 Nano Abliterated",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Undi95RemmSlerpL213b {
             model_name: "undi95/remm-slerp-l2-13b",
@@ -4587,6 +4647,12 @@ model_capabilities! {
             constructor_name: z_ai_glm_5_4,
             display_name: "GLM 5.4",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        ZAiGlm54Abliterated {
+            model_name: "z-ai/glm-5.4-abliterated",
+            constructor_name: z_ai_glm_5_4_abliterated,
+            display_name: "GLM 5.4 Abliterated",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ZAiGlm54Thinking {
             model_name: "z-ai/glm-5.4:thinking",

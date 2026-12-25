@@ -112,6 +112,12 @@ model_capabilities! {
             display_name: "Claude Opus 5.5",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ClaudeOpus56 {
+            model_name: "claude-opus-5-6",
+            constructor_name: claude_opus_5_6,
+            display_name: "Claude Opus 5.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ClaudeSonnet45 {
             model_name: "claude-sonnet-4-5",
             constructor_name: claude_sonnet_4_5,
@@ -147,6 +153,12 @@ model_capabilities! {
             constructor_name: claude_sonnet_5_5,
             display_name: "Claude Sonnet 5.5",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ClaudeSonnet56 {
+            model_name: "claude-sonnet-5-6",
+            constructor_name: claude_sonnet_5_6,
+            display_name: "Claude Sonnet 5.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         CodingGlm47 {
             model_name: "coding-glm-4.7",
@@ -662,6 +674,12 @@ model_capabilities! {
             model_name: "gpt-6.2-sol",
             constructor_name: gpt_6_2_sol,
             display_name: "GPT-6.2 Sol",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        Gpt63Astra {
+            model_name: "gpt-6.3-astra",
+            constructor_name: gpt_6_3_astra,
+            display_name: "GPT-6.3 Astra",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         GptImage15 {

@@ -52,6 +52,12 @@ model_capabilities! {
             display_name: "MiniMax-M3.1-Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        MinimaxM4 {
+            model_name: "MiniMax-M4",
+            constructor_name: minimax_m4,
+            display_name: "MiniMax-M4",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         Chatgpt4oLatest {
             model_name: "chatgpt-4o-latest",
             constructor_name: chatgpt_4o_latest,
@@ -148,6 +154,12 @@ model_capabilities! {
             display_name: "Claude Opus 5.5",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ClaudeOpus56 {
+            model_name: "claude-opus-5-6",
+            constructor_name: claude_opus_5_6,
+            display_name: "Claude Opus 5.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ClaudeOpus5Thinking {
             model_name: "claude-opus-5-thinking",
             constructor_name: claude_opus_5_thinking,
@@ -190,6 +202,12 @@ model_capabilities! {
             display_name: "Claude Sonnet 5.5",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ClaudeSonnet56 {
+            model_name: "claude-sonnet-5-6",
+            constructor_name: claude_sonnet_5_6,
+            display_name: "Claude Sonnet 5.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekChat {
             model_name: "deepseek-chat",
             constructor_name: deepseek_chat,
@@ -219,6 +237,12 @@ model_capabilities! {
             constructor_name: deepseek_v3_2_thinking,
             display_name: "DeepSeek-V3.2-Thinking",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        DeepseekV41Flash1214 {
+            model_name: "deepseek-v4.1-flash-1214",
+            constructor_name: deepseek_v4_1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DoubaoSeed16Thinking250715 {
             model_name: "doubao-seed-1-6-thinking-250715",
@@ -382,6 +406,12 @@ model_capabilities! {
             display_name: "Gemini 4 Hydrogen",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        Gemini4Neon {
+            model_name: "gemini-4-neon",
+            constructor_name: gemini_4_neon,
+            display_name: "Gemini 4 Neon",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         Glm45 {
             model_name: "glm-4.5",
             constructor_name: glm_4_5,
@@ -446,6 +476,12 @@ model_capabilities! {
             model_name: "glm-5.3-flash",
             constructor_name: glm_5_3_flash,
             display_name: "GLM-5.3-Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        Glm54 {
+            model_name: "glm-5.4",
+            constructor_name: glm_5_4,
+            display_name: "GLM-5.4",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         Glm5vTurbo {
@@ -634,6 +670,12 @@ model_capabilities! {
             display_name: "GPT-6.2 Sol",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        Gpt63Astra {
+            model_name: "gpt-6.3-astra",
+            constructor_name: gpt_6_3_astra,
+            display_name: "GPT-6.3 Astra",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Grok41FastNonReasoning {
             model_name: "grok-4-1-fast-non-reasoning",
             constructor_name: grok_4_1_fast_non_reasoning,
@@ -740,6 +782,12 @@ model_capabilities! {
             model_name: "kimi-k3.1-pro",
             constructor_name: kimi_k3_1_pro,
             display_name: "Kimi K3.1 Pro",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        KimiK31ProHighspeed {
+            model_name: "kimi-k3.1-pro-highspeed",
+            constructor_name: kimi_k3_1_pro_highspeed,
+            display_name: "Kimi K3.1 Pro Highspeed",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         Ministral14b2512 {
@@ -867,6 +915,12 @@ model_capabilities! {
             constructor_name: qwen3_8_max,
             display_name: "Qwen3.8 Max",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        Qwen38OmniFlash {
+            model_name: "qwen3.8-omni-flash",
+            constructor_name: qwen3_8_omni_flash,
+            display_name: "Qwen3.8 Omni Flash",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         Qwen4Max {
             model_name: "qwen4-max",

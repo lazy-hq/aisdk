@@ -76,6 +76,12 @@ model_capabilities! {
             display_name: "Claude Opus 5.5",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ClaudeOpus56 {
+            model_name: "claude-opus-5.6",
+            constructor_name: claude_opus_5_6,
+            display_name: "Claude Opus 5.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ClaudeSonnet4 {
             model_name: "claude-sonnet-4",
             constructor_name: claude_sonnet_4,
@@ -104,6 +110,12 @@ model_capabilities! {
             model_name: "claude-sonnet-5.5",
             constructor_name: claude_sonnet_5_5,
             display_name: "Claude Sonnet 5.5",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ClaudeSonnet56 {
+            model_name: "claude-sonnet-5.6",
+            constructor_name: claude_sonnet_5_6,
+            display_name: "Claude Sonnet 5.6",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Gemini25Pro {

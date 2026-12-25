@@ -62,7 +62,7 @@ model_capabilities! {
             model_name: "@cf/daily-co/phonellm-mini-alpha-2",
             constructor_name: cf_daily_co_phonellm_mini_alpha_2,
             display_name: "PhoneLLM Mini Alpha 2",
-            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DeepgramAura2En {
             model_name: "@cf/deepgram/aura-2-en",

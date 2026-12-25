@@ -112,6 +112,12 @@ model_capabilities! {
             display_name: "MiniMax-M3.1-Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MotifTechnologiesMotif3 {
+            model_name: "Motif-Technologies/Motif-3",
+            constructor_name: motif_technologies_motif_3,
+            display_name: "Motif 3",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         NousresearchHermes3Llama3170b {
             model_name: "NousResearch/Hermes-3-Llama-3.1-70B",
             constructor_name: nousresearch_hermes_3_llama_3_1_70b,
@@ -814,6 +820,12 @@ model_capabilities! {
             display_name: "Hy4 preview",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        TencentHy41Flash {
+            model_name: "tencent/Hy4.1-flash",
+            constructor_name: tencent_hy4_1_flash,
+            display_name: "Hy4.1 flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ThinkingmachinesInkling {
             model_name: "thinkingmachines/Inkling",
             constructor_name: thinkingmachines_inkling,
@@ -927,6 +939,12 @@ model_capabilities! {
             constructor_name: zai_org_glm_5_3_flash,
             display_name: "GLM-5.3-Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ZaiOrgGlm54 {
+            model_name: "zai-org/GLM-5.4",
+            constructor_name: zai_org_glm_5_4,
+            display_name: "GLM-5.4",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
     }
 }

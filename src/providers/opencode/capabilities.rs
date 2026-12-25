@@ -106,6 +106,12 @@ model_capabilities! {
             display_name: "Claude Opus 5.5",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ClaudeOpus56 {
+            model_name: "claude-opus-5-6",
+            constructor_name: claude_opus_5_6,
+            display_name: "Claude Opus 5.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ClaudeSonnet4 {
             model_name: "claude-sonnet-4",
             constructor_name: claude_sonnet_4,
@@ -134,6 +140,12 @@ model_capabilities! {
             model_name: "claude-sonnet-5-5",
             constructor_name: claude_sonnet_5_5,
             display_name: "Claude Sonnet 5.5",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ClaudeSonnet56 {
+            model_name: "claude-sonnet-5-6",
+            constructor_name: claude_sonnet_5_6,
+            display_name: "Claude Sonnet 5.6",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         CroutonAlphaFree {
@@ -730,10 +742,22 @@ model_capabilities! {
             display_name: "Seaglass Alpha Free",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        SubqSavant14 {
+            model_name: "subq-savant-1.4",
+            constructor_name: subq_savant_1_4,
+            display_name: "SubQ Savant 1.4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         SubqSavant14Free {
             model_name: "subq-savant-1.4-free",
             constructor_name: subq_savant_1_4_free,
             display_name: "SubQ Savant 1.4 Free",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        SubqSavant15 {
+            model_name: "subq-savant-1.5",
+            constructor_name: subq_savant_1_5,
+            display_name: "SubQ Savant 1.5",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         TidepoolAlphaFree {

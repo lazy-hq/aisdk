@@ -56,7 +56,7 @@ model_capabilities! {
             model_name: "glm-5.4",
             constructor_name: glm_5_4,
             display_name: "GLM-5.4",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         KimiK3 {
             model_name: "kimi-k3",
@@ -80,7 +80,7 @@ model_capabilities! {
             model_name: "kimi/kimi-k3",
             constructor_name: kimi_kimi_k3,
             display_name: "Kimi K3",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MindlabMacaronV1Tall {
             model_name: "mindlab/macaron-v1-tall",

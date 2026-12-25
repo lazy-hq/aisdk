@@ -178,6 +178,12 @@ model_capabilities! {
             display_name: "Claude Opus 5.5 Fast",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ClaudeOpus56 {
+            model_name: "claude-opus-5-6",
+            constructor_name: claude_opus_5_6,
+            display_name: "Claude Opus 5.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ClaudeSonnet420250514 {
             model_name: "claude-sonnet-4-20250514",
             constructor_name: claude_sonnet_4_20250514,
@@ -206,6 +212,12 @@ model_capabilities! {
             model_name: "claude-sonnet-5-5",
             constructor_name: claude_sonnet_5_5,
             display_name: "Claude Sonnet 5.5",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ClaudeSonnet56 {
+            model_name: "claude-sonnet-5-6",
+            constructor_name: claude_sonnet_5_6,
+            display_name: "Claude Sonnet 5.6",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DeepseekAiDeepseekR1 {
@@ -836,6 +848,12 @@ model_capabilities! {
             model_name: "zai-org/GLM-5.3-Flash",
             constructor_name: zai_org_glm_5_3_flash,
             display_name: "GLM-5.3-Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ZaiOrgGlm54 {
+            model_name: "zai-org/GLM-5.4",
+            constructor_name: zai_org_glm_5_4,
+            display_name: "GLM-5.4",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ZaiOrgGlm45 {

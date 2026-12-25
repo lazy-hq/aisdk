@@ -220,6 +220,18 @@ model_capabilities! {
             display_name: "Claude Opus 5.5 (US)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        ClaudeOpus56 {
+            model_name: "claude-opus-5-6",
+            constructor_name: claude_opus_5_6,
+            display_name: "Claude Opus 5.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ClaudeOpus56Eu {
+            model_name: "claude-opus-5-6@eu",
+            constructor_name: claude_opus_5_6_eu,
+            display_name: "Claude Opus 5.6 (EU)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ClaudeOpus5Apac {
             model_name: "claude-opus-5@apac",
             constructor_name: claude_opus_5_apac,
@@ -302,6 +314,18 @@ model_capabilities! {
             model_name: "claude-sonnet-5-5@us",
             constructor_name: claude_sonnet_5_5_us,
             display_name: "Claude Sonnet 5.5 (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ClaudeSonnet56 {
+            model_name: "claude-sonnet-5-6",
+            constructor_name: claude_sonnet_5_6,
+            display_name: "Claude Sonnet 5.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ClaudeSonnet56Eu {
+            model_name: "claude-sonnet-5-6@eu",
+            constructor_name: claude_sonnet_5_6_eu,
+            display_name: "Claude Sonnet 5.6 (EU)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ClaudeSonnet5Apac {
