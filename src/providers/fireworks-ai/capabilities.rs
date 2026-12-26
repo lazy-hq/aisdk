@@ -124,6 +124,12 @@ model_capabilities! {
             display_name: "Hy4 flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AccountsFireworksModelsHy4p1Flash {
+            model_name: "accounts/fireworks/models/hy4p1-flash",
+            constructor_name: accounts_fireworks_models_hy4p1_flash,
+            display_name: "Hy4.1 flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AccountsFireworksModelsInkling2Mini {
             model_name: "accounts/fireworks/models/inkling-2-mini",
             constructor_name: accounts_fireworks_models_inkling_2_mini,
