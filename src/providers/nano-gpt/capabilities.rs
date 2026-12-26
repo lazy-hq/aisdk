@@ -2098,6 +2098,12 @@ model_capabilities! {
             display_name: "Ling 3.2 Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        InclusionaiLing33Flash {
+            model_name: "inclusionai/ling-3.3-flash",
+            constructor_name: inclusionai_ling_3_3_flash,
+            display_name: "Ling 3.3 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         InclusionaiLingsante31AirVl {
             model_name: "inclusionai/lingsante-3.1-air-vl",
             constructor_name: inclusionai_lingsante_3_1_air_vl,
@@ -2385,6 +2391,18 @@ model_capabilities! {
             constructor_name: microsoft_wizardlm_2_8x22b,
             display_name: "WizardLM-2 8x22B",
             capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport]
+        },
+        MindlabMacaronV11VentiMax {
+            model_name: "mindlab/macaron-v1.1-venti-max",
+            constructor_name: mindlab_macaron_v1_1_venti_max,
+            display_name: "Macaron V1.1 Venti Max",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MindlabMacaronV11VentiUltra {
+            model_name: "mindlab/macaron-v1.1-venti-ultra",
+            constructor_name: mindlab_macaron_v1_1_venti_ultra,
+            display_name: "Macaron V1.1 Venti Ultra",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MinimaxMinimax01 {
             model_name: "minimax/minimax-01",
@@ -2714,6 +2732,12 @@ model_capabilities! {
             model_name: "moonshotai/kimi-k3.1-pro-highspeed",
             constructor_name: moonshotai_kimi_k3_1_pro_highspeed,
             display_name: "Kimi K3.1 Pro Highspeed",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        MoonshotaiKimiK32Flash {
+            model_name: "moonshotai/kimi-k3.2-flash",
+            constructor_name: moonshotai_kimi_k3_2_flash,
+            display_name: "Kimi K3.2 Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MoonshotaiKimiLatest {
@@ -4190,6 +4214,12 @@ model_capabilities! {
             model_name: "uncensoredlabs/mistral-5-nano-abliterated",
             constructor_name: uncensoredlabs_mistral_5_nano_abliterated,
             display_name: "Mistral 5 Nano Abliterated",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        UncensoredlabsMuseGlimmer15Abliterated {
+            model_name: "uncensoredlabs/muse-glimmer-1.5-abliterated",
+            constructor_name: uncensoredlabs_muse_glimmer_1_5_abliterated,
+            display_name: "Muse Glimmer 1.5 Abliterated",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Undi95RemmSlerpL213b {

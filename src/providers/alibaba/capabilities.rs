@@ -100,11 +100,23 @@ model_capabilities! {
             display_name: "Macaron V1.1 Venti",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MindlabMacaronV11VentiMax {
+            model_name: "mindlab/macaron-v1.1-venti-max",
+            constructor_name: mindlab_macaron_v1_1_venti_max,
+            display_name: "Macaron V1.1 Venti Max",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         MindlabMacaronV11VentiPro {
             model_name: "mindlab/macaron-v1.1-venti-pro",
             constructor_name: mindlab_macaron_v1_1_venti_pro,
             display_name: "Macaron V1.1 Venti Pro",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MindlabMacaronV11VentiUltra {
+            model_name: "mindlab/macaron-v1.1-venti-ultra",
+            constructor_name: mindlab_macaron_v1_1_venti_ultra,
+            display_name: "Macaron V1.1 Venti Ultra",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         QvqMax {
             model_name: "qvq-max",

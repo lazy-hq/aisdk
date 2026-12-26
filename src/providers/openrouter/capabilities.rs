@@ -1528,6 +1528,12 @@ model_capabilities! {
             display_name: "Kimi K3.1 Pro (TEE)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        MoonshotaiKimiK32Flash {
+            model_name: "moonshotai/kimi-k3.2-flash",
+            constructor_name: moonshotai_kimi_k3_2_flash,
+            display_name: "Kimi K3.2 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         MoonshotaiKimiK3Tee {
             model_name: "moonshotai/kimi-k3:tee",
             constructor_name: moonshotai_kimi_k3_tee,
@@ -2858,6 +2864,12 @@ model_capabilities! {
             model_name: "tencent/hy4.1-flash",
             constructor_name: tencent_hy4_1_flash,
             display_name: "Hy4.1 flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        TencentHy41FlashTee {
+            model_name: "tencent/hy4.1-flash:tee",
+            constructor_name: tencent_hy4_1_flash_tee,
+            display_name: "Hy4.1 flash (TEE)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ThedrummerCydonia24bV41 {
