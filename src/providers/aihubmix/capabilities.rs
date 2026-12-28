@@ -424,6 +424,12 @@ model_capabilities! {
             display_name: "Gemini 4 Neon",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        GeminiHelium {
+            model_name: "gemini-helium",
+            constructor_name: gemini_helium,
+            display_name: "Gemini Helium",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         Gemma426bA4bItFree {
             model_name: "gemma-4-26b-a4b-it-free",
             constructor_name: gemma_4_26b_a4b_it_free,

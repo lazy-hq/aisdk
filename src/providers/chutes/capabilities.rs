@@ -130,6 +130,12 @@ model_capabilities! {
             display_name: "Qwen3 30B A3B Instruct 2507",
             capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        QwenQwen330bA3bInstruct2507Tee {
+            model_name: "Qwen/Qwen3-30B-A3B-Instruct-2507-TEE",
+            constructor_name: qwen_qwen3_30b_a3b_instruct_2507_tee,
+            display_name: "Qwen3 30B A3B Instruct 2507 TEE",
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         QwenQwen332b {
             model_name: "Qwen/Qwen3-32B",
             constructor_name: qwen_qwen3_32b,
@@ -148,6 +154,12 @@ model_capabilities! {
             display_name: "Qwen3 Coder Next",
             capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        QwenQwen3CoderNextTee {
+            model_name: "Qwen/Qwen3-Coder-Next-TEE",
+            constructor_name: qwen_qwen3_coder_next_tee,
+            display_name: "Qwen3 Coder Next TEE",
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         QwenQwen3Next80bA3bInstruct {
             model_name: "Qwen/Qwen3-Next-80B-A3B-Instruct",
             constructor_name: qwen_qwen3_next_80b_a3b_instruct,
@@ -158,6 +170,12 @@ model_capabilities! {
             model_name: "Qwen/Qwen3-VL-235B-A22B-Instruct",
             constructor_name: qwen_qwen3_vl_235b_a22b_instruct,
             display_name: "Qwen3 VL 235B A22B Instruct",
+            capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        QwenQwen3Vl30bA3bInstructTee {
+            model_name: "Qwen/Qwen3-VL-30B-A3B-Instruct-TEE",
+            constructor_name: qwen_qwen3_vl_30b_a3b_instruct_tee,
+            display_name: "Qwen3 VL 30B A3B Instruct TEE",
             capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         QwenQwen3527bTee {
@@ -189,6 +207,12 @@ model_capabilities! {
             constructor_name: qwen_qwen3_8_27b_tee,
             display_name: "Qwen3.8 27B TEE",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        QwenQwen38Flash {
+            model_name: "Qwen/Qwen3.8-Flash",
+            constructor_name: qwen_qwen3_8_flash,
+            display_name: "Qwen3.8 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         QwenQwen38Max0902 {
             model_name: "Qwen/Qwen3.8-Max-0902",
@@ -310,10 +334,22 @@ model_capabilities! {
             display_name: "DeepSeek V3.2 TEE",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekAiDeepseekV4Flash0731 {
+            model_name: "deepseek-ai/DeepSeek-V4-Flash-0731",
+            constructor_name: deepseek_ai_deepseek_v4_flash_0731,
+            display_name: "DeepSeek V4 Flash 0731",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekAiDeepseekV4Flash0731Tee {
             model_name: "deepseek-ai/DeepSeek-V4-Flash-0731-TEE",
             constructor_name: deepseek_ai_deepseek_v4_flash_0731_tee,
             display_name: "DeepSeek V4 Flash 0731 TEE",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        DeepseekAiDeepseekV4Pro {
+            model_name: "deepseek-ai/DeepSeek-V4-Pro",
+            constructor_name: deepseek_ai_deepseek_v4_pro,
+            display_name: "DeepSeek V4 Pro",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DeepseekAiDeepseekV4Pro0813 {
@@ -321,6 +357,12 @@ model_capabilities! {
             constructor_name: deepseek_ai_deepseek_v4_pro_0813,
             display_name: "DeepSeek V4 Pro 0813",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        DeepseekAiDeepseekV41Flash {
+            model_name: "deepseek-ai/DeepSeek-V4.1-Flash",
+            constructor_name: deepseek_ai_deepseek_v4_1_flash,
+            display_name: "DeepSeek V4.1 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DeepseekAiDeepseekV41Flash1017 {
             model_name: "deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -332,6 +374,12 @@ model_capabilities! {
             model_name: "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
             constructor_name: deepseek_ai_deepseek_v4_1_flash_1017_tee,
             display_name: "DeepSeek V4.1 Flash 1017 TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        DeepseekAiDeepseekV41Flash1214 {
+            model_name: "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            constructor_name: deepseek_ai_deepseek_v4_1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DeepseekAiDeepseekV41Flash1214Tee {
@@ -352,6 +400,12 @@ model_capabilities! {
             display_name: "gemma 4 31B turbo TEE",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MetaMuseGlimmer1530bTee {
+            model_name: "meta/Muse-Glimmer-1.5-30B-TEE",
+            constructor_name: meta_muse_glimmer_1_5_30b_tee,
+            display_name: "Muse Glimmer 1.5 30B TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MiromindAiMirothinkerV15235b {
             model_name: "miromind-ai/MiroThinker-v1.5-235B",
             constructor_name: miromind_ai_mirothinker_v1_5_235b,
@@ -362,6 +416,12 @@ model_capabilities! {
             model_name: "mistralai/Devstral-2-123B-Instruct-2512-TEE",
             constructor_name: mistralai_devstral_2_123b_instruct_2512_tee,
             display_name: "Devstral 2 123B Instruct 2512 TEE",
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MistralaiMistralNemoInstruct2407Tee {
+            model_name: "mistralai/Mistral-Nemo-Instruct-2407-TEE",
+            constructor_name: mistralai_mistral_nemo_instruct_2407_tee,
+            display_name: "Mistral Nemo Instruct 2407 TEE",
             capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MoonshotaiKimiK2Instruct0905 {
@@ -399,6 +459,12 @@ model_capabilities! {
             constructor_name: moonshotai_kimi_k3_tee,
             display_name: "Kimi K3 TEE",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        MoonshotaiKimiK31ProTee {
+            model_name: "moonshotai/Kimi-K3.1-Pro-TEE",
+            constructor_name: moonshotai_kimi_k3_1_pro_tee,
+            display_name: "Kimi K3.1 Pro TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         NvidiaNvidiaNemotron3Nano30bA3bBf16 {
             model_name: "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
@@ -440,6 +506,12 @@ model_capabilities! {
             model_name: "tencent/Hy4",
             constructor_name: tencent_hy4,
             display_name: "Hy4",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        TencentHy41FlashTee {
+            model_name: "tencent/Hy4.1-Flash-TEE",
+            constructor_name: tencent_hy4_1_flash_tee,
+            display_name: "Hy4.1 Flash TEE",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ThinkingmachinesInkling2MiniTee {
@@ -609,6 +681,18 @@ model_capabilities! {
             constructor_name: zai_org_glm_5_3,
             display_name: "GLM 5.3",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ZaiOrgGlm53Prime {
+            model_name: "zai-org/GLM-5.3-Prime",
+            constructor_name: zai_org_glm_5_3_prime,
+            display_name: "GLM 5.3 Prime",
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ZaiOrgGlm54 {
+            model_name: "zai-org/GLM-5.4",
+            constructor_name: zai_org_glm_5_4,
+            display_name: "GLM-5.4",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
     }
 }
