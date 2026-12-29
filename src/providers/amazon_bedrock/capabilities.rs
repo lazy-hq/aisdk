@@ -728,7 +728,7 @@ model_capabilities! {
             model_name: "in.anthropic.claude-haiku-4-5-20251001-v1:0",
             constructor_name: in_anthropic_claude_haiku_4_5_20251001_v1_0,
             display_name: "Claude Haiku 4.5 (India)",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         InAnthropicClaudeHaiku55 {
             model_name: "in.anthropic.claude-haiku-5-5",
@@ -740,13 +740,13 @@ model_capabilities! {
             model_name: "in.anthropic.claude-opus-5",
             constructor_name: in_anthropic_claude_opus_5,
             display_name: "Claude Opus 5 (India)",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         InAnthropicClaudeSonnet5 {
             model_name: "in.anthropic.claude-sonnet-5",
             constructor_name: in_anthropic_claude_sonnet_5,
             display_name: "Claude Sonnet 5 (India)",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         InAnthropicClaudeSonnet56 {
             model_name: "in.anthropic.claude-sonnet-5-6",

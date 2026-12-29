@@ -74,7 +74,7 @@ model_capabilities! {
             model_name: "meta-models/muse-spark-open",
             constructor_name: meta_models_muse_spark_open,
             display_name: "Muse Spark Open",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         MoonshotaiKimiK2Instruct0905 {
             model_name: "moonshotai/Kimi-K2-Instruct-0905",

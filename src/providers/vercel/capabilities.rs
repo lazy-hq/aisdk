@@ -1846,6 +1846,12 @@ model_capabilities! {
             display_name: "Kimi K3.1 Pro Highspeed",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MoonshotaiKimiK32Flash {
+            model_name: "moonshotai/kimi-k3.2-flash",
+            constructor_name: moonshotai_kimi_k3_2_flash,
+            display_name: "Kimi K3.2 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MorphMorphV3Fast {
             model_name: "morph/morph-v3-fast",
             constructor_name: morph_morph_v3_fast,

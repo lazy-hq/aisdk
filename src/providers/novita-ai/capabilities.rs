@@ -256,6 +256,12 @@ model_capabilities! {
             display_name: "Ling 3.1 Flash",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        InclusionaiLing33Flash {
+            model_name: "inclusionai/ling-3.3-flash",
+            constructor_name: inclusionai_ling_3_3_flash,
+            display_name: "Ling 3.3 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         KwaipilotKatCoder {
             model_name: "kwaipilot/kat-coder",
             constructor_name: kwaipilot_kat_coder,
