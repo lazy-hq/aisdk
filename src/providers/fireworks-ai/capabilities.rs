@@ -172,6 +172,12 @@ model_capabilities! {
             display_name: "Kimi K3.1 Pro",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AccountsFireworksModelsKimiK3p2Flash {
+            model_name: "accounts/fireworks/models/kimi-k3p2-flash",
+            constructor_name: accounts_fireworks_models_kimi_k3p2_flash,
+            display_name: "Kimi K3.2 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         ModelsMinimaxM2 {
             model_name: "accounts/fireworks/models/minimax-m2",
             constructor_name: models_minimax_m2,
@@ -220,6 +226,12 @@ model_capabilities! {
             display_name: "Nemotron 3 Ultra 550B A55B",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AccountsFireworksModelsNemotron3p5SuperVl {
+            model_name: "accounts/fireworks/models/nemotron-3p5-super-vl",
+            constructor_name: accounts_fireworks_models_nemotron_3p5_super_vl,
+            display_name: "Nemotron 3.5 Super VL 120B A12B",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         AccountsFireworksModelsNemotronLightning3p530bA3b {
             model_name: "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
             constructor_name: accounts_fireworks_models_nemotron_lightning_3p5_30b_a3b,
@@ -267,6 +279,12 @@ model_capabilities! {
             constructor_name: accounts_fireworks_models_ultramarine_1_flash_us,
             display_name: "Ultramarine 1 Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksModelsUltramarine1p5Flash {
+            model_name: "accounts/fireworks/models/ultramarine-1p5-flash",
+            constructor_name: accounts_fireworks_models_ultramarine_1p5_flash,
+            display_name: "Ultramarine 1.5 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AccountsFireworksRoutersDeepseekFlashLatest {
             model_name: "accounts/fireworks/routers/deepseek-flash-latest",
@@ -554,6 +572,12 @@ model_capabilities! {
             model_name: "accounts/fireworks/routers/muse-spark-open-spot",
             constructor_name: accounts_fireworks_routers_muse_spark_open_spot,
             display_name: "Muse Spark Open Spot",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersMuseSparkOpenUltrafast {
+            model_name: "accounts/fireworks/routers/muse-spark-open-ultrafast",
+            constructor_name: accounts_fireworks_routers_muse_spark_open_ultrafast,
+            display_name: "Muse Spark Open Ultra-fast",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AccountsFireworksRoutersNemotron3UltraNvfp4Spot {

@@ -154,6 +154,12 @@ model_capabilities! {
             display_name: "Crouton Alpha Free",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        CruxAlphaFree {
+            model_name: "crux-alpha-free",
+            constructor_name: crux_alpha_free,
+            display_name: "Crux-Alpha Free",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekV4Pro {
             model_name: "deepseek-v4-pro",
             constructor_name: deepseek_v4_pro,

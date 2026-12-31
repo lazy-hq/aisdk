@@ -454,6 +454,12 @@ model_capabilities! {
             display_name: "GLM 5.3 Uncensored TEE",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        TeeGlm54 {
+            model_name: "TEE/glm-5.4",
+            constructor_name: tee_glm_5_4,
+            display_name: "GLM 5.4 TEE",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         TeeGptOss120b {
             model_name: "TEE/gpt-oss-120b",
             constructor_name: tee_gpt_oss_120b,
@@ -513,6 +519,12 @@ model_capabilities! {
             constructor_name: tee_mistral_nemo_instruct_2407,
             display_name: "Mistral Nemo Instruct 2407 TEE",
             capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        TeeMuseGlimmer15 {
+            model_name: "TEE/muse-glimmer-1.5",
+            constructor_name: tee_muse_glimmer_1_5,
+            display_name: "Meta Muse Glimmer 1.5 TEE",
+            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         TeeQwen25Vl72bInstruct {
             model_name: "TEE/qwen2.5-vl-72b-instruct",
@@ -704,7 +716,7 @@ model_capabilities! {
             model_name: "aion-labs/aion-2.0",
             constructor_name: aion_labs_aion_2_0,
             display_name: "AionLabs: Aion-2.0",
-            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AionLabsAion30 {
             model_name: "aion-labs/aion-3.0",
@@ -1040,13 +1052,13 @@ model_capabilities! {
             model_name: "arnict/deepseek-v4.1-flash-1214-uncensored",
             constructor_name: arnict_deepseek_v4_1_flash_1214_uncensored,
             display_name: "DeepSeek V4.1 Flash 1214 Uncensored (FP8)",
-            capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ArnictDeepseekV41Flash1214UncensoredThinking {
             model_name: "arnict/deepseek-v4.1-flash-1214-uncensored:thinking",
             constructor_name: arnict_deepseek_v4_1_flash_1214_uncensored_thinking,
             display_name: "DeepSeek V4.1 Flash 1214 Uncensored (FP8) Thinking",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ArnictSillyingBeta {
             model_name: "arnict/sillying-beta",
@@ -1113,6 +1125,12 @@ model_capabilities! {
             constructor_name: baidu_ernie_light_dt_1_0_intl,
             display_name: "ERNIE Light DT 1.0 (Intl)",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        BscLtAlia40bInstruct {
+            model_name: "bsc-lt/alia-40b-instruct",
+            constructor_name: bsc_lt_alia_40b_instruct,
+            display_name: "ALIA 40B Instruct",
+            capabilities: [StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         BytedanceSeedSeed21Turbo {
             model_name: "bytedance-seed/seed-2-1-turbo",
@@ -1658,7 +1676,7 @@ model_capabilities! {
             model_name: "gemini-3-pro-image-preview",
             constructor_name: gemini_3_pro_image_preview,
             display_name: "Gemini 3 Pro Image",
-            capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport]
+            capabilities: [ImageInputSupport, ImageOutputSupport, TextInputSupport, TextOutputSupport]
         },
         GeminiExp1206 {
             model_name: "gemini-exp-1206",
@@ -1922,7 +1940,7 @@ model_capabilities! {
             model_name: "google/gemini-nano-banana-3",
             constructor_name: google_gemini_nano_banana_3,
             display_name: "Nano Banana 3",
-            capabilities: [AudioInputSupport, ImageInputSupport, TextInputSupport, TextOutputSupport]
+            capabilities: [AudioInputSupport, ImageInputSupport, ImageOutputSupport, TextInputSupport, TextOutputSupport]
         },
         GoogleGeminiProLatest {
             model_name: "google/gemini-pro-latest",
@@ -1965,6 +1983,12 @@ model_capabilities! {
             constructor_name: google_gemma4_31b_splituntied,
             display_name: "Gemma 4 31B Split-Untied",
             capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        HauhaucsQwen3635bA3bUncensoredHauhaucsAggressive {
+            model_name: "hauhaucs/qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive",
+            constructor_name: hauhaucs_qwen3_6_35b_a3b_uncensored_hauhaucs_aggressive,
+            display_name: "Qwen3.6 35B A3B Uncensored (Aggressive)",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         HeabsyCyberheabsy {
             model_name: "heabsy/cyberheabsy",
@@ -2217,6 +2241,18 @@ model_capabilities! {
             constructor_name: liquid_lfm_3_1_7b,
             display_name: "LFM3 1.7B",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        LogitshqDeepseekV41FlashAbliterated {
+            model_name: "logitshq/deepseek-v4.1-flash-abliterated",
+            constructor_name: logitshq_deepseek_v4_1_flash_abliterated,
+            display_name: "DeepSeek V4.1 Flash Abliterated (Logits)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        LogitshqKimiK31ProAbliterated {
+            model_name: "logitshq/kimi-k3.1-pro-abliterated",
+            constructor_name: logitshq_kimi_k3_1_pro_abliterated,
+            display_name: "Kimi K3.1 Pro Abliterated (Logits)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Longcat20 {
             model_name: "longcat-2.0",
@@ -2782,6 +2818,18 @@ model_capabilities! {
             display_name: "Kimi Latest",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        MrfakenameDeepseekV41Flash1214Abliterated {
+            model_name: "mrfakename/deepseek-v4.1-flash-1214-abliterated",
+            constructor_name: mrfakename_deepseek_v4_1_flash_1214_abliterated,
+            display_name: "DeepSeek V4.1 Flash 1214 Abliterated (mrfakename)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MrfakenameDeepseekV41Flash1214AbliteratedThinking {
+            model_name: "mrfakename/deepseek-v4.1-flash-1214-abliterated:thinking",
+            constructor_name: mrfakename_deepseek_v4_1_flash_1214_abliterated_thinking,
+            display_name: "DeepSeek V4.1 Flash 1214 Abliterated Thinking (mrfakename)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         NanoGptHelp {
             model_name: "nano-gpt-help",
             constructor_name: nano_gpt_help,
@@ -2834,6 +2882,12 @@ model_capabilities! {
             model_name: "nex-agi/nex-n2.6",
             constructor_name: nex_agi_nex_n2_6,
             display_name: "Nex N2.6",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        NipuxBlitz1 {
+            model_name: "nipux/blitz-1",
+            constructor_name: nipux_blitz_1,
+            display_name: "Nipux Blitz-1",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         NodecodeCyberV1 {
@@ -3286,6 +3340,18 @@ model_capabilities! {
             display_name: "OpenAI o3-pro (2025-06-10)",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        OpenuncensoredDeepseekRsi {
+            model_name: "openuncensored/deepseek-rsi",
+            constructor_name: openuncensored_deepseek_rsi,
+            display_name: "DeepSeek-RSI",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        OpenuncensoredDeepseekRsiThinking {
+            model_name: "openuncensored/deepseek-rsi:thinking",
+            constructor_name: openuncensored_deepseek_rsi_thinking,
+            display_name: "DeepSeek-RSI (Thinking)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         OpenuncensoredDeepseekV41Flash1214Uncensored {
             model_name: "openuncensored/deepseek-v4.1-flash-1214-uncensored",
             constructor_name: openuncensored_deepseek_v4_1_flash_1214_uncensored,
@@ -3297,6 +3363,36 @@ model_capabilities! {
             constructor_name: openuncensored_deepseek_v4_1_flash_1214_uncensored_thinking,
             display_name: "DeepSeek V4.1 Flash 1214 Uncensored (OpenUncensored) (Thinking)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        OpenuncensoredInkling2MiniUncensored {
+            model_name: "openuncensored/inkling-2-mini-uncensored",
+            constructor_name: openuncensored_inkling_2_mini_uncensored,
+            display_name: "Inkling 2 Mini Uncensored (non-TEE)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        OpenuncensoredInkling2SmallUncensored {
+            model_name: "openuncensored/inkling-2-small-uncensored",
+            constructor_name: openuncensored_inkling_2_small_uncensored,
+            display_name: "Inkling 2 Small Uncensored",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        OpenuncensoredKimiK31ProUncensored {
+            model_name: "openuncensored/kimi-k3.1-pro-uncensored",
+            constructor_name: openuncensored_kimi_k3_1_pro_uncensored,
+            display_name: "Kimi K3.1 Pro Uncensored (OpenUncensored)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        OpenuncensoredMuseGlimmer1530bUncensored {
+            model_name: "openuncensored/muse-glimmer-1.5-30b-uncensored",
+            constructor_name: openuncensored_muse_glimmer_1_5_30b_uncensored,
+            display_name: "Muse Glimmer 1.5 30B Uncensored",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        OpenuncensoredNemochonkNano95bA7bUncensored {
+            model_name: "openuncensored/nemochonk-nano-95b-a7b-uncensored",
+            constructor_name: openuncensored_nemochonk_nano_95b_a7b_uncensored,
+            display_name: "NemoChonk Nano 95B A7B Uncensored",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         OrcaOrcacyberErgo10 {
             model_name: "orca/orcacyber-ergo-1.0",
@@ -3970,6 +4066,12 @@ model_capabilities! {
             display_name: "Qwen4 35B A3B Abliterated",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        QwenQwen435bA3bFp8Abliterated {
+            model_name: "qwen/qwen4-35b-a3b-fp8-abliterated",
+            constructor_name: qwen_qwen4_35b_a3b_fp8_abliterated,
+            display_name: "Qwen4 35B A3B FP8 Abliterated",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         QwenQwen435bA3bUncensored {
             model_name: "qwen/qwen4-35b-a3b-uncensored",
             constructor_name: qwen_qwen4_35b_a3b_uncensored,
@@ -4077,6 +4179,12 @@ model_capabilities! {
             constructor_name: sakana_fugu_ultra_v1_1,
             display_name: "Fugu Ultra v1.1",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        SalesforceSovereignIntelligenceSovOmni1Mini {
+            model_name: "salesforce-sovereign-intelligence/sov-omni-1-mini",
+            constructor_name: salesforce_sovereign_intelligence_sov_omni_1_mini,
+            display_name: "SOV-Omni 1 Mini",
+            capabilities: [AudioInputSupport, ImageInputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Sarvam105b {
             model_name: "sarvam-105b",
@@ -4724,6 +4832,12 @@ model_capabilities! {
             model_name: "z-ai/glm-5.4-abliterated",
             constructor_name: z_ai_glm_5_4_abliterated,
             display_name: "GLM 5.4 Abliterated",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        ZAiGlm54Uncensored {
+            model_name: "z-ai/glm-5.4-uncensored",
+            constructor_name: z_ai_glm_5_4_uncensored,
+            display_name: "GLM 5.4 Uncensored",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         ZAiGlm54UncensoredFree {

@@ -286,6 +286,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekV41Flash1214 {
+            model_name: "deepseek-v4.1-flash-1214",
+            constructor_name: deepseek_v4_1_flash_1214,
+            display_name: "DeepSeek V4.1 Flash 1214",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DoubaoSeed20CodePreview {
             model_name: "doubao-seed-2-0-code-preview",
             constructor_name: doubao_seed_2_0_code_preview,
@@ -488,6 +494,12 @@ model_capabilities! {
             model_name: "glm-5.3-flash",
             constructor_name: glm_5_3_flash,
             display_name: "GLM-5.3-Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        Glm54 {
+            model_name: "glm-5.4",
+            constructor_name: glm_5_4,
+            display_name: "GLM-5.4",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         Glm5vTurbo {
@@ -838,6 +850,18 @@ model_capabilities! {
             display_name: "MiniMax-M3",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        MinimaxM4 {
+            model_name: "minimax-m4",
+            constructor_name: minimax_m4,
+            display_name: "MiniMax-M4",
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        MuseEmber11 {
+            model_name: "muse-ember-1.1",
+            constructor_name: muse_ember_1_1,
+            display_name: "Muse Ember 1.1",
+            capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         MuseSpark11 {
             model_name: "muse-spark-1.1",
             constructor_name: muse_spark_1_1,
@@ -1042,11 +1066,23 @@ model_capabilities! {
             display_name: "Qwen3.8 Omni Flash",
             capabilities: [AudioInputSupport, ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        Qwen435bA3b {
+            model_name: "qwen4-35b-a3b",
+            constructor_name: qwen4_35b_a3b,
+            display_name: "Qwen4 35B-A3B",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         Step37Flash {
             model_name: "step-3.7-flash",
             constructor_name: step_3_7_flash,
             display_name: "Step 3.7 Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        Step5 {
+            model_name: "step-5",
+            constructor_name: step_5,
+            display_name: "Step 5",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         Step5Preview {
             model_name: "step-5-preview",
