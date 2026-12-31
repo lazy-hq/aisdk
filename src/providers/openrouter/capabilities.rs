@@ -2204,13 +2204,13 @@ model_capabilities! {
             model_name: "perplexity/sonar",
             constructor_name: perplexity_sonar,
             display_name: "Sonar",
-            capabilities: [ImageInputSupport, TextInputSupport, TextOutputSupport]
+            capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport]
         },
         PerplexitySonarDeepResearch {
             model_name: "perplexity/sonar-deep-research",
             constructor_name: perplexity_sonar_deep_research,
             display_name: "Sonar Deep Research",
-            capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport]
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport]
         },
         PerplexitySonarPro {
             model_name: "perplexity/sonar-pro",
@@ -2228,7 +2228,7 @@ model_capabilities! {
             model_name: "perplexity/sonar-reasoning-pro",
             constructor_name: perplexity_sonar_reasoning_pro,
             display_name: "Sonar Reasoning Pro",
-            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport]
         },
         PrimeIntellectIntellect4 {
             model_name: "prime-intellect/intellect-4",

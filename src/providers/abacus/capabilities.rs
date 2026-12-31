@@ -628,6 +628,12 @@ model_capabilities! {
             display_name: "Kimi K2 Turbo Preview",
             capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        KimiK32Flash {
+            model_name: "kimi-k3.2-flash",
+            constructor_name: kimi_k3_2_flash,
+            display_name: "Kimi K3.2 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Llama3370bVersatile {
             model_name: "llama-3.3-70b-versatile",
             constructor_name: llama_3_3_70b_versatile,

@@ -118,5 +118,11 @@ model_capabilities! {
             display_name: "Qwen3.8 Flash Next",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        Qwen435bA3b {
+            model_name: "qwen4-35b-a3b",
+            constructor_name: qwen4_35b_a3b,
+            display_name: "Qwen4 35B-A3B",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
     }
 }

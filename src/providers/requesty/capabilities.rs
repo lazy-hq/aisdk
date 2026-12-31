@@ -1168,6 +1168,12 @@ model_capabilities! {
             display_name: "Kimi K3.1 Pro (EU)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        KimiK32Flash {
+            model_name: "kimi-k3.2-flash",
+            constructor_name: kimi_k3_2_flash,
+            display_name: "Kimi K3.2 Flash",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         KimiK3Apac {
             model_name: "kimi-k3@apac",
             constructor_name: kimi_k3_apac,
@@ -1581,6 +1587,174 @@ model_capabilities! {
             constructor_name: step_5_preview,
             display_name: "Step 5 Preview",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
+        VertexClaudeHaiku45 {
+            model_name: "vertex/claude-haiku-4-5",
+            constructor_name: vertex_claude_haiku_4_5,
+            display_name: "Claude Haiku 4.5 (latest) (Vertex)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeHaiku45EuropeWest1 {
+            model_name: "vertex/claude-haiku-4-5@europe-west1",
+            constructor_name: vertex_claude_haiku_4_5_europe_west1,
+            display_name: "Claude Haiku 4.5 (latest) (Vertex, EUROPE-WEST1)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeHaiku45UsEast5 {
+            model_name: "vertex/claude-haiku-4-5@us-east5",
+            constructor_name: vertex_claude_haiku_4_5_us_east5,
+            display_name: "Claude Haiku 4.5 (latest) (Vertex, US-EAST5)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeHaiku55Eu {
+            model_name: "vertex/claude-haiku-5-5@eu",
+            constructor_name: vertex_claude_haiku_5_5_eu,
+            display_name: "Claude Haiku 5.5 (Vertex, EU)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeOpus45 {
+            model_name: "vertex/claude-opus-4-5",
+            constructor_name: vertex_claude_opus_4_5,
+            display_name: "Claude Opus 4.5 (latest) (Vertex)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeOpus45EuropeWest1 {
+            model_name: "vertex/claude-opus-4-5@europe-west1",
+            constructor_name: vertex_claude_opus_4_5_europe_west1,
+            display_name: "Claude Opus 4.5 (latest) (Vertex, EUROPE-WEST1)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeOpus45UsEast5 {
+            model_name: "vertex/claude-opus-4-5@us-east5",
+            constructor_name: vertex_claude_opus_4_5_us_east5,
+            display_name: "Claude Opus 4.5 (latest) (Vertex, US-EAST5)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeOpus46 {
+            model_name: "vertex/claude-opus-4-6",
+            constructor_name: vertex_claude_opus_4_6,
+            display_name: "Claude Opus 4.6 (Vertex)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeOpus47 {
+            model_name: "vertex/claude-opus-4-7",
+            constructor_name: vertex_claude_opus_4_7,
+            display_name: "Claude Opus 4.7 (Vertex)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeOpus47Eu {
+            model_name: "vertex/claude-opus-4-7@eu",
+            constructor_name: vertex_claude_opus_4_7_eu,
+            display_name: "Claude Opus 4.7 (Vertex, EU)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeOpus48 {
+            model_name: "vertex/claude-opus-4-8",
+            constructor_name: vertex_claude_opus_4_8,
+            display_name: "Claude Opus 4.8 (Vertex)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeOpus48Eu {
+            model_name: "vertex/claude-opus-4-8@eu",
+            constructor_name: vertex_claude_opus_4_8_eu,
+            display_name: "Claude Opus 4.8 (Vertex, EU)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeOpus5 {
+            model_name: "vertex/claude-opus-5",
+            constructor_name: vertex_claude_opus_5,
+            display_name: "Claude Opus 5 (Vertex)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeOpus55 {
+            model_name: "vertex/claude-opus-5-5",
+            constructor_name: vertex_claude_opus_5_5,
+            display_name: "Claude Opus 5.5 (Vertex)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeOpus55Eu {
+            model_name: "vertex/claude-opus-5-5@eu",
+            constructor_name: vertex_claude_opus_5_5_eu,
+            display_name: "Claude Opus 5.5 (Vertex, EU)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeOpus55Us {
+            model_name: "vertex/claude-opus-5-5@us",
+            constructor_name: vertex_claude_opus_5_5_us,
+            display_name: "Claude Opus 5.5 (Vertex, US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeOpus56 {
+            model_name: "vertex/claude-opus-5-6",
+            constructor_name: vertex_claude_opus_5_6,
+            display_name: "Claude Opus 5.6 (Vertex)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeOpus5Eu {
+            model_name: "vertex/claude-opus-5@eu",
+            constructor_name: vertex_claude_opus_5_eu,
+            display_name: "Claude Opus 5 (Vertex, EU)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeSonnet46 {
+            model_name: "vertex/claude-sonnet-4-6",
+            constructor_name: vertex_claude_sonnet_4_6,
+            display_name: "Claude Sonnet 4.6 (Vertex)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeSonnet46EuropeWest1 {
+            model_name: "vertex/claude-sonnet-4-6@europe-west1",
+            constructor_name: vertex_claude_sonnet_4_6_europe_west1,
+            display_name: "Claude Sonnet 4.6 (Vertex, EUROPE-WEST1)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeSonnet46UsEast5 {
+            model_name: "vertex/claude-sonnet-4-6@us-east5",
+            constructor_name: vertex_claude_sonnet_4_6_us_east5,
+            display_name: "Claude Sonnet 4.6 (Vertex, US-EAST5)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeSonnet5 {
+            model_name: "vertex/claude-sonnet-5",
+            constructor_name: vertex_claude_sonnet_5,
+            display_name: "Claude Sonnet 5 (Vertex)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeSonnet55 {
+            model_name: "vertex/claude-sonnet-5-5",
+            constructor_name: vertex_claude_sonnet_5_5,
+            display_name: "Claude Sonnet 5.5 (Vertex)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeSonnet55Eu {
+            model_name: "vertex/claude-sonnet-5-5@eu",
+            constructor_name: vertex_claude_sonnet_5_5_eu,
+            display_name: "Claude Sonnet 5.5 (Vertex, EU)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeSonnet55Us {
+            model_name: "vertex/claude-sonnet-5-5@us",
+            constructor_name: vertex_claude_sonnet_5_5_us,
+            display_name: "Claude Sonnet 5.5 (Vertex, US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeSonnet56 {
+            model_name: "vertex/claude-sonnet-5-6",
+            constructor_name: vertex_claude_sonnet_5_6,
+            display_name: "Claude Sonnet 5.6 (Vertex)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeSonnet5Eu {
+            model_name: "vertex/claude-sonnet-5@eu",
+            constructor_name: vertex_claude_sonnet_5_eu,
+            display_name: "Claude Sonnet 5 (Vertex, EU)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        VertexClaudeSonnet5Us {
+            model_name: "vertex/claude-sonnet-5@us",
+            constructor_name: vertex_claude_sonnet_5_us,
+            display_name: "Claude Sonnet 5 (Vertex, US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         XaiGrok4 {
             model_name: "xai/grok-4",

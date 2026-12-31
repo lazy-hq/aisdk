@@ -694,5 +694,11 @@ model_capabilities! {
             display_name: "GLM-5.4",
             capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        ZaiOrgGlm54Tee {
+            model_name: "zai-org/GLM-5.4-TEE",
+            constructor_name: zai_org_glm_5_4_tee,
+            display_name: "GLM 5.4 TEE",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
     }
 }

@@ -248,13 +248,13 @@ model_capabilities! {
             model_name: "kimi-k3.1-pro",
             constructor_name: kimi_k3_1_pro,
             display_name: "Kimi K3.1 Pro",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         KimiK31ProPrime {
             model_name: "kimi-k3.1-pro-prime",
             constructor_name: kimi_k3_1_pro_prime,
             display_name: "Kimi K3.1 Pro Prime",
-            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         KimiKimiK25 {
             model_name: "kimi/kimi-k2.5",
