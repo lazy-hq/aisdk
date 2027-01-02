@@ -598,6 +598,12 @@ model_capabilities! {
             display_name: "Kimi K3.1 Pro Highspeed (Global)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        GlobalMoonshotaiKimiK32Flash {
+            model_name: "global.moonshotai.kimi-k3.2-flash",
+            constructor_name: global_moonshotai_kimi_k3_2_flash,
+            display_name: "Kimi K3.2 Flash (Global)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         GlobalOpenaiGpt56Luna {
             model_name: "global.openai.gpt-5.6-luna",
             constructor_name: global_openai_gpt_5_6_luna,
@@ -1328,6 +1334,12 @@ model_capabilities! {
             model_name: "us.moonshotai.kimi-k3.1",
             constructor_name: us_moonshotai_kimi_k3_1,
             display_name: "Kimi K3.1 Pro Highspeed (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        UsMoonshotaiKimiK32Flash {
+            model_name: "us.moonshotai.kimi-k3.2-flash",
+            constructor_name: us_moonshotai_kimi_k3_2_flash,
+            display_name: "Kimi K3.2 Flash (US)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         UsOpenaiGpt54 {

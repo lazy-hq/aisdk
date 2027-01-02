@@ -10,6 +10,12 @@ use crate::providers::cortecs::Cortecs;
 model_capabilities! {
     provider: Cortecs,
     models: {
+        Bienenelfe11 {
+            model_name: "bienenelfe-1.1",
+            constructor_name: bienenelfe_1_1,
+            display_name: "Bienenelfe 1.1",
+            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         Claude45Sonnet {
             model_name: "claude-4-5-sonnet",
             constructor_name: claude_4_5_sonnet,
@@ -518,6 +524,12 @@ model_capabilities! {
             model_name: "kimi-k3.1-pro",
             constructor_name: kimi_k3_1_pro,
             display_name: "Kimi K3.1 Pro",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        KimiK32Flash {
+            model_name: "kimi-k3.2-flash",
+            constructor_name: kimi_k3_2_flash,
+            display_name: "Kimi K3.2 Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         Kolibri1 {

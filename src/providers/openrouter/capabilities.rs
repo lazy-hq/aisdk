@@ -2716,6 +2716,12 @@ model_capabilities! {
             display_name: "Ripple 65B Preview",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        RiverRiver1Base {
+            model_name: "river/river-1-base",
+            constructor_name: river_river_1_base,
+            display_name: "River-1 Base",
+            capabilities: [TextInputSupport, TextOutputSupport]
+        },
         SakanaFuguMax {
             model_name: "sakana/fugu-max",
             constructor_name: sakana_fugu_max,
@@ -3310,6 +3316,12 @@ model_capabilities! {
             display_name: "GLM-5.4",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
+        ZAiGlm54Tee {
+            model_name: "z-ai/glm-5.4:tee",
+            constructor_name: z_ai_glm_5_4_tee,
+            display_name: "GLM 5.4 (TEE)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
+        },
         ZAiGlm5vTurbo {
             model_name: "z-ai/glm-5v-turbo",
             constructor_name: z_ai_glm_5v_turbo,
@@ -3488,7 +3500,7 @@ model_capabilities! {
             model_name: "~z-ai/glm-latest:tee",
             constructor_name: z_ai_glm_latest_tee,
             display_name: "GLM Latest (TEE)",
-            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
     }
 }

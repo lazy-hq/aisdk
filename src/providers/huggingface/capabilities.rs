@@ -944,7 +944,7 @@ model_capabilities! {
             model_name: "zai-org/GLM-5.4",
             constructor_name: zai_org_glm_5_4,
             display_name: "GLM-5.4",
-            capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
     }
 }
