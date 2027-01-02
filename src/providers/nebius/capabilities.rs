@@ -124,6 +124,12 @@ model_capabilities! {
             display_name: "DeepSeek V4.1 Flash 1214",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        DeepseekAiDeepseekV41Flash1214Fast {
+            model_name: "deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
+            constructor_name: deepseek_ai_deepseek_v4_1_flash_1214_fast,
+            display_name: "DeepSeek V4.1 Flash 1214 (fast)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         DeepseekAiDeepseekR10528 {
             model_name: "deepseek-ai/deepseek-r1-0528",
             constructor_name: deepseek_ai_deepseek_r1_0528,
@@ -242,6 +248,12 @@ model_capabilities! {
             model_name: "moonshotai/Kimi-K3.1-Pro",
             constructor_name: moonshotai_kimi_k3_1_pro,
             display_name: "Kimi K3.1 Pro",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        MoonshotaiKimiK32Flash {
+            model_name: "moonshotai/Kimi-K3.2-Flash",
+            constructor_name: moonshotai_kimi_k3_2_flash,
+            display_name: "Kimi K3.2 Flash",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         MoonshotaiKimiK2Instruct {

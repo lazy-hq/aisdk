@@ -17,6 +17,12 @@ Changelog entries are grouped by type, with the following types:
 
 ## [Unreleased] - ReleaseDate
 
+## [0.6.32] - 2027-01-02
+
+### Changed
+
+- Updated model capabilities from models.dev: 19 new models and 4 capability updates across 11 providers.
+
 ## [0.6.31] - 2026-12-31
 
 ### Changed
@@ -346,7 +352,8 @@ Changelog entries are grouped by type, with the following types:
 - Rebranded to aisdk
 
 <!-- next-url -->
-[Unreleased]: https://github.com/lazy-hq/aisdk/compare/v0.6.31...HEAD
+[Unreleased]: https://github.com/lazy-hq/aisdk/compare/v0.6.32...HEAD
+[0.6.32]: https://github.com/lazy-hq/aisdk/compare/v0.6.31...v0.6.32
 [0.6.31]: https://github.com/lazy-hq/aisdk/compare/v0.6.30...v0.6.31
 [0.6.30]: https://github.com/lazy-hq/aisdk/compare/v0.6.29...v0.6.30
 [0.6.29]: https://github.com/lazy-hq/aisdk/compare/v0.6.28...v0.6.29

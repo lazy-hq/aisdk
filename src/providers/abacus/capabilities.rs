@@ -718,6 +718,12 @@ model_capabilities! {
             display_name: "Muse Ember",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        MuseEmber11 {
+            model_name: "muse-ember-1.1",
+            constructor_name: muse_ember_1_1,
+            display_name: "Muse Ember 1.1",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         MuseSpark11 {
             model_name: "muse-spark-1.1",
             constructor_name: muse_spark_1_1,

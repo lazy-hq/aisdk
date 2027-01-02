@@ -1154,7 +1154,7 @@ model_capabilities! {
             model_name: "bytedance/doubao-seed-2.1-pro",
             constructor_name: bytedance_doubao_seed_2_1_pro,
             display_name: "Doubao Seed 2.1 Pro",
-            capabilities: [TextInputSupport, TextOutputSupport]
+            capabilities: [ImageInputSupport, ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport, VideoInputSupport]
         },
         BytedanceDoubaoSeed21Turbo {
             model_name: "bytedance/doubao-seed-2.1-turbo",
@@ -1215,6 +1215,12 @@ model_capabilities! {
             constructor_name: creekside_qwen4_35b_a3b_uncensored,
             display_name: "Qwen4 35B A3B Heretic (Creekside)",
             capabilities: [ReasoningSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        DailyCoPhonellmMiniAlpha2 {
+            model_name: "daily-co/phonellm-mini-alpha-2",
+            constructor_name: daily_co_phonellm_mini_alpha_2,
+            display_name: "PhoneLLM Mini Alpha 2",
+            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         DealignaiDeepseekV41Flash1214Uncensored {
             model_name: "dealignai/deepseek-v4.1-flash-1214-uncensored",
@@ -2085,6 +2091,12 @@ model_capabilities! {
             constructor_name: hyperresearch_ousia_1,
             display_name: "Ousia 1",
             capabilities: [TextInputSupport, TextOutputSupport]
+        },
+        IbmGraniteGranite40HMicro {
+            model_name: "ibm-granite/granite-4.0-h-micro",
+            constructor_name: ibm_granite_granite_4_0_h_micro,
+            display_name: "Granite 4.0 H Micro",
+            capabilities: [TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         IbmGraniteGranite428b {
             model_name: "ibm-granite/granite-4.2-8b",
@@ -4138,6 +4150,12 @@ model_capabilities! {
             display_name: "Ripple 65B Preview",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        RiverRiver1Base {
+            model_name: "river/river-1-base",
+            constructor_name: river_river_1_base,
+            display_name: "River-1-Base",
+            capabilities: [TextInputSupport, TextOutputSupport]
+        },
         RouterhubGemma426bUncensored {
             model_name: "routerhub/gemma-4-26b-uncensored",
             constructor_name: routerhub_gemma_4_26b_uncensored,
@@ -4281,6 +4299,12 @@ model_capabilities! {
             constructor_name: synth_2_5_pro,
             display_name: "Synth 2.5 Pro Preview",
             capabilities: [TextInputSupport, TextOutputSupport]
+        },
+        Synth26FlashR {
+            model_name: "synth-2.6-flash-r",
+            constructor_name: synth_2_6_flash_r,
+            display_name: "Synth 2.6 Flash R",
+            capabilities: [ImageInputSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         TencentHy3 {
             model_name: "tencent/hy3",

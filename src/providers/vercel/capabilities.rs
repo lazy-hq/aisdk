@@ -2650,6 +2650,12 @@ model_capabilities! {
             display_name: "Beam 1.0 (Free)",
             capabilities: [ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        RiverRiver1Base {
+            model_name: "river/river-1-base",
+            constructor_name: river_river_1_base,
+            display_name: "River-1-Base",
+            capabilities: [TextInputSupport, TextOutputSupport]
+        },
         SakanaFuguMax {
             model_name: "sakana/fugu-max",
             constructor_name: sakana_fugu_max,

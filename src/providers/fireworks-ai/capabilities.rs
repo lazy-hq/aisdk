@@ -526,6 +526,12 @@ model_capabilities! {
             display_name: "Kimi K3 Spot (US)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
+        AccountsFireworksRoutersKimiK3p1ProFlex {
+            model_name: "accounts/fireworks/routers/kimi-k3p1-pro-flex",
+            constructor_name: accounts_fireworks_routers_kimi_k3p1_pro_flex,
+            display_name: "Kimi K3.1 Pro Flex",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
         AccountsFireworksRoutersKimiK3p1ProSpot {
             model_name: "accounts/fireworks/routers/kimi-k3p1-pro-spot",
             constructor_name: accounts_fireworks_routers_kimi_k3p1_pro_spot,
@@ -548,6 +554,24 @@ model_capabilities! {
             model_name: "accounts/fireworks/routers/kimi-k3p1-pro-us-spot",
             constructor_name: accounts_fireworks_routers_kimi_k3p1_pro_us_spot,
             display_name: "Kimi K3.1 Pro Spot (US)",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersKimiK3p2FlashFlex {
+            model_name: "accounts/fireworks/routers/kimi-k3p2-flash-flex",
+            constructor_name: accounts_fireworks_routers_kimi_k3p2_flash_flex,
+            display_name: "Kimi K3.2 Flash Flex",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersKimiK3p2FlashSpot {
+            model_name: "accounts/fireworks/routers/kimi-k3p2-flash-spot",
+            constructor_name: accounts_fireworks_routers_kimi_k3p2_flash_spot,
+            display_name: "Kimi K3.2 Flash Spot",
+            capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
+        },
+        AccountsFireworksRoutersKimiK3p2FlashUs {
+            model_name: "accounts/fireworks/routers/kimi-k3p2-flash-us",
+            constructor_name: accounts_fireworks_routers_kimi_k3p2_flash_us,
+            display_name: "Kimi K3.2 Flash (US)",
             capabilities: [ImageInputSupport, ReasoningSupport, StructuredOutputSupport, TextInputSupport, TextOutputSupport, ToolCallSupport]
         },
         AccountsFireworksRoutersKimiLatest {
